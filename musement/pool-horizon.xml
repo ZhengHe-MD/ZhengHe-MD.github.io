@@ -5,127 +5,31 @@
     <link>https://zhenghe-md.github.io/musement</link>
     <description>Fast-moving ambient updates, current events, and tangents</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 10 Oct 2026 00:15:19 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 11 Oct 2026 00:11:56 GMT</lastBuildDate>
     <atom:link href="https://zhenghe-md.github.io/musement/pool-horizon.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[Hacker News] Japan&apos;s Most Famous Tuna Buyer Says He Turned Somali Pirates into Fishermen</title>
-      <link>https://www.japaninsides.com/the-sushi-king-who-went-to-somalia-how-japans-most-famous-tuna-buyer-says-he-turned-pirates-into-fishermen-55344</link>
-      <guid isPermaLink="false">musement:pool:9012f7669690489e0325e1573938c2908c7af5f4d01b6552183cebaefc3af73f</guid>
-      <pubDate>Fri, 09 Oct 2026 22:05:53 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> robaato</p>
+      <title>[Hacker News] Show HN: Carrier-Explode: iPhone, Pixel and Galaxy carrier settings decoded</title>
+      <link>https://carrierexplode.com/</link>
+      <guid isPermaLink="false">musement:pool:64581bfda36978c6945c89f02ed3f16ee1b15e52288dbc7da963334c2cebb48b</guid>
+      <pubDate>Fri, 09 Oct 2026 18:10:55 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> simplyalec</p>
 <p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://www.japaninsides.com/the-sushi-king-who-went-to-somalia-how-japans-most-famous-tuna-buyer-says-he-turned-pirates-into-fishermen-55344 Comments URL: https://news.ycombinator.com/item?id=50027167 Points: 22 # Comments: 6</p>
+<p>Showing off carrier-explode, one of my side projects that continuously archives carrier settings for all major phone brands. carrier-explode also contains decoders and explanations for all the common baseband configurations, etc. There’s still quite a bit of work to be done in checking my assumptions, but the tool has already been proven useful for a few enthusiast groups. Comments URL: https://news.ycombinator.com/item?id=50024499 Points: 184 # Comments: 16</p>
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
-<p><a href="https://www.japaninsides.com/the-sushi-king-who-went-to-somalia-how-japans-most-famous-tuna-buyer-says-he-turned-pirates-into-fishermen-55344">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%209012f7669690489e0325e1573938c2908c7af5f4d01b6552183cebaefc3af73f&amp;body=Item%3A%20%22Japan&apos;s%20Most%20Famous%20Tuna%20Buyer%20Says%20He%20Turned%20Somali%20Pirates%20into%20Fishermen%22%0AFingerprint%3A%209012f7669690489e0325e1573938c2908c7af5f4d01b6552183cebaefc3af73f%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+<p><a href="https://carrierexplode.com/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2064581bfda36978c6945c89f02ed3f16ee1b15e52288dbc7da963334c2cebb48b&amp;body=Item%3A%20%22Show%20HN%3A%20Carrier-Explode%3A%20iPhone%2C%20Pixel%20and%20Galaxy%20carrier%20settings%20decoded%22%0AFingerprint%3A%2064581bfda36978c6945c89f02ed3f16ee1b15e52288dbc7da963334c2cebb48b%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Hacker News] OpenAI mistranslated mathematics into code for its Navier-Stokes proof</title>
-      <link>https://www.newscientist.com/article/2592824-openai-mistranslated-mathematics-into-code-for-its-navier-stokes-proof/</link>
-      <guid isPermaLink="false">musement:pool:8eac2b30b1f412fac221e85ccadc9bd580f8834ffdc0444eaace2bdb6a8aba2f</guid>
-      <pubDate>Fri, 09 Oct 2026 21:25:09 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> danielmorozoff</p>
+      <title>[Hacker News] Show HN: The rarest tech books and docs you&apos;ve probably never read</title>
+      <link>https://readrare.com/</link>
+      <guid isPermaLink="false">musement:pool:876449a0944e93d0a72196e6ed45e76ecc7d41e0ab2eae638b24f20200de4642</guid>
+      <pubDate>Fri, 09 Oct 2026 17:39:44 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> miletus</p>
 <p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://www.newscientist.com/article/2592824-openai-mistranslated-mathematics-into-code-for-its-navier-stokes-proof/ Comments URL: https://news.ycombinator.com/item?id=50026734 Points: 26 # Comments: 2</p>
+<p>Article URL: https://readrare.com/ Comments URL: https://news.ycombinator.com/item?id=50024055 Points: 55 # Comments: 9</p>
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
-<p><a href="https://www.newscientist.com/article/2592824-openai-mistranslated-mathematics-into-code-for-its-navier-stokes-proof/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%208eac2b30b1f412fac221e85ccadc9bd580f8834ffdc0444eaace2bdb6a8aba2f&amp;body=Item%3A%20%22OpenAI%20mistranslated%20mathematics%20into%20code%20for%20its%20Navier-Stokes%20proof%22%0AFingerprint%3A%208eac2b30b1f412fac221e85ccadc9bd580f8834ffdc0444eaace2bdb6a8aba2f%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] YouTuber Says Cops Visited Him After He Built a Flock-Style Camera to Track Cops</title>
-      <link>https://gizmodo.com/youtuber-says-cops-paid-him-a-visit-after-he-built-flock-style-camera-to-track-cops-2000824306</link>
-      <guid isPermaLink="false">musement:pool:500dae7445b0744d302c17cd60e1b5b926889c7c21650a023080b4d9bba496d5</guid>
-      <pubDate>Fri, 09 Oct 2026 21:06:59 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> gumby</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://gizmodo.com/youtuber-says-cops-paid-him-a-visit-after-he-built-flock-style-camera-to-track-cops-2000824306 Comments URL: https://news.ycombinator.com/item?id=50026555 Points: 338 # Comments: 183</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://gizmodo.com/youtuber-says-cops-paid-him-a-visit-after-he-built-flock-style-camera-to-track-cops-2000824306">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20500dae7445b0744d302c17cd60e1b5b926889c7c21650a023080b4d9bba496d5&amp;body=Item%3A%20%22YouTuber%20Says%20Cops%20Visited%20Him%20After%20He%20Built%20a%20Flock-Style%20Camera%20to%20Track%20Cops%22%0AFingerprint%3A%20500dae7445b0744d302c17cd60e1b5b926889c7c21650a023080b4d9bba496d5%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Microsoft-Decision-1, our model for fast decision-making</title>
-      <link>https://commandline.microsoft.com/microsoft-decision-1-model-foundry/</link>
-      <guid isPermaLink="false">musement:pool:fb900a38eb855015e847ac591032aa6747ce663f78c9fbc01a056d2eedd64913</guid>
-      <pubDate>Fri, 09 Oct 2026 18:38:44 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> lisajaloza</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://commandline.microsoft.com/microsoft-decision-1-model-foundry/ Comments URL: https://news.ycombinator.com/item?id=50024913 Points: 124 # Comments: 47</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://commandline.microsoft.com/microsoft-decision-1-model-foundry/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20fb900a38eb855015e847ac591032aa6747ce663f78c9fbc01a056d2eedd64913&amp;body=Item%3A%20%22Microsoft-Decision-1%2C%20our%20model%20for%20fast%20decision-making%22%0AFingerprint%3A%20fb900a38eb855015e847ac591032aa6747ce663f78c9fbc01a056d2eedd64913%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] M7.6 Earthquake in Panama</title>
-      <link>https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18k/executive</link>
-      <guid isPermaLink="false">musement:pool:113a70303c759bf194497749a11c37b2d7971fdac689274d787cd18e8cb155ea</guid>
-      <pubDate>Fri, 09 Oct 2026 18:22:20 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> gslin</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18k/executive Comments URL: https://news.ycombinator.com/item?id=50024669 Points: 117 # Comments: 34</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18k/executive">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20113a70303c759bf194497749a11c37b2d7971fdac689274d787cd18e8cb155ea&amp;body=Item%3A%20%22M7.6%20Earthquake%20in%20Panama%22%0AFingerprint%3A%20113a70303c759bf194497749a11c37b2d7971fdac689274d787cd18e8cb155ea%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Typesafe AI raises $870M at $7.5B</title>
-      <link>https://typesafe.ai/blog/series-ai</link>
-      <guid isPermaLink="false">musement:pool:917825c0315309567de60f7fe954da62a99d9eb6209eae549a3a5b445320c69e</guid>
-      <pubDate>Fri, 09 Oct 2026 17:02:31 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> tosh</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://typesafe.ai/blog/series-ai Comments URL: https://news.ycombinator.com/item?id=50023450 Points: 234 # Comments: 199</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://typesafe.ai/blog/series-ai">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20917825c0315309567de60f7fe954da62a99d9eb6209eae549a3a5b445320c69e&amp;body=Item%3A%20%22Typesafe%20AI%20raises%20%24870M%20at%20%247.5B%22%0AFingerprint%3A%20917825c0315309567de60f7fe954da62a99d9eb6209eae549a3a5b445320c69e%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Triple-A Minesweeper</title>
-      <link>https://minesweeper.mikelacher.com/</link>
-      <guid isPermaLink="false">musement:pool:5f84afa7a273882a799e9c5223fe7e8a5e2fc1db17250443fcfaeca0a66250a4</guid>
-      <pubDate>Fri, 09 Oct 2026 15:51:05 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> robin_reala</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://minesweeper.mikelacher.com/ Comments URL: https://news.ycombinator.com/item?id=50022292 Points: 527 # Comments: 101</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://minesweeper.mikelacher.com/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%205f84afa7a273882a799e9c5223fe7e8a5e2fc1db17250443fcfaeca0a66250a4&amp;body=Item%3A%20%22Triple-A%20Minesweeper%22%0AFingerprint%3A%205f84afa7a273882a799e9c5223fe7e8a5e2fc1db17250443fcfaeca0a66250a4%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] A statement on the Tor Project&apos;s relationship with Mullvad</title>
-      <link>https://blog.torproject.org/on-tor-relationship-with-mullvad/</link>
-      <guid isPermaLink="false">musement:pool:aee58cc26b95d2987cca09ffc5999f8fba9f87b1855aaaefc1d7d6b956a386fa</guid>
-      <pubDate>Fri, 09 Oct 2026 15:49:31 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> runtimewire</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://blog.torproject.org/on-tor-relationship-with-mullvad/ Comments URL: https://news.ycombinator.com/item?id=50022266 Points: 104 # Comments: 234</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://blog.torproject.org/on-tor-relationship-with-mullvad/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20aee58cc26b95d2987cca09ffc5999f8fba9f87b1855aaaefc1d7d6b956a386fa&amp;body=Item%3A%20%22A%20statement%20on%20the%20Tor%20Project&apos;s%20relationship%20with%20Mullvad%22%0AFingerprint%3A%20aee58cc26b95d2987cca09ffc5999f8fba9f87b1855aaaefc1d7d6b956a386fa%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Our $445M Series D</title>
-      <link>https://oxide.computer/blog/our-445m-series-d</link>
-      <guid isPermaLink="false">musement:pool:e04d9f55940a523a4be29b2b19f09695a2b3afe457d8ef03e8c8d2c3d58f00af</guid>
-      <pubDate>Fri, 09 Oct 2026 13:12:47 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> ahlCVA</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://oxide.computer/blog/our-445m-series-d Comments URL: https://news.ycombinator.com/item?id=50020014 Points: 563 # Comments: 248</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://oxide.computer/blog/our-445m-series-d">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20e04d9f55940a523a4be29b2b19f09695a2b3afe457d8ef03e8c8d2c3d58f00af&amp;body=Item%3A%20%22Our%20%24445M%20Series%20D%22%0AFingerprint%3A%20e04d9f55940a523a4be29b2b19f09695a2b3afe457d8ef03e8c8d2c3d58f00af%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Cloudflare acquires Deno</title>
-      <link>https://deno.com/blog/cloudflare</link>
-      <guid isPermaLink="false">musement:pool:212e9120a76a6fc27002c51fd07aba2a4b0425372a3d150a7c758e5d8b0c03c2</guid>
-      <pubDate>Fri, 09 Oct 2026 13:03:48 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> ilreb</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://deno.com/blog/cloudflare Comments URL: https://news.ycombinator.com/item?id=50019911 Points: 1016 # Comments: 526</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://deno.com/blog/cloudflare">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20212e9120a76a6fc27002c51fd07aba2a4b0425372a3d150a7c758e5d8b0c03c2&amp;body=Item%3A%20%22Cloudflare%20acquires%20Deno%22%0AFingerprint%3A%20212e9120a76a6fc27002c51fd07aba2a4b0425372a3d150a7c758e5d8b0c03c2%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+<p><a href="https://readrare.com/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20876449a0944e93d0a72196e6ed45e76ecc7d41e0ab2eae638b24f20200de4642&amp;body=Item%3A%20%22Show%20HN%3A%20The%20rarest%20tech%20books%20and%20docs%20you&apos;ve%20probably%20never%20read%22%0AFingerprint%3A%20876449a0944e93d0a72196e6ed45e76ecc7d41e0ab2eae638b24f20200de4642%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Hacker News] Show HN: Let your AI agents paint big arrows, boxes and text on your screen</title>
@@ -140,54 +44,6 @@
 <p><a href="https://github.com/franzenzenhofer/big-arrow-on-the-screen">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20bf2149b8045ec7a8d0e94d4d7d36648c8774f6d52b31e9aed273185bb5e418e5&amp;body=Item%3A%20%22Show%20HN%3A%20Let%20your%20AI%20agents%20paint%20big%20arrows%2C%20boxes%20and%20text%20on%20your%20screen%22%0AFingerprint%3A%20bf2149b8045ec7a8d0e94d4d7d36648c8774f6d52b31e9aed273185bb5e418e5%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] The Great Barrier Reef requires special attention in the developing super El Niño</title>
-      <link>https://www.nature.com/articles/d41586-026-03174-0</link>
-      <guid isPermaLink="false">musement:pool:1b634901c1d47bcd25a93ab6a343a7f532a33d19dfdc9f0ebc693120065d2c74</guid>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Awais Shakoor</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 06 October 2026; doi:10.1038/d41586-026-03174-0 The Great Barrier Reef requires special attention in the developing super El Niño</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03174-0">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%201b634901c1d47bcd25a93ab6a343a7f532a33d19dfdc9f0ebc693120065d2c74&amp;body=Item%3A%20%22The%20Great%20Barrier%20Reef%20requires%20special%20attention%20in%20the%20developing%20super%20El%20Ni%C3%B1o%22%0AFingerprint%3A%201b634901c1d47bcd25a93ab6a343a7f532a33d19dfdc9f0ebc693120065d2c74%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Astronomy’s ‘adrenaline junkies’: Nobel prize captures the thrill of neutrino physics</title>
-      <link>https://www.nature.com/articles/d41586-026-03095-y</link>
-      <guid isPermaLink="false">musement:pool:ab65bd2b0c54e52f07ccc970dc9e2cc82fcbd70b3ead1a89d2a0287069b1e3b3</guid>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Davide Castelvecchi</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 06 October 2026; doi:10.1038/d41586-026-03095-y Nature reporter Davide Castelvecchi reflects on covering the fast-moving field of astronomy honoured by the Nobel physics award.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03095-y">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20ab65bd2b0c54e52f07ccc970dc9e2cc82fcbd70b3ead1a89d2a0287069b1e3b3&amp;body=Item%3A%20%22Astronomy%E2%80%99s%20%E2%80%98adrenaline%20junkies%E2%80%99%3A%20Nobel%20prize%20captures%20the%20thrill%20of%20neutrino%20physics%22%0AFingerprint%3A%20ab65bd2b0c54e52f07ccc970dc9e2cc82fcbd70b3ead1a89d2a0287069b1e3b3%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Flu season could kick off ‘incredibly’ early — what scientists are watching</title>
-      <link>https://www.nature.com/articles/d41586-026-03150-8</link>
-      <guid isPermaLink="false">musement:pool:905120b7ea5fc9d71411141fc4b2d42deb20db7542f44cfb02dd9c002a556afa</guid>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Mariana Lenharo</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 06 October 2026; doi:10.1038/d41586-026-03150-8 Cases in the Northern Hemisphere are cropping up weeks early, and they are dominated by a virus with a concerning mutation.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03150-8">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20905120b7ea5fc9d71411141fc4b2d42deb20db7542f44cfb02dd9c002a556afa&amp;body=Item%3A%20%22Flu%20season%20could%20kick%20off%20%E2%80%98incredibly%E2%80%99%20early%20%E2%80%94%20what%20scientists%20are%20watching%22%0AFingerprint%3A%20905120b7ea5fc9d71411141fc4b2d42deb20db7542f44cfb02dd9c002a556afa%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Nobel physics prize awarded for detection of cosmic neutrinos</title>
-      <link>https://www.nature.com/articles/d41586-026-03092-1</link>
-      <guid isPermaLink="false">musement:pool:d4e1847641e5ab5af1e5e147586715bd7e38249eca14773e3f92c256ba18b05f</guid>
-      <pubDate>Tue, 06 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 06 October 2026; doi:10.1038/d41586-026-03092-1 Francis Halzen wins the 2026 award for his work on a neutrino observatory at the South Pole that has helped to unlock mysteries of the Universe.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03092-1">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20d4e1847641e5ab5af1e5e147586715bd7e38249eca14773e3f92c256ba18b05f&amp;body=Item%3A%20%22Nobel%20physics%20prize%20awarded%20for%20detection%20of%20cosmic%20neutrinos%22%0AFingerprint%3A%20d4e1847641e5ab5af1e5e147586715bd7e38249eca14773e3f92c256ba18b05f%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Matt Pocock] New Skills! v1.3 brings /pr, /implement-spec, and /retro</title>
       <link>https://www.youtube.com/watch?v=BsJGo1wFTvQ</link>
       <guid isPermaLink="false">musement:pool:104ea24944325236b1aef0e2fa6a8c70b4df35d1ace8dc7786ad117b4e61ca5c</guid>
@@ -198,66 +54,6 @@
 <p><strong>Estimated Time:</strong> 15 min (video)</p>
 <hr/>
 <p><a href="https://www.youtube.com/watch?v=BsJGo1wFTvQ">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20104ea24944325236b1aef0e2fa6a8c70b4df35d1ace8dc7786ad117b4e61ca5c&amp;body=Item%3A%20%22New%20Skills!%20v1.3%20brings%20%2Fpr%2C%20%2Fimplement-spec%2C%20and%20%2Fretro%22%0AFingerprint%3A%20104ea24944325236b1aef0e2fa6a8c70b4df35d1ace8dc7786ad117b4e61ca5c%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] ‘What took them so long?’ This year’s medicine Nobel winner is overdue</title>
-      <link>https://www.nature.com/articles/d41586-026-03094-z</link>
-      <guid isPermaLink="false">musement:pool:36ed0bd5b7500b1dba327cad905d42a1f87e2ca851aabf14edae0b7ed5c44098</guid>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Ewen Callaway</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 05 October 2026; doi:10.1038/d41586-026-03094-z Nature’s senior biology reporter Ewen Callaway reflects on today’s prize for optogenetics — which scientists have anticipated for years.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03094-z">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2036ed0bd5b7500b1dba327cad905d42a1f87e2ca851aabf14edae0b7ed5c44098&amp;body=Item%3A%20%22%E2%80%98What%20took%20them%20so%20long%3F%E2%80%99%20This%20year%E2%80%99s%20medicine%20Nobel%20winner%20is%20overdue%22%0AFingerprint%3A%2036ed0bd5b7500b1dba327cad905d42a1f87e2ca851aabf14edae0b7ed5c44098%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Daily briefing: Medicine Nobel prize goes to optogenetics</title>
-      <link>https://www.nature.com/articles/d41586-026-03185-x</link>
-      <guid isPermaLink="false">musement:pool:547396d8d895eb418fd0e0d6b85b26fea9a7a8b47340aa657cbd7ad45a64a5ab</guid>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Flora Graham</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 05 October 2026; doi:10.1038/d41586-026-03185-x Three pioneers of optogenetics have won the 2026 Nobel Prize in Physiology or Medicine. Plus, the funniest nature photography and the physics behind a new science-fiction novel.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03185-x">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20547396d8d895eb418fd0e0d6b85b26fea9a7a8b47340aa657cbd7ad45a64a5ab&amp;body=Item%3A%20%22Daily%20briefing%3A%20Medicine%20Nobel%20prize%20goes%20to%20optogenetics%22%0AFingerprint%3A%20547396d8d895eb418fd0e0d6b85b26fea9a7a8b47340aa657cbd7ad45a64a5ab%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Medicine Nobel awarded for brain ‘switch’ that controls neurons with light</title>
-      <link>https://www.nature.com/articles/d41586-026-03091-2</link>
-      <guid isPermaLink="false">musement:pool:152d331b11ef47afede88f95dd2dff1445465256120ba8fef520f361871bba7f</guid>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 05 October 2026; doi:10.1038/d41586-026-03091-2 Karl Deisseroth, Peter Hegemann and Georg Nagel win the 2026 Nobel Prize in Physiology or Medicine for their work on optogenetics, which has revolutionized neuroscience.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03091-2">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20152d331b11ef47afede88f95dd2dff1445465256120ba8fef520f361871bba7f&amp;body=Item%3A%20%22Medicine%20Nobel%20awarded%20for%20brain%20%E2%80%98switch%E2%80%99%20that%20controls%20neurons%20with%20light%22%0AFingerprint%3A%20152d331b11ef47afede88f95dd2dff1445465256120ba8fef520f361871bba7f%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] ‘Learning about physics changed my life’: author Hernan Diaz on his new novel &lt;i&gt;Ply&lt;/i&gt;</title>
-      <link>https://www.nature.com/articles/d41586-026-03057-4</link>
-      <guid isPermaLink="false">musement:pool:eb51dd7fafe2713f2a4a08de5566577db21d4740e05ab03ac2c9c5a180bf9e45</guid>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Benjamin Thompson</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 02 October 2026; doi:10.1038/d41586-026-03057-4 The Pulitzer-Prize-winning author joins us to talk about his time visiting CERN and communicating quantum physics in fiction.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03057-4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20eb51dd7fafe2713f2a4a08de5566577db21d4740e05ab03ac2c9c5a180bf9e45&amp;body=Item%3A%20%22%E2%80%98Learning%20about%20physics%20changed%20my%20life%E2%80%99%3A%20author%20Hernan%20Diaz%20on%20his%20new%20novel%20%3Ci%3EPly%3C%2Fi%3E%22%0AFingerprint%3A%20eb51dd7fafe2713f2a4a08de5566577db21d4740e05ab03ac2c9c5a180bf9e45%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Daily briefing: Can you name every female Nobel laureate?</title>
-      <link>https://www.nature.com/articles/d41586-026-03164-2</link>
-      <guid isPermaLink="false">musement:pool:03f698313fcc4dc8331abf793a37a225aae9cb8f5b79601fd927d987894d5656</guid>
-      <pubDate>Fri, 02 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Flora Graham</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 02 October 2026; doi:10.1038/d41586-026-03164-2 Test yourself on your science Nobel knowledge. Plus, how butterfly markings mislead the eye and how to respond to hate speech without fuelling it further.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03164-2">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2003f698313fcc4dc8331abf793a37a225aae9cb8f5b79601fd927d987894d5656&amp;body=Item%3A%20%22Daily%20briefing%3A%20Can%20you%20name%20every%20female%20Nobel%20laureate%3F%22%0AFingerprint%3A%2003f698313fcc4dc8331abf793a37a225aae9cb8f5b79601fd927d987894d5656%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Hacker News] Several vulnerabilities have been discovered in the Linux kernel</title>
@@ -392,66 +188,6 @@
 <p><a href="https://blog.cloudflare.com/clef-decision-models/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20c0a0a5f5affd26928d0fd340f88982d915a498730c34226ffd0e46dc16ea882a&amp;body=Item%3A%20%22Clef%3A%20Open-weight%20decision%20models%2C%20and%20new%20RL%20fine-tuning%20platform%22%0AFingerprint%3A%20c0a0a5f5affd26928d0fd340f88982d915a498730c34226ffd0e46dc16ea882a%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] Retraction Note: Ribosomal frameshifting in the &lt;i&gt;CCR5&lt;/i&gt; mRNA is regulated by miRNAs and the NMD pathway</title>
-      <link>https://www.nature.com/articles/s41586-026-11149-4</link>
-      <guid isPermaLink="false">musement:pool:859b5acbad00fb207cb1acc32d0a990e0ca6be5082680cac9ed63d1dc4969bd6</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 01 October 2026; doi:10.1038/s41586-026-11149-4 Retraction Note: Ribosomal frameshifting in the CCR5 mRNA is regulated by miRNAs and the NMD pathway</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/s41586-026-11149-4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20859b5acbad00fb207cb1acc32d0a990e0ca6be5082680cac9ed63d1dc4969bd6&amp;body=Item%3A%20%22Retraction%20Note%3A%20Ribosomal%20frameshifting%20in%20the%20%3Ci%3ECCR5%3C%2Fi%3E%20mRNA%20is%20regulated%20by%20miRNAs%20and%20the%20NMD%20pathway%22%0AFingerprint%3A%20859b5acbad00fb207cb1acc32d0a990e0ca6be5082680cac9ed63d1dc4969bd6%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] ‘Vibe coding’ makes the dictionary: AI terms recognized by Merriam-Webster</title>
-      <link>https://www.nature.com/articles/d41586-026-03044-9</link>
-      <guid isPermaLink="false">musement:pool:2135dfaefdcc115ca96d928dd9147d9f7c92daf0d5a6f247a2b81494d433efed</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Kaia Glickman</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 01 October 2026; doi:10.1038/d41586-026-03044-9 ‘Agentic’, ‘prompt engineering’ and other technical terms are among the 1,400 entries added to the online catalogue of the iconic lexicon.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03044-9">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%202135dfaefdcc115ca96d928dd9147d9f7c92daf0d5a6f247a2b81494d433efed&amp;body=Item%3A%20%22%E2%80%98Vibe%20coding%E2%80%99%20makes%20the%20dictionary%3A%20AI%20terms%20recognized%20by%20Merriam-Webster%22%0AFingerprint%3A%202135dfaefdcc115ca96d928dd9147d9f7c92daf0d5a6f247a2b81494d433efed%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Gaze into the cosmos and through the eyes of a bee — September’s best science images</title>
-      <link>https://www.nature.com/articles/d41586-026-03101-3</link>
-      <guid isPermaLink="false">musement:pool:382d3ee4cb1a317b9660a695bdabad6d5a7d17b19878d0e11155a742b38da048</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Davide Castelvecchi</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 01 October 2026; doi:10.1038/d41586-026-03101-3 The month’s sharpest science shots, selected by Nature’s photo team.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03101-3">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20382d3ee4cb1a317b9660a695bdabad6d5a7d17b19878d0e11155a742b38da048&amp;body=Item%3A%20%22Gaze%20into%20the%20cosmos%20and%20through%20the%20eyes%20of%20a%20bee%20%E2%80%94%20September%E2%80%99s%20best%20science%20images%22%0AFingerprint%3A%20382d3ee4cb1a317b9660a695bdabad6d5a7d17b19878d0e11155a742b38da048%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Daily briefing: The sky as you’ve never seen it — the month’s best science images</title>
-      <link>https://www.nature.com/articles/d41586-026-03141-9</link>
-      <guid isPermaLink="false">musement:pool:72b58cf9468f202e3b79fbd551ee812ce9957c4e781cb44a862767ce7e47072b</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Jacob Smith</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 01 October 2026; doi:10.1038/d41586-026-03141-9 Coloured stripes across the sky and a crab caught in jellyfish tentacles are among this month’s sharpest science shots. Plus, a ‘speech clock’ could determine how fast you’re ageing and how invasive plant species are displacing farmers in Africa.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03141-9">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2072b58cf9468f202e3b79fbd551ee812ce9957c4e781cb44a862767ce7e47072b&amp;body=Item%3A%20%22Daily%20briefing%3A%20The%20sky%20as%20you%E2%80%99ve%20never%20seen%20it%20%E2%80%94%20the%20month%E2%80%99s%20best%20science%20images%22%0AFingerprint%3A%2072b58cf9468f202e3b79fbd551ee812ce9957c4e781cb44a862767ce7e47072b%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Battle of the Anthropocene: allegations re-ignite row over proposed geological epoch</title>
-      <link>https://www.nature.com/articles/d41586-026-03118-8</link>
-      <guid isPermaLink="false">musement:pool:7e25546c42f62f1a998249541c8a1fdd3880aa6d9fa09aed3e453322c63292b3</guid>
-      <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> James Dinneen</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 01 October 2026; doi:10.1038/d41586-026-03118-8 Researchers say that a vote to reject the epoch violated procedure and call for transparency.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03118-8">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%207e25546c42f62f1a998249541c8a1fdd3880aa6d9fa09aed3e453322c63292b3&amp;body=Item%3A%20%22Battle%20of%20the%20Anthropocene%3A%20allegations%20re-ignite%20row%20over%20proposed%20geological%20epoch%22%0AFingerprint%3A%207e25546c42f62f1a998249541c8a1fdd3880aa6d9fa09aed3e453322c63292b3%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Veritasium] We&apos;re trying something new...</title>
       <link>https://www.youtube.com/watch?v=ONAuUyml0yI</link>
       <guid isPermaLink="false">musement:pool:947e74cf79c4f7353e761fedad75c41549485d8059a5d7c2145fab22726d7832</guid>
@@ -462,18 +198,6 @@
 <p><strong>Estimated Time:</strong> 5 min (video)</p>
 <hr/>
 <p><a href="https://www.youtube.com/watch?v=ONAuUyml0yI">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20947e74cf79c4f7353e761fedad75c41549485d8059a5d7c2145fab22726d7832&amp;body=Item%3A%20%22We&apos;re%20trying%20something%20new...%22%0AFingerprint%3A%20947e74cf79c4f7353e761fedad75c41549485d8059a5d7c2145fab22726d7832%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Daily briefing: How to save corals from the El Niño</title>
-      <link>https://www.nature.com/articles/d41586-026-03138-4</link>
-      <guid isPermaLink="false">musement:pool:3b7aa8b52f72d37cbd8b1376c13b70e4c860b41d3761c043518db1f8ae3e1093</guid>
-      <pubDate>Wed, 30 Sep 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Flora Graham</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 30 September 2026; doi:10.1038/d41586-026-03138-4 Scientists are trying to help coral reefs survive record ocean temperatures. Plus, the aftermath of a deadly attack on Ukraine’s National Academy of Sciences and whether it’s OK to dodge small talk.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03138-4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%203b7aa8b52f72d37cbd8b1376c13b70e4c860b41d3761c043518db1f8ae3e1093&amp;body=Item%3A%20%22Daily%20briefing%3A%20How%20to%20save%20corals%20from%20the%20El%20Ni%C3%B1o%22%0AFingerprint%3A%203b7aa8b52f72d37cbd8b1376c13b70e4c860b41d3761c043518db1f8ae3e1093%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] How to spend $25 billion on science: OpenAI’s staggeringly rich research charity gets under way</title>
@@ -606,6 +330,282 @@
 <p><strong>Estimated Time:</strong> 2 min (article)</p>
 <hr/>
 <p><a href="https://koi.rest">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2078b04af7b380bba64ce74a9ffcfd622658ae33bf764b5367d68988188af83a8e&amp;body=Item%3A%20%22Show%20HN%3A%20Koi.rest%20%E2%80%93%20watch%20some%20fish%20and%20regain%20your%20balance%22%0AFingerprint%3A%2078b04af7b380bba64ce74a9ffcfd622658ae33bf764b5367d68988188af83a8e%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] International observers to investigate Swedish election fraud</title>
+      <link>https://www.tv4.se/artikel/37VDHaUBmbgXCIRAP1bR8f/internationell-valobservatoer-ska-foelja-upp-misstaenkta-valfusken</link>
+      <guid isPermaLink="false">musement:pool:055c0e30a930c9b8f88f28fd6e4cf6b6fe0c4c5c6b51df4d3acaf07702de7e28</guid>
+      <pubDate>Thu, 24 Sep 2026 20:55:44 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> try-working</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Article URL: https://www.tv4.se/artikel/37VDHaUBmbgXCIRAP1bR8f/internationell-valobservatoer-ska-foelja-upp-misstaenkta-valfusken Comments URL: https://news.ycombinator.com/item?id=49836612 Points: 29 # Comments: 12</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.tv4.se/artikel/37VDHaUBmbgXCIRAP1bR8f/internationell-valobservatoer-ska-foelja-upp-misstaenkta-valfusken">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20055c0e30a930c9b8f88f28fd6e4cf6b6fe0c4c5c6b51df4d3acaf07702de7e28&amp;body=Item%3A%20%22International%20observers%20to%20investigate%20Swedish%20election%20fraud%22%0AFingerprint%3A%20055c0e30a930c9b8f88f28fd6e4cf6b6fe0c4c5c6b51df4d3acaf07702de7e28%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Opus 5.5 is good at explainer videos</title>
+      <link>https://launchvideo.io</link>
+      <guid isPermaLink="false">musement:pool:fea2e8993bb7c9ea8923fc9dfbe4457451c5841e69959998dd7e4542800fc9ea</guid>
+      <pubDate>Thu, 24 Sep 2026 20:28:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> iacguy</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Article URL: https://launchvideo.io Comments URL: https://news.ycombinator.com/item?id=49836374 Points: 106 # Comments: 77</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://launchvideo.io">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20fea2e8993bb7c9ea8923fc9dfbe4457451c5841e69959998dd7e4542800fc9ea&amp;body=Item%3A%20%22Opus%205.5%20is%20good%20at%20explainer%20videos%22%0AFingerprint%3A%20fea2e8993bb7c9ea8923fc9dfbe4457451c5841e69959998dd7e4542800fc9ea%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Sourcehut account takeover via build logs (XSS in ansi2html)</title>
+      <link>https://blog.arusekk.pl/posts/srht-account-takeover/</link>
+      <guid isPermaLink="false">musement:pool:cb5ed105214e004bbebf60a98233fb90dddaa3d290c588dae8209a68b6a239d8</guid>
+      <pubDate>Thu, 24 Sep 2026 19:54:21 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> arusekk</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Article URL: https://blog.arusekk.pl/posts/srht-account-takeover/ Comments URL: https://news.ycombinator.com/item?id=49835996 Points: 51 # Comments: 9</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://blog.arusekk.pl/posts/srht-account-takeover/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20cb5ed105214e004bbebf60a98233fb90dddaa3d290c588dae8209a68b6a239d8&amp;body=Item%3A%20%22Sourcehut%20account%20takeover%20via%20build%20logs%20(XSS%20in%20ansi2html)%22%0AFingerprint%3A%20cb5ed105214e004bbebf60a98233fb90dddaa3d290c588dae8209a68b6a239d8%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Stable (YC W20) Is Hiring Product Engineers</title>
+      <link>https://www.usestable.com/careers/product-engineer</link>
+      <guid isPermaLink="false">musement:pool:b203fe90512413472d9f8ddfd8d6dddfb53bec0b65e41ce16399adcec154b648</guid>
+      <pubDate>Thu, 24 Sep 2026 18:29:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> collinpham</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Article URL: https://www.usestable.com/careers/product-engineer Comments URL: https://news.ycombinator.com/item?id=49834893 Points: 0 # Comments: 0</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.usestable.com/careers/product-engineer">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20b203fe90512413472d9f8ddfd8d6dddfb53bec0b65e41ce16399adcec154b648&amp;body=Item%3A%20%22Stable%20(YC%20W20)%20Is%20Hiring%20Product%20Engineers%22%0AFingerprint%3A%20b203fe90512413472d9f8ddfd8d6dddfb53bec0b65e41ce16399adcec154b648%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Show HN: Whiteboard (YC W26) – An open-source IDE for thoughtful software design</title>
+      <link>https://github.com/devdotfast/whiteboard</link>
+      <guid isPermaLink="false">musement:pool:70359c27b4e5e0d8185411a12d50032e8781d4a89e6d38dde0171252a348cdf6</guid>
+      <pubDate>Thu, 24 Sep 2026 17:21:36 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> sidharthkmenon</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Hello! We’re Sid, Alex, Ketan, and Milan. We’re building Whiteboard ( https://whiteboard.dev.fast/ ), an open-source desktop app where humans and agents can architect software together in a common workspace. Here’s our repo: https://github.com/devdotfast/whiteboard . We were missing the feeling of a “whiteboard session” with another dev where you leave with a deep understanding of a system, so we built this app for ourselves. Whiteboard plugs into the tools you already use - e.g. Claude Code, Co</p>
+<p><strong>Estimated Time:</strong> 3 min (article)</p>
+<hr/>
+<p><a href="https://github.com/devdotfast/whiteboard">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2070359c27b4e5e0d8185411a12d50032e8781d4a89e6d38dde0171252a348cdf6&amp;body=Item%3A%20%22Show%20HN%3A%20Whiteboard%20(YC%20W26)%20%E2%80%93%20An%20open-source%20IDE%20for%20thoughtful%20software%20design%22%0AFingerprint%3A%2070359c27b4e5e0d8185411a12d50032e8781d4a89e6d38dde0171252a348cdf6%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] F-Droid 2.0</title>
+      <link>https://f-droid.org/2026/09/24/f-droid-2.0-a-new-chapter-for-android-freedom.html</link>
+      <guid isPermaLink="false">musement:pool:74bfdf1e70f01c200ae55ec905f6976f8d14ac7f433097d1d69ba754a51513d3</guid>
+      <pubDate>Thu, 24 Sep 2026 15:26:12 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> daveoc64</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Article URL: https://f-droid.org/2026/09/24/f-droid-2.0-a-new-chapter-for-android-freedom.html Comments URL: https://news.ycombinator.com/item?id=49831968 Points: 872 # Comments: 247</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://f-droid.org/2026/09/24/f-droid-2.0-a-new-chapter-for-android-freedom.html">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2074bfdf1e70f01c200ae55ec905f6976f8d14ac7f433097d1d69ba754a51513d3&amp;body=Item%3A%20%22F-Droid%202.0%22%0AFingerprint%3A%2074bfdf1e70f01c200ae55ec905f6976f8d14ac7f433097d1d69ba754a51513d3%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Tutoring company tells parents to save their money and &apos;use AI instead&apos;</title>
+      <link>https://www.afr.com/policy/health-and-education/tutoring-company-tell-parents-to-save-their-money-and-use-ai-instead-20260923-p60z0r</link>
+      <guid isPermaLink="false">musement:pool:4f4b9447093a068ca0dd31de243ce12ba3de398adf51c2e9fe92cc7b78d989f1</guid>
+      <pubDate>Thu, 24 Sep 2026 15:09:38 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> theanonymousone</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Article URL: https://www.afr.com/policy/health-and-education/tutoring-company-tell-parents-to-save-their-money-and-use-ai-instead-20260923-p60z0r Comments URL: https://news.ycombinator.com/item?id=49831690 Points: 67 # Comments: 113</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.afr.com/policy/health-and-education/tutoring-company-tell-parents-to-save-their-money-and-use-ai-instead-20260923-p60z0r">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%204f4b9447093a068ca0dd31de243ce12ba3de398adf51c2e9fe92cc7b78d989f1&amp;body=Item%3A%20%22Tutoring%20company%20tells%20parents%20to%20save%20their%20money%20and%20&apos;use%20AI%20instead&apos;%22%0AFingerprint%3A%204f4b9447093a068ca0dd31de243ce12ba3de398adf51c2e9fe92cc7b78d989f1%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Google’s Project Suncatcher to put ML infrastructure in space</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/</link>
+      <guid isPermaLink="false">musement:pool:5e4e2324e77ceb852b04998fb2ec95cb742104ddb13ae9feb3e78bdfd788a38e</guid>
+      <pubDate>Thu, 24 Sep 2026 13:53:29 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> xnx</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>https://www.nytimes.com/2026/09/24/technology/google-suncatc... ( https://archive.ph/BGFnP ) Comments URL: https://news.ycombinator.com/item?id=49830606 Points: 85 # Comments: 162</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%205e4e2324e77ceb852b04998fb2ec95cb742104ddb13ae9feb3e78bdfd788a38e&amp;body=Item%3A%20%22Google%E2%80%99s%20Project%20Suncatcher%20to%20put%20ML%20infrastructure%20in%20space%22%0AFingerprint%3A%205e4e2324e77ceb852b04998fb2ec95cb742104ddb13ae9feb3e78bdfd788a38e%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Early rogue AI agent activity and attempts to hack found on urlquery.net</title>
+      <link>https://transluce.org/agent-activity</link>
+      <guid isPermaLink="false">musement:pool:e5a8f0f458eaba583740ce10c1d2f79aeb23a63b9633f12fb0df9a86f08811ae</guid>
+      <pubDate>Thu, 24 Sep 2026 05:21:10 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> snikolaev</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Article URL: https://transluce.org/agent-activity Comments URL: https://news.ycombinator.com/item?id=49826565 Points: 235 # Comments: 221</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://transluce.org/agent-activity">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20e5a8f0f458eaba583740ce10c1d2f79aeb23a63b9633f12fb0df9a86f08811ae&amp;body=Item%3A%20%22Early%20rogue%20AI%20agent%20activity%20and%20attempts%20to%20hack%20found%20on%20urlquery.net%22%0AFingerprint%3A%20e5a8f0f458eaba583740ce10c1d2f79aeb23a63b9633f12fb0df9a86f08811ae%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] AI agent hacks government website for first time: why this breach matters</title>
+      <link>https://www.nature.com/articles/d41586-026-03024-z</link>
+      <guid isPermaLink="false">musement:pool:a56e2a372353750f027bcaeddef42840653bad25c498ce2be7a6c07820933ef5</guid>
+      <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 24 September 2026; doi:10.1038/d41586-026-03024-z An OpenAI agent accessed secure data on an Australian health-care website, but the incident wasn’t reported for months.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03024-z">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a56e2a372353750f027bcaeddef42840653bad25c498ce2be7a6c07820933ef5&amp;body=Item%3A%20%22AI%20agent%20hacks%20government%20website%20for%20first%20time%3A%20why%20this%20breach%20matters%22%0AFingerprint%3A%20a56e2a372353750f027bcaeddef42840653bad25c498ce2be7a6c07820933ef5%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Daily briefing: Will AI really be the death of us all?</title>
+      <link>https://www.nature.com/articles/d41586-026-03029-8</link>
+      <guid isPermaLink="false">musement:pool:864d16bbc21d79736c6a436677abe55572c3d92ca16760d812352ffcc0229229</guid>
+      <pubDate>Thu, 24 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Jacob Smith</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 24 September 2026; doi:10.1038/d41586-026-03029-8 Nature unpacks why AI companies are calling for a slowdown. Plus, the best clock ever and a new, unusual phase of boron.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03029-8">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20864d16bbc21d79736c6a436677abe55572c3d92ca16760d812352ffcc0229229&amp;body=Item%3A%20%22Daily%20briefing%3A%20Will%20AI%20really%20be%20the%20death%20of%20us%20all%3F%22%0AFingerprint%3A%20864d16bbc21d79736c6a436677abe55572c3d92ca16760d812352ffcc0229229%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Show HN: Make cursed fonts like Times New Bastard</title>
+      <link>https://bastardica.mitpit.com</link>
+      <guid isPermaLink="false">musement:pool:f03b8aa461cf74976d5ebab569935c1a15fe4c231983790243ad7b1fc0bad427</guid>
+      <pubDate>Wed, 23 Sep 2026 22:53:28 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> MitPitt</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>A joke tool that abuses OpenType&apos;s ligature feature to mix fonts. It works pretty fast on client-side by loading Python in WASM. Comments URL: https://news.ycombinator.com/item?id=49823738 Points: 409 # Comments: 57</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://bastardica.mitpit.com">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20f03b8aa461cf74976d5ebab569935c1a15fe4c231983790243ad7b1fc0bad427&amp;body=Item%3A%20%22Show%20HN%3A%20Make%20cursed%20fonts%20like%20Times%20New%20Bastard%22%0AFingerprint%3A%20f03b8aa461cf74976d5ebab569935c1a15fe4c231983790243ad7b1fc0bad427%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Toyota is taking the Corolla electric</title>
+      <link>https://electrek.co/2026/09/23/toyota-best-selling-corolla-electric/</link>
+      <guid isPermaLink="false">musement:pool:1fe1f021a895e0f28beedd1fd144cf45822ba4dbb888b6e7439325b3c3839baf</guid>
+      <pubDate>Wed, 23 Sep 2026 22:37:28 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> cisc</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Article URL: https://electrek.co/2026/09/23/toyota-best-selling-corolla-electric/ Comments URL: https://news.ycombinator.com/item?id=49823568 Points: 175 # Comments: 256</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://electrek.co/2026/09/23/toyota-best-selling-corolla-electric/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%201fe1f021a895e0f28beedd1fd144cf45822ba4dbb888b6e7439325b3c3839baf&amp;body=Item%3A%20%22Toyota%20is%20taking%20the%20Corolla%20electric%22%0AFingerprint%3A%201fe1f021a895e0f28beedd1fd144cf45822ba4dbb888b6e7439325b3c3839baf%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Author Correction: Large recoverable elastic energy in chiral metamaterials via twist buckling</title>
+      <link>https://www.nature.com/articles/s41586-026-11189-w</link>
+      <guid isPermaLink="false">musement:pool:ae5af5f533eb4390f5b7839b55efe5444056e2ac2b4169fc1198ae3c29b7ac44</guid>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 23 September 2026; doi:10.1038/s41586-026-11189-w Author Correction: Large recoverable elastic energy in chiral metamaterials via twist buckling</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/s41586-026-11189-w">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20ae5af5f533eb4390f5b7839b55efe5444056e2ac2b4169fc1198ae3c29b7ac44&amp;body=Item%3A%20%22Author%20Correction%3A%20Large%20recoverable%20elastic%20energy%20in%20chiral%20metamaterials%20via%20twist%20buckling%22%0AFingerprint%3A%20ae5af5f533eb4390f5b7839b55efe5444056e2ac2b4169fc1198ae3c29b7ac44%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Competition heats up in the regenerative-medicine ranks</title>
+      <link>https://www.nature.com/articles/d41586-026-02856-z</link>
+      <guid isPermaLink="false">musement:pool:8e85e441238cfabc723be0dcb4bec6203141b1da08155bd4feb8a2b921bb7b8e</guid>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 23 September 2026; doi:10.1038/d41586-026-02856-z The United States leads, but China poses strong competition, according to the latest Nature Index data.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02856-z">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%208e85e441238cfabc723be0dcb4bec6203141b1da08155bd4feb8a2b921bb7b8e&amp;body=Item%3A%20%22Competition%20heats%20up%20in%20the%20regenerative-medicine%20ranks%22%0AFingerprint%3A%208e85e441238cfabc723be0dcb4bec6203141b1da08155bd4feb8a2b921bb7b8e%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] A quadruped robot designed to complete a marathon on a single battery charge</title>
+      <link>https://www.nature.com/articles/s41586-026-11102-5</link>
+      <guid isPermaLink="false">musement:pool:4ed80f180372b0d5d76a471e252c098388fed1f5d4214b016559179c55720ecf</guid>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 23 September 2026; doi:10.1038/s41586-026-11102-5 RAIBO2, an energy-efficient quadruped robot, completed a full marathon in 4 hours, 19 minutes and 52 seconds on a single battery charge, achieving a total cost of transport of 0.25 that surpasses the human benchmark of 0.37.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/s41586-026-11102-5">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%204ed80f180372b0d5d76a471e252c098388fed1f5d4214b016559179c55720ecf&amp;body=Item%3A%20%22A%20quadruped%20robot%20designed%20to%20complete%20a%20marathon%20on%20a%20single%20battery%20charge%22%0AFingerprint%3A%204ed80f180372b0d5d76a471e252c098388fed1f5d4214b016559179c55720ecf%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] ‘Remarkably encouraging’: stem-cell treatments for autoimmune diseases enter new phase</title>
+      <link>https://www.nature.com/articles/d41586-026-02855-0</link>
+      <guid isPermaLink="false">musement:pool:cae603cf5f141ac2a421d8f2ac05d6d51ea2a76eed0798393768ed6b6184c0b4</guid>
+      <pubDate>Wed, 23 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Rachel Nuwer</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 23 September 2026; doi:10.1038/d41586-026-02855-0 Scientists are working to transform the body’s most versatile cells into viable therapies, but the challenge of immunosuppression looms.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02855-0">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20cae603cf5f141ac2a421d8f2ac05d6d51ea2a76eed0798393768ed6b6184c0b4&amp;body=Item%3A%20%22%E2%80%98Remarkably%20encouraging%E2%80%99%3A%20stem-cell%20treatments%20for%20autoimmune%20diseases%20enter%20new%20phase%22%0AFingerprint%3A%20cae603cf5f141ac2a421d8f2ac05d6d51ea2a76eed0798393768ed6b6184c0b4%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] China punishes prominent academics exposed by research sleuth</title>
+      <link>https://www.nature.com/articles/d41586-026-02890-x</link>
+      <guid isPermaLink="false">musement:pool:a8d93008e0679b1286315d4b18f4bbacd71be682775c37feeed2a64c34deaa6a</guid>
+      <pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Xiaoying You</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 21 September 2026; doi:10.1038/d41586-026-02890-x Several scientists investigated for research-integrity violations by video-blogger ‘Student Geng’ have now faced disciplinary measures. The penalties are part of a misconduct crackdown on 31 research teams.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02890-x">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a8d93008e0679b1286315d4b18f4bbacd71be682775c37feeed2a64c34deaa6a&amp;body=Item%3A%20%22China%20punishes%20prominent%20academics%20exposed%20by%20research%20sleuth%22%0AFingerprint%3A%20a8d93008e0679b1286315d4b18f4bbacd71be682775c37feeed2a64c34deaa6a%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] &apos;Epigenetic&apos; editing is here: gene-tagging technique banishes hepatitis B virus</title>
+      <link>https://www.nature.com/articles/d41586-026-02981-9</link>
+      <guid isPermaLink="false">musement:pool:7e697d620e5d468473f165f634f2fe307fe20efd0f9d46fd684c0017081c2eec</guid>
+      <pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Miryam Naddaf</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 21 September 2026; doi:10.1038/d41586-026-02981-9 Technique uses chemical tags to shut down viral DNA lurking in host’s genome.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02981-9">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%207e697d620e5d468473f165f634f2fe307fe20efd0f9d46fd684c0017081c2eec&amp;body=Item%3A%20%22&apos;Epigenetic&apos;%20editing%20is%20here%3A%20gene-tagging%20technique%20banishes%20hepatitis%20B%20virus%22%0AFingerprint%3A%207e697d620e5d468473f165f634f2fe307fe20efd0f9d46fd684c0017081c2eec%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Briefing Chat: Evidence mounts for hidden chambers beyond Tutankhamun&apos;s tomb</title>
+      <link>https://www.nature.com/articles/d41586-026-02984-6</link>
+      <guid isPermaLink="false">musement:pool:8f0c35049584c8eb0962e83a8ff14577275c491e3dabe7d83c6673350c4b84e6</guid>
+      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 18 September 2026; doi:10.1038/d41586-026-02984-6 Nature staff discuss data that could point to Nefertiti’s burial place — plus, the implant that translates brain activity into speech and gestures.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02984-6">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%208f0c35049584c8eb0962e83a8ff14577275c491e3dabe7d83c6673350c4b84e6&amp;body=Item%3A%20%22Briefing%20Chat%3A%20Evidence%20mounts%20for%20hidden%20chambers%20beyond%20Tutankhamun&apos;s%20tomb%22%0AFingerprint%3A%208f0c35049584c8eb0962e83a8ff14577275c491e3dabe7d83c6673350c4b84e6%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Daily briefing: How to turn a paper into an AI agent</title>
+      <link>https://www.nature.com/articles/d41586-026-02994-4</link>
+      <guid isPermaLink="false">musement:pool:3df19a6440064d6e3cc0a1ca89e431c266261f69a75f35127cf6a3c3015cf399</guid>
+      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Flora Graham</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 18 September 2026; doi:10.1038/d41586-026-02994-4 A new tool is designed to help researchers interact with published papers. Plus, promising news for an RNA-based treatment for ALS and how psychoactive drugs might have shaped pre-Incan culture.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02994-4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%203df19a6440064d6e3cc0a1ca89e431c266261f69a75f35127cf6a3c3015cf399&amp;body=Item%3A%20%22Daily%20briefing%3A%20How%20to%20turn%20a%20paper%20into%20an%20AI%20agent%22%0AFingerprint%3A%203df19a6440064d6e3cc0a1ca89e431c266261f69a75f35127cf6a3c3015cf399%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] First for RNA therapy: man with rare motor-neuron disease improves after treatment</title>
+      <link>https://www.nature.com/articles/d41586-026-02945-z</link>
+      <guid isPermaLink="false">musement:pool:68aa61a3f49f33d6b234ec7a51bf41456a35122669014349aa0f8540f80dc3a7</guid>
+      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Rachel Fieldhouse</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 18 September 2026; doi:10.1038/d41586-026-02945-z Gene-targeting treatments could be used to treat other people with rare forms of amyotrophic lateral sclerosis (ALS).</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02945-z">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2068aa61a3f49f33d6b234ec7a51bf41456a35122669014349aa0f8540f80dc3a7&amp;body=Item%3A%20%22First%20for%20RNA%20therapy%3A%20man%20with%20rare%20motor-neuron%20disease%20improves%20after%20treatment%22%0AFingerprint%3A%2068aa61a3f49f33d6b234ec7a51bf41456a35122669014349aa0f8540f80dc3a7%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Author Correction: Genomic deletion of malic enzyme 2 confers collateral lethality in pancreatic cancer</title>
+      <link>https://www.nature.com/articles/s41586-026-11134-x</link>
+      <guid isPermaLink="false">musement:pool:a1240f4d89e47b7a8e27ed6ad1881e0c7ba76121e0a3ffaf4e4a80114a8ba407</guid>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 17 September 2026; doi:10.1038/s41586-026-11134-x Author Correction: Genomic deletion of malic enzyme 2 confers collateral lethality in pancreatic cancer</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/s41586-026-11134-x">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a1240f4d89e47b7a8e27ed6ad1881e0c7ba76121e0a3ffaf4e4a80114a8ba407&amp;body=Item%3A%20%22Author%20Correction%3A%20Genomic%20deletion%20of%20malic%20enzyme%202%20confers%20collateral%20lethality%20in%20pancreatic%20cancer%22%0AFingerprint%3A%20a1240f4d89e47b7a8e27ed6ad1881e0c7ba76121e0a3ffaf4e4a80114a8ba407%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
   </channel>
 </rss>
