@@ -5,8 +5,32 @@
     <link>https://zhenghe-md.github.io/musement</link>
     <description>Decadal, timeless knowledge and enduring principles</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 15 Oct 2026 00:14:37 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 16 Oct 2026 00:12:45 GMT</lastBuildDate>
     <atom:link href="https://zhenghe-md.github.io/musement/pool-evergreen.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Matt Pocock] Mutation testing is AWESOME</title>
+      <link>https://www.youtube.com/shorts/djSbndoByr8</link>
+      <guid isPermaLink="false">musement:pool:91ceaf86a4b732bba3ea461e6548c9a272113b4072411b52fc46d977ebf455d6</guid>
+      <pubDate>Wed, 14 Oct 2026 13:34:26 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>امتلاك مجموعة اختبارات عالية الجودة أمر ضروري للوكلاء، لكن كيف تعرف أن مجموعة اختباراتك هي الأفضل ممكنة؟ حسناً، إحدى طرق تحسين مجموعة اختباراتك هي إجراء اختبار الطفرات عليها. ما يفعله اختبار الطفرات هو النظر إلى الكود المصدري الخاص بك، وإجراء تغييرات &amp;quot;طفرات &amp;quot; عليه. لذا، هنا، قام بتعديل نص JavaScript هذا ليصبح مجرد نص فارغ. بعد ذلك، سيقوم بإعادة تشغيل اختباراتك ليرى ما إذا كانت ستفشل. وكل واحدة من هذه الطفرات التي تنجو من اختباراتك، تُسمى طفرة ناجية. وهي طفرة يجب القضاء عليها. هذا يمنح </p>
+<p><strong>Estimated Time:</strong> 1 min (video)</p>
+<hr/>
+<p><a href="https://www.youtube.com/shorts/djSbndoByr8">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2091ceaf86a4b732bba3ea461e6548c9a272113b4072411b52fc46d977ebf455d6&amp;body=Item%3A%20%22Mutation%20testing%20is%20AWESOME%22%0AFingerprint%3A%2091ceaf86a4b732bba3ea461e6548c9a272113b4072411b52fc46d977ebf455d6%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Huberman Lab] How to Rewire Your Brain to Crave Healthy Foods</title>
+      <link>https://www.youtube.com/shorts/xZAsG5MShnk</link>
+      <guid isPermaLink="false">musement:pool:cbdd6fb1692690028ccab259bfd50afe567bcd41426555e6d19efb86a146e79e</guid>
+      <pubDate>Tue, 13 Oct 2026 22:15:32 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Huberman Lab | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>إذا تناولت أطعمة صحية وأعجبني مذاقها، أجد أنني أشتهي تلك الأطعمة ولا أميل لاشتهاء غيرها، على الأرجح لأنني أشعر بالشبع. لست جائعاً بشكل مفرط. ولكن هل هناك طريقة يمكننا بها إعادة معايرة هذا النظام؟ يبدو أن هناك طريقة. &amp;gt;&amp;gt; أعتقد ذلك. أعني أن الأمثلة التي تذكرها منطقية جداً، فالأشخاص الذين يستهلكون الكثير من السكر ويتوقفون عن تناوله أو يقللون منه كثيراً، تتغير لديهم التفضيلات. فأنت تعلم، الشيء الذي كانوا يستمتعون به عادةً يصبح الآن شديد الحلاوة بالنسبة لهم. لذا، هناك الكثير من المرونة فيما يتعل</p>
+<p><strong>Estimated Time:</strong> 1 min (video)</p>
+<hr/>
+<p><a href="https://www.youtube.com/shorts/xZAsG5MShnk">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20cbdd6fb1692690028ccab259bfd50afe567bcd41426555e6d19efb86a146e79e&amp;body=Item%3A%20%22How%20to%20Rewire%20Your%20Brain%20to%20Crave%20Healthy%20Foods%22%0AFingerprint%3A%20cbdd6fb1692690028ccab259bfd50afe567bcd41426555e6d19efb86a146e79e%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
     <item>
       <title>[Nature News] Lead-tainted teeth reveal medieval mines’ unequal toll</title>
       <link>https://www.nature.com/articles/d41586-026-03236-3</link>
@@ -56,16 +80,16 @@
 <p><a href="https://www.youtube.com/watch?v=NiCgcUTL9_Q">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a7cc8ecb440ea1fc9d89b9bf5234127b646cb5d547a2da6a808030075bce7cc7&amp;body=Item%3A%20%22The%20Absurd%20Engineering%20Behind%20the%20Internet%22%0AFingerprint%3A%20a7cc8ecb440ea1fc9d89b9bf5234127b646cb5d547a2da6a808030075bce7cc7%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] Antiviral immunity via telomerase-like reverse transcription in bacteria</title>
-      <link>https://www.nature.com/articles/s41586-026-11250-8</link>
-      <guid isPermaLink="false">musement:pool:26292d825d1a5134eed818265e6296c795299b63a55acaf355b631172046741f</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+      <title>[Huberman Lab] How Food Choices Shape Memory, Cognition &amp;amp; Cravings | Dr. Scott Kanoski</title>
+      <link>https://www.youtube.com/watch?v=PXHRYbr3mp4</link>
+      <guid isPermaLink="false">musement:pool:983bf757f3a4f774cefa0e1a15d740b15f6dccaa66e7df70139fd21f96378b53</guid>
+      <pubDate>Mon, 12 Oct 2026 12:00:30 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Huberman Lab | <strong>Author:</strong> Unknown</p>
 <p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Nature, Published online: 12 October 2026; doi:10.1038/s41586-026-11250-8 Antiviral immunity via telomerase-like reverse transcription in bacteria</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<p>When I started studying how diet impacts neurocognition and memory function, the first model we were studying was a high sugar model. The animals basically had ad libitum access to a sugar solution about the same percentage of calories as a soft drink that we consume and otherwise they had healthy food and water. And with this model, the animals show hypocample dependent memory deficits when they&amp;#39;re older. And these seem to persist later into life even though they&amp;#39;re not consuming the su</p>
+<p><strong>Estimated Time:</strong> 122 min (video)</p>
 <hr/>
-<p><a href="https://www.nature.com/articles/s41586-026-11250-8">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2026292d825d1a5134eed818265e6296c795299b63a55acaf355b631172046741f&amp;body=Item%3A%20%22Antiviral%20immunity%20via%20telomerase-like%20reverse%20transcription%20in%20bacteria%22%0AFingerprint%3A%2026292d825d1a5134eed818265e6296c795299b63a55acaf355b631172046741f%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+<p><a href="https://www.youtube.com/watch?v=PXHRYbr3mp4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20983bf757f3a4f774cefa0e1a15d740b15f6dccaa66e7df70139fd21f96378b53&amp;body=Item%3A%20%22How%20Food%20Choices%20Shape%20Memory%2C%20Cognition%20%26amp%3B%20Cravings%20%7C%20Dr.%20Scott%20Kanoski%22%0AFingerprint%3A%20983bf757f3a4f774cefa0e1a15d740b15f6dccaa66e7df70139fd21f96378b53%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Hacker News] No Man Is an Island</title>
@@ -90,6 +114,18 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://blog.bawolf.com/p/you-might-want-to-try-being-less">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20d73d433a92c68c10e60b750f511e010bf4c4337ba959c9b2ebdf256cfce501e5&amp;body=Item%3A%20%22You%20might%20want%20to%20try%20being%20less%20creative%22%0AFingerprint%3A%20d73d433a92c68c10e60b750f511e010bf4c4337ba959c9b2ebdf256cfce501e5%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Show HN: The rarest tech books and docs you&apos;ve probably never read</title>
+      <link>https://readrare.com/</link>
+      <guid isPermaLink="false">musement:pool:876449a0944e93d0a72196e6ed45e76ecc7d41e0ab2eae638b24f20200de4642</guid>
+      <pubDate>Fri, 09 Oct 2026 17:39:44 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> miletus</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Article URL: https://readrare.com/ Comments URL: https://news.ycombinator.com/item?id=50024055 Points: 55 # Comments: 9</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://readrare.com/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20876449a0944e93d0a72196e6ed45e76ecc7d41e0ab2eae638b24f20200de4642&amp;body=Item%3A%20%22Show%20HN%3A%20The%20rarest%20tech%20books%20and%20docs%20you&apos;ve%20probably%20never%20read%22%0AFingerprint%3A%20876449a0944e93d0a72196e6ed45e76ecc7d41e0ab2eae638b24f20200de4642%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Hacker News] Triple-A Minesweeper</title>
@@ -140,6 +176,30 @@
 <p><a href="https://www.nature.com/articles/d41586-026-03116-w">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%205a468a8d74d655555a5ea572f04363fbec0db183c61bdd42d2f7198d7fd7d7c1&amp;body=Item%3A%20%22Five%20movements%20from%20the%20edge%20of%20the%20singularity%22%0AFingerprint%3A%205a468a8d74d655555a5ea572f04363fbec0db183c61bdd42d2f7198d7fd7d7c1%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
+      <title>[Matt Pocock] Don&apos;t underestimate the communication barrier</title>
+      <link>https://www.youtube.com/shorts/LGj1oUidC7Q</link>
+      <guid isPermaLink="false">musement:pool:12ba7f275c2c072c459b6a755220659b4562d3838498390be878e1ab95e71864</guid>
+      <pubDate>Thu, 08 Oct 2026 14:22:26 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>أكثر ما يثير جنوني هو أن الناس يقللون ببساطة، وبشكل كبير، من شأن فجوة التواصل بينهم وبين الوكلاء. عندما تطلب من الوكيل القيام بأشياء، أليس كذلك؟ فهو يشبه زميلاً في العمل أو شخصاً توظفه ليقوم بعمل ما من أجلك، أو ليكتب لك بعض الأكواد البرمجية. وكما هو الحال عند العمل مع موظف، توجد حاجز تواصل بينك وبين الوكيل. والأمر المتعلق بهذا الحاجز هو أنه لن يختفي مع تحسن النماذج. لن يعرف النموذج أبداً ما يدور في ذهنك بالضبط. لذا، سيتعين عليك دائماً التحسين وتجاوز حاجز التواصل هذا. هذا لأنها ليست مشكلة نموذج، </p>
+<p><strong>Estimated Time:</strong> 1 min (video)</p>
+<hr/>
+<p><a href="https://www.youtube.com/shorts/LGj1oUidC7Q">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2012ba7f275c2c072c459b6a755220659b4562d3838498390be878e1ab95e71864&amp;body=Item%3A%20%22Don&apos;t%20underestimate%20the%20communication%20barrier%22%0AFingerprint%3A%2012ba7f275c2c072c459b6a755220659b4562d3838498390be878e1ab95e71864%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Huberman Lab] Essentials: Manage Stress &amp;amp; Build Resilience | Dr. Elissa Epel</title>
+      <link>https://www.youtube.com/watch?v=RqMWvhvt0DQ</link>
+      <guid isPermaLink="false">musement:pool:1e94f0c2539a4268f7e29a8ddb6953e9382abb07c93941eb312951fd1c0c65ec</guid>
+      <pubDate>Thu, 08 Oct 2026 12:00:29 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Huberman Lab | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>مرحبًا بكم في &amp;quot; أساسيات مختبر هوبرمان&amp;quot;، حيث نستعرض حلقاتنا السابقة لتقديم الأدوات الأكثر فاعلية والمستندة إلى العلم من أجل الصحة العقلية والجسدية والأداء. أنا أندرو هوبرمان، وأنا أستاذ في علم الأحياء العصبي وطب العيون في كلية الطب بجامعة ستانفورد. والآن، ننتقل إلى نقاشي مع الدكتورة إليسا إيبل. دكتورة إيبل، أهلاً بكِ. &amp;gt;&amp;gt; شكرًا لك. &amp;gt;&amp;gt; سعيد جدًا بوجودكِ معنا هنا. أود أن نبدأ بأن تشرحي لنا قليلاً عن أشكال التوتر المختلفة. كما تعلمين، نسمع أن التوتر سيء، وأنه قد يقتلنا، ولا أحد </p>
+<p><strong>Estimated Time:</strong> 31 min (video)</p>
+<hr/>
+<p><a href="https://www.youtube.com/watch?v=RqMWvhvt0DQ">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%201e94f0c2539a4268f7e29a8ddb6953e9382abb07c93941eb312951fd1c0c65ec&amp;body=Item%3A%20%22Essentials%3A%20Manage%20Stress%20%26amp%3B%20Build%20Resilience%20%7C%20Dr.%20Elissa%20Epel%22%0AFingerprint%3A%201e94f0c2539a4268f7e29a8ddb6953e9382abb07c93941eb312951fd1c0c65ec%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
       <title>[Nature News] How we ditched presentations and embraced silence in our lab meetings</title>
       <link>https://www.nature.com/articles/d41586-026-02836-3</link>
       <guid isPermaLink="false">musement:pool:a24b721cd8062f4d2fdb7bc688582a804050da54fce7f191d36f909b0f129757</guid>
@@ -174,6 +234,18 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-03069-0">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%202328d7753f8144ab247b95988e940fefe52cdbb61bc2fb33b530a84f357dcd8c&amp;body=Item%3A%20%22An%20early%20predecessor%20to%20mammals%20could%20swim%2C%20suckle%20and%20swallow%22%0AFingerprint%3A%202328d7753f8144ab247b95988e940fefe52cdbb61bc2fb33b530a84f357dcd8c%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Australia’s bush fires got worse after British colonization — this is why</title>
+      <link>https://www.nature.com/articles/d41586-026-03184-y</link>
+      <guid isPermaLink="false">musement:pool:6693ae8e5b4688d25fb9628dc38f532c7f2d8336151c0a5e722d4ac493b91cb2</guid>
+      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> James Dinneen</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Nature, Published online: 07 October 2026; doi:10.1038/d41586-026-03184-y The suppression of Indigenous burning practices probably spurred the growth of flammable forests.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03184-y">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%206693ae8e5b4688d25fb9628dc38f532c7f2d8336151c0a5e722d4ac493b91cb2&amp;body=Item%3A%20%22Australia%E2%80%99s%20bush%20fires%20got%20worse%20after%20British%20colonization%20%E2%80%94%20this%20is%20why%22%0AFingerprint%3A%206693ae8e5b4688d25fb9628dc38f532c7f2d8336151c0a5e722d4ac493b91cb2%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] Scientists take a radiometer for a spin in a hot-air balloon</title>
@@ -294,18 +366,6 @@
 <p><strong>Estimated Time:</strong> 97 min (podcast)</p>
 <hr/>
 <p><a href="https://www.dwarkesh.com/p/si-sheppard">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%205a5b19102292d48de42735da0b798aff6ebe71ab8051abcf6326f26a4ad985a4&amp;body=Item%3A%20%22Si%20Sheppard%20%E2%80%93%20How%20did%20a%20few%20hundred%20Spanish%20soldiers%20topple%20two%20empires%3F%22%0AFingerprint%3A%205a5b19102292d48de42735da0b798aff6ebe71ab8051abcf6326f26a4ad985a4%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Huberman Lab] Tools to Improve Your Focus &amp;amp; Concentration | Huberman Lab Essentials</title>
-      <link>https://www.youtube.com/watch?v=8e3RC1L5V_Y</link>
-      <guid isPermaLink="false">musement:pool:e538e62e620cfb7b682533af3eb4424c8c4d261713fc524d1f8da0a1f7081292</guid>
-      <pubDate>Thu, 01 Oct 2026 12:00:35 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Huberman Lab | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>مرحبًا بكم في أساسيات مختبر هوبرمان، حيث نستعرض الحلقات السابقة لاستخلاص أكثر الأدوات العلمية فعالية وقابلية للتطبيق لتحسين الصحة العقلية والبدنية والأداء. أنا أندرو هوبرمان، أستاذ علم الأحياء العصبية وطب العيون في كلية الطب بجامعة ستانفورد. نناقش اليوم التركيز والانتباه والأدوات المتاحة لتحسين قدرتك على التركيز. ستتيح لك هذه الأدوات الاستفادة من الكيمياء العصبية والدوائر العصبية داخل دماغك وجسمك، والتي أثبتت الدراسات العلمية الموثوقة أنها قادرة على تحسين قدراتك على التركيز بشكل ملحوظ. لأعطيكم ل</p>
-<p><strong>Estimated Time:</strong> 37 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/watch?v=8e3RC1L5V_Y">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20e538e62e620cfb7b682533af3eb4424c8c4d261713fc524d1f8da0a1f7081292&amp;body=Item%3A%20%22Tools%20to%20Improve%20Your%20Focus%20%26amp%3B%20Concentration%20%7C%20Huberman%20Lab%20Essentials%22%0AFingerprint%3A%20e538e62e620cfb7b682533af3eb4424c8c4d261713fc524d1f8da0a1f7081292%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] The buck stops with me</title>
@@ -546,66 +606,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-02441-4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%204c6f99b416dbfd931e0f097227cb85ba04d6521fff7c45fca6fcd7f76729582d&amp;body=Item%3A%20%22How%20do%20I%20change%20labs%20gracefully%20during%20my%20PhD%3F%22%0AFingerprint%3A%204c6f99b416dbfd931e0f097227cb85ba04d6521fff7c45fca6fcd7f76729582d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Veritasium] Heating A Ball Just By Squeezing It</title>
-      <link>https://www.youtube.com/shorts/hPoJWjJ9Ao8</link>
-      <guid isPermaLink="false">musement:pool:6e4d3f09d80c1a9d0e7681a76a283e79210798f789d32c1ab8ffcc9a95e35540</guid>
-      <pubDate>Fri, 18 Sep 2026 13:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Veritasium | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Europa&amp;#39;s orbit around Jupiter isn&amp;#39;t a perfect circle. This is because Io, Europa, and Ganymede are all in orbital resonance. Each time Ganymede completes one [music] orbit, Europa completes two, and Io four. Because of that, Io tugs Europa inward on one side of the orbit, while Ganymede pulls it out on the other, making its orbit more eccentric. Now, Jupiter&amp;#39;s pull is stronger on the closer side of the orbit than on the farther side. So, Europa is constantly being stretched [music] a</p>
-<p><strong>Estimated Time:</strong> 1 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/shorts/hPoJWjJ9Ao8">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%206e4d3f09d80c1a9d0e7681a76a283e79210798f789d32c1ab8ffcc9a95e35540&amp;body=Item%3A%20%22Heating%20A%20Ball%20Just%20By%20Squeezing%20It%22%0AFingerprint%3A%206e4d3f09d80c1a9d0e7681a76a283e79210798f789d32c1ab8ffcc9a95e35540%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] How research funding took me out of the lab and into leadership</title>
-      <link>https://www.nature.com/articles/d41586-026-02184-2</link>
-      <guid isPermaLink="false">musement:pool:4930f58b3b20d1cbdea2b03fb9dd5ab3ea2ff9d6596e45fb65197abba0d3055d</guid>
-      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Anna  Sandak</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Nature, Published online: 18 September 2026; doi:10.1038/d41586-026-02184-2 Landing two large grants caused Anna Sandak to take on a managerial role in her team and made her reflect on what it means to contribute to research.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-02184-2">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%204930f58b3b20d1cbdea2b03fb9dd5ab3ea2ff9d6596e45fb65197abba0d3055d&amp;body=Item%3A%20%22How%20research%20funding%20took%20me%20out%20of%20the%20lab%20and%20into%20leadership%22%0AFingerprint%3A%204930f58b3b20d1cbdea2b03fb9dd5ab3ea2ff9d6596e45fb65197abba0d3055d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Huberman Lab] Essentials: How to Assess &amp;amp; Improve All Aspects of Your Fitness | Dr. Andy Galpin</title>
-      <link>https://www.youtube.com/watch?v=VjaPWC4VPPU</link>
-      <guid isPermaLink="false">musement:pool:7bb4d18b687c149bc97860555e2b6bebfcdd634358f878b0935a888ef967675d</guid>
-      <pubDate>Thu, 17 Sep 2026 12:00:35 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Huberman Lab | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Welcome to Huberman Lab Essentials, [music] where we revisit past episodes for the most potent and actionable science-based tools for mental health, physical health, and performance. I&amp;#39;m Andrew Huberman and I&amp;#39;m a professor of neurobiology and opthalmology at Stanford School of Medicine. And now for my discussion with Dr. Andy Galpin. Dr. Professor Andy Galpin, super excited to have you here. You&amp;#39;re such an immense treasure trove of information on physical training and optimizing for </p>
-<p><strong>Estimated Time:</strong> 32 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/watch?v=VjaPWC4VPPU">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%207bb4d18b687c149bc97860555e2b6bebfcdd634358f878b0935a888ef967675d&amp;body=Item%3A%20%22Essentials%3A%20How%20to%20Assess%20%26amp%3B%20Improve%20All%20Aspects%20of%20Your%20Fitness%20%7C%20Dr.%20Andy%20Galpin%22%0AFingerprint%3A%207bb4d18b687c149bc97860555e2b6bebfcdd634358f878b0935a888ef967675d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Lex Fridman Podcast] #502 – Psychiatry, Insane Asylums, Mental Illness, ECT, Lobotomies, Freud &amp;#038; Jung</title>
-      <link>https://lexfridman.com/andrew-scull/?utm_source=rss&amp;#038;utm_medium=rss&amp;#038;utm_campaign=andrew-scull</link>
-      <guid isPermaLink="false">musement:pool:a4b04462ba82137067a74a04568e844ed553ff284ccc393eebfc4eb78df8fe01</guid>
-      <pubDate>Thu, 17 Sep 2026 00:40:49 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Lex Fridman Podcast | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Andrew Scull is a historian of psychiatry. Thank you for listening ❤ Check out our sponsors: https://lexfridman.com/sponsors/ep502-sc See below for timestamps, transcript, and to give feedback, submit questions, contact Lex, etc. Transcript: https://lexfridman.com/andrew-scull-transcript CONTACT LEX: Feedback &amp;#8211; give feedback to Lex: https://lexfridman.com/survey AMA &amp;#8211; submit questions, videos or call-in: https://lexfridman.com/ama Hiring &amp;#8211; join our team: https://lexfridman.com/</p>
-<p><strong>Estimated Time:</strong> 2 min (podcast)</p>
-<hr/>
-<p><a href="https://lexfridman.com/andrew-scull/?utm_source=rss&amp;#038;utm_medium=rss&amp;#038;utm_campaign=andrew-scull">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a4b04462ba82137067a74a04568e844ed553ff284ccc393eebfc4eb78df8fe01&amp;body=Item%3A%20%22%23502%20%E2%80%93%20Psychiatry%2C%20Insane%20Asylums%2C%20Mental%20Illness%2C%20ECT%2C%20Lobotomies%2C%20Freud%20%26%23038%3B%20Jung%22%0AFingerprint%3A%20a4b04462ba82137067a74a04568e844ed553ff284ccc393eebfc4eb78df8fe01%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Backups Aren&apos;t Simple</title>
-      <link>https://filipovski.net/2026/09/16/backups-arent-simple.html</link>
-      <guid isPermaLink="false">musement:pool:ec59fc440715f439a843e9a3f85531fec551dfcc4749232cba57365c8ff64a02</guid>
-      <pubDate>Wed, 16 Sep 2026 20:27:16 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> afilipovski</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Article URL: https://filipovski.net/2026/09/16/backups-arent-simple.html Comments URL: https://news.ycombinator.com/item?id=49732513 Points: 52 # Comments: 20</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://filipovski.net/2026/09/16/backups-arent-simple.html">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20ec59fc440715f439a843e9a3f85531fec551dfcc4749232cba57365c8ff64a02&amp;body=Item%3A%20%22Backups%20Aren&apos;t%20Simple%22%0AFingerprint%3A%20ec59fc440715f439a843e9a3f85531fec551dfcc4749232cba57365c8ff64a02%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
   </channel>
 </rss>
