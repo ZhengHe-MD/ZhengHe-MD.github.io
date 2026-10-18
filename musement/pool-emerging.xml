@@ -5,8 +5,104 @@
     <link>https://zhenghe-md.github.io/musement</link>
     <description>Multi-year and monthly paradigm shifts, architectural deep-dives, and podcasts</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 17 Oct 2026 00:13:37 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 18 Oct 2026 00:14:02 GMT</lastBuildDate>
     <atom:link href="https://zhenghe-md.github.io/musement/pool-emerging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Hacker News] Why harnesses matter for energy (and token) efficiency</title>
+      <link>https://neuralwatt.com/news/why-harnesses-matter-for-energy-efficiency</link>
+      <guid isPermaLink="false">musement:pool:30a2dfe8e10c777c45ccfea96af787c100bc2edc88a5e01147c462c7ac0e8c11</guid>
+      <pubDate>Fri, 16 Oct 2026 21:01:23 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> ccgibson</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Article URL: https://neuralwatt.com/news/why-harnesses-matter-for-energy-efficiency Comments URL: https://news.ycombinator.com/item?id=50124642 Points: 32 # Comments: 11</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://neuralwatt.com/news/why-harnesses-matter-for-energy-efficiency">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2030a2dfe8e10c777c45ccfea96af787c100bc2edc88a5e01147c462c7ac0e8c11&amp;body=Item%3A%20%22Why%20harnesses%20matter%20for%20energy%20(and%20token)%20efficiency%22%0AFingerprint%3A%2030a2dfe8e10c777c45ccfea96af787c100bc2edc88a5e01147c462c7ac0e8c11%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] How the Claude Code team does code review</title>
+      <link>https://claude.dev/blog/solving-code-review-at-anthropic/</link>
+      <guid isPermaLink="false">musement:pool:c7dfeeeb6dfb1916550c27a8b4f77f3b7baa83e8ef5781803e7af6b2ed9ab700</guid>
+      <pubDate>Fri, 16 Oct 2026 19:04:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> pretext</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Article URL: https://claude.dev/blog/solving-code-review-at-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50122951 Points: 206 # Comments: 191</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://claude.dev/blog/solving-code-review-at-anthropic/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20c7dfeeeb6dfb1916550c27a8b4f77f3b7baa83e8ef5781803e7af6b2ed9ab700&amp;body=Item%3A%20%22How%20the%20Claude%20Code%20team%20does%20code%20review%22%0AFingerprint%3A%20c7dfeeeb6dfb1916550c27a8b4f77f3b7baa83e8ef5781803e7af6b2ed9ab700%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Claude reveals ECDSA curve origins</title>
+      <link>https://www.anthropic.com/research/ecdsa-curve-origins</link>
+      <guid isPermaLink="false">musement:pool:918cdd953ecffda0b6789e24ddbbf1c913da8d7c807a36ec29e5347c016ec4a9</guid>
+      <pubDate>Fri, 16 Oct 2026 18:55:59 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> ahlCVA</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>https://words.filippo.io/seeds-solved/ Comments URL: https://news.ycombinator.com/item?id=50122800 Points: 608 # Comments: 252</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.anthropic.com/research/ecdsa-curve-origins">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20918cdd953ecffda0b6789e24ddbbf1c913da8d7c807a36ec29e5347c016ec4a9&amp;body=Item%3A%20%22Claude%20reveals%20ECDSA%20curve%20origins%22%0AFingerprint%3A%20918cdd953ecffda0b6789e24ddbbf1c913da8d7c807a36ec29e5347c016ec4a9%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] C++26: The New Debugging Header</title>
+      <link>https://www.sandordargo.com/blog/2026/09/30/cpp26-debugging</link>
+      <guid isPermaLink="false">musement:pool:9718abb803a3dfbc112701d79407c0354a38fb80bf5e1bc10a611896bbf664c4</guid>
+      <pubDate>Fri, 16 Oct 2026 18:52:39 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> jandeboevrie</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Article URL: https://www.sandordargo.com/blog/2026/09/30/cpp26-debugging Comments URL: https://news.ycombinator.com/item?id=50122736 Points: 59 # Comments: 5</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.sandordargo.com/blog/2026/09/30/cpp26-debugging">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%209718abb803a3dfbc112701d79407c0354a38fb80bf5e1bc10a611896bbf664c4&amp;body=Item%3A%20%22C%2B%2B26%3A%20The%20New%20Debugging%20Header%22%0AFingerprint%3A%209718abb803a3dfbc112701d79407c0354a38fb80bf5e1bc10a611896bbf664c4%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Designing more efficient quantum circuits with Claude</title>
+      <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
+      <guid isPermaLink="false">musement:pool:d0817155767aa3ab43456e96e09abceaa12a42ca0623f397f41bb639eda1a0df</guid>
+      <pubDate>Fri, 16 Oct 2026 18:00:18 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> pretext</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Article URL: https://www.anthropic.com/research/designing-efficient-quantum-circuits Comments URL: https://news.ycombinator.com/item?id=50121939 Points: 86 # Comments: 18</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.anthropic.com/research/designing-efficient-quantum-circuits">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20d0817155767aa3ab43456e96e09abceaa12a42ca0623f397f41bb639eda1a0df&amp;body=Item%3A%20%22Designing%20more%20efficient%20quantum%20circuits%20with%20Claude%22%0AFingerprint%3A%20d0817155767aa3ab43456e96e09abceaa12a42ca0623f397f41bb639eda1a0df%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] 90% of US working hours are spent on tasks not covered well by AI benchmarks</title>
+      <link>https://www.mercor.com/research/labor-index/benchmark-map/</link>
+      <guid isPermaLink="false">musement:pool:6b10edb38f7953beed932e3b1abd178db71de3daf0478c670161be8e274bcb7d</guid>
+      <pubDate>Fri, 16 Oct 2026 17:08:38 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> speckx</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Article URL: https://www.mercor.com/research/labor-index/benchmark-map/ Comments URL: https://news.ycombinator.com/item?id=50121179 Points: 374 # Comments: 322</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.mercor.com/research/labor-index/benchmark-map/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%206b10edb38f7953beed932e3b1abd178db71de3daf0478c670161be8e274bcb7d&amp;body=Item%3A%20%2290%25%20of%20US%20working%20hours%20are%20spent%20on%20tasks%20not%20covered%20well%20by%20AI%20benchmarks%22%0AFingerprint%3A%206b10edb38f7953beed932e3b1abd178db71de3daf0478c670161be8e274bcb7d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] JPEG XL vs. AVIF for web use-cases</title>
+      <link>https://jakearchibald.com/2026/jpeg-xl-vs-avif/</link>
+      <guid isPermaLink="false">musement:pool:f84f7d825df2cf78053caebe1d877489bf1255be711199417905c1daa1e17c6a</guid>
+      <pubDate>Fri, 16 Oct 2026 16:12:02 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> farlight</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Article URL: https://jakearchibald.com/2026/jpeg-xl-vs-avif/ Comments URL: https://news.ycombinator.com/item?id=50120224 Points: 184 # Comments: 142</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://jakearchibald.com/2026/jpeg-xl-vs-avif/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20f84f7d825df2cf78053caebe1d877489bf1255be711199417905c1daa1e17c6a&amp;body=Item%3A%20%22JPEG%20XL%20vs.%20AVIF%20for%20web%20use-cases%22%0AFingerprint%3A%20f84f7d825df2cf78053caebe1d877489bf1255be711199417905c1daa1e17c6a%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Big Fish: Exploiting a 37-Year-Old Kernel Bug in OpenBSD</title>
+      <link>https://calif.io/research/big-fish</link>
+      <guid isPermaLink="false">musement:pool:cb6af5990e3391b545bb0c73ab68048b86b691f39d96015215b59760357d5b4a</guid>
+      <pubDate>Fri, 16 Oct 2026 14:44:02 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> rs_rs_rs_rs_rs</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Article URL: https://calif.io/research/big-fish Comments URL: https://news.ycombinator.com/item?id=50118977 Points: 159 # Comments: 44</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://calif.io/research/big-fish">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20cb6af5990e3391b545bb0c73ab68048b86b691f39d96015215b59760357d5b4a&amp;body=Item%3A%20%22Big%20Fish%3A%20Exploiting%20a%2037-Year-Old%20Kernel%20Bug%20in%20OpenBSD%22%0AFingerprint%3A%20cb6af5990e3391b545bb0c73ab68048b86b691f39d96015215b59760357d5b4a%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
     <item>
       <title>[Matt Pocock] Give your agent a goal, and let it be creative</title>
       <link>https://www.youtube.com/shorts/fn3iRGgRuWU</link>
@@ -44,28 +140,16 @@
 <p><a href="https://www.youtube.com/shorts/9uSygtI-6lw">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20cb89b0c82a7f218979c5a2577cbd5ef3ca9b69b63ec6a11db3be6c7129176efb&amp;body=Item%3A%20%22Tell%20your%20agents%20to%20CARE%20about%20the%20codebase%22%0AFingerprint%3A%20cb89b0c82a7f218979c5a2577cbd5ef3ca9b69b63ec6a11db3be6c7129176efb%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Matt Pocock] Your skills are WAY TOO LONG</title>
-      <link>https://www.youtube.com/shorts/y81cjELJMI0</link>
-      <guid isPermaLink="false">musement:pool:cac8f3e79120ded8f3f0290a8f320ff9154c54c8e3ffeca241aec78c780d5c39</guid>
-      <pubDate>Tue, 13 Oct 2026 11:39:51 GMT</pubDate>
+      <title>[Matt Pocock] STOP running your checks in harness hooks</title>
+      <link>https://www.youtube.com/shorts/zgy8_ApYNDk</link>
+      <guid isPermaLink="false">musement:pool:deaf21b8632ecb619af73248f26adb3fbe6f6739c35a24cae4d43e24a5f34ec6</guid>
+      <pubDate>Tue, 13 Oct 2026 12:33:52 GMT</pubDate>
       <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
 <p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>أعتقد أن أحد الأخطاء الجسيمة التي يقع فيها الناس عند التعامل مع الوكلاء هو إنتاج مهارات ضخمة، وبشكل مبالغ فيه للغاية. كلما زاد حجم مهاراتك، زادت صعوبة إدراجها ضمن نافذة السياق. لكن هذا ليس بالأمر المهم. المهم أنها تصبح صعبة المراجعة، وصعبة الصيانة، وغالباً ما تحتوي على الكثير من الرواسب والتكرار. من المضحك أن لدى الناس مواقف مختلفة تجاه الكود مقارنة بمهاراتهم. يعتقدون بشأن الكود، حسناً، يمكنني تعديل ذلك الكود لأنه لا يعمل بالطريقة التي أريدها. لكن الناس غالباً ما يخشون المساس بلغة شخص آخر. لا أع</p>
+<p>ثمة أمر يوصي به الكثيرون وهو قولهم: &amp;quot; حسناً، لديك هذه الخطافات (hooks) المخصصة لإطار عمل الوكيل الخاص بك&amp;quot;. يجب عليك تشغيل عمليات فحص آلية داخل تلك الخطافات للتأكد من أن الوكيل يقوم بما تريده. بشكل عام، أعتقد أن عمليات الفحص الآلية مفيدة للغاية للوكيل لأنها تسمح له بفهم ما يخطئ فيه وتقدم له ملاحظات في اللحظة المناسبة تماماً. يوصي الكثيرون بتشغيل هذه العمليات مع كل تعديل على الملف ، وقد يكون ذلك مزعجاً للغاية لأنك قد تجري 100 تعديل في جلسة واحدة إذا كانت جلسة إعادة هيكلة ضخمة، وتشغيل هذه</p>
 <p><strong>Estimated Time:</strong> 2 min (video)</p>
 <hr/>
-<p><a href="https://www.youtube.com/shorts/y81cjELJMI0">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20cac8f3e79120ded8f3f0290a8f320ff9154c54c8e3ffeca241aec78c780d5c39&amp;body=Item%3A%20%22Your%20skills%20are%20WAY%20TOO%20LONG%22%0AFingerprint%3A%20cac8f3e79120ded8f3f0290a8f320ff9154c54c8e3ffeca241aec78c780d5c39%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Matt Pocock] Your effort level is STILL TOO HIGH</title>
-      <link>https://www.youtube.com/shorts/JgEsphDAXnY</link>
-      <guid isPermaLink="false">musement:pool:19a5cc294a914a9583cd192bc5a32161b33dfb6f503fee87c3e11bc2b174143d</guid>
-      <pubDate>Tue, 13 Oct 2026 11:33:13 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>ستجعلني أقول ذلك مجددًا، أليس كذلك؟ مستوى الجهد الذي تستخدمه في نموذجك مرتفع للغاية. الناس يبالغون في الأمر حقًا . يظنون أنهم بحاجة للتأكد من أن النموذج يبذل أقصى جهد ممكن لأن مشروعهم هو الأهم بالنسبة لهم. لكن، يجب أن تفكر في الجهد كما لو كنت ترسم لوحة فنية أو تبني شيئًا ما في لعبة ماينكرافت. كلما بذلت جهدًا أكبر، حصلت على تفاصيل أكثر من ذلك العمل. لكن، إذا كان وكيلك يجري تغييرات برمجية صغيرة ، أو يستكشف المستودع فقط، فما الذي سيفعله الجهد الإضافي؟ سيجعله يستهلك رموزًا أكثر في نشاط بسيط وسهل نسب</p>
-<p><strong>Estimated Time:</strong> 1 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/shorts/JgEsphDAXnY">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2019a5cc294a914a9583cd192bc5a32161b33dfb6f503fee87c3e11bc2b174143d&amp;body=Item%3A%20%22Your%20effort%20level%20is%20STILL%20TOO%20HIGH%22%0AFingerprint%3A%2019a5cc294a914a9583cd192bc5a32161b33dfb6f503fee87c3e11bc2b174143d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+<p><a href="https://www.youtube.com/shorts/zgy8_ApYNDk">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20deaf21b8632ecb619af73248f26adb3fbe6f6739c35a24cae4d43e24a5f34ec6&amp;body=Item%3A%20%22STOP%20running%20your%20checks%20in%20harness%20hooks%22%0AFingerprint%3A%20deaf21b8632ecb619af73248f26adb3fbe6f6739c35a24cae4d43e24a5f34ec6%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] Preserve research data for tomorrow’s AI-enabled integrity checks</title>
@@ -236,6 +320,18 @@
 <p><a href="https://www.nature.com/articles/d41586-026-03207-8">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2085b55dfcab7b1da98493b6e926bd94115bdf7984d28d0cec0d7268215637dd52&amp;body=Item%3A%20%22Hidden%20signals%20in%20sleep%20can%20predict%20future%20health%22%0AFingerprint%3A%2085b55dfcab7b1da98493b6e926bd94115bdf7984d28d0cec0d7268215637dd52%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
+      <title>[Nature News] I told ChatGPT to ‘continue’ — it went too far</title>
+      <link>https://www.nature.com/articles/d41586-026-02714-y</link>
+      <guid isPermaLink="false">musement:pool:749bcfd82fd462309b27d44582aa63afa5381899a1198823e31d73ae2ac2d8a5</guid>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Ying Zhao</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Nature, Published online: 12 October 2026; doi:10.1038/d41586-026-02714-y An ambiguous instruction caused the chatbot to send three e-mails from Ying Zhao’s connected account. The incident advanced Zhao’s project, but showed that chatbots need limits.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02714-y">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20749bcfd82fd462309b27d44582aa63afa5381899a1198823e31d73ae2ac2d8a5&amp;body=Item%3A%20%22I%20told%20ChatGPT%20to%20%E2%80%98continue%E2%80%99%20%E2%80%94%20it%20went%20too%20far%22%0AFingerprint%3A%20749bcfd82fd462309b27d44582aa63afa5381899a1198823e31d73ae2ac2d8a5%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
       <title>[Nature News] Does the decline of book reading mark the end of rational thinking?</title>
       <link>https://www.nature.com/articles/d41586-026-03224-7</link>
       <guid isPermaLink="false">musement:pool:a0641f57db6cee8a1ee22c882060da9e4a74740d745d725d2da34642dcee7d1e</guid>
@@ -258,6 +354,18 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/s41586-026-11250-8">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2026292d825d1a5134eed818265e6296c795299b63a55acaf355b631172046741f&amp;body=Item%3A%20%22Antiviral%20immunity%20via%20telomerase-like%20reverse%20transcription%20in%20bacteria%22%0AFingerprint%3A%2026292d825d1a5134eed818265e6296c795299b63a55acaf355b631172046741f%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Private, offline and yours: how to search the literature with local AI systems</title>
+      <link>https://www.nature.com/articles/d41586-026-03227-4</link>
+      <guid isPermaLink="false">musement:pool:bc8b4b18b6a3848122bd848e635c7d51686026540252430642f6e5ee7855ec89</guid>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> David Brzostowicki</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Nature, Published online: 12 October 2026; doi:10.1038/d41586-026-03227-4 Concerns about privacy, reproducibility and cost are prompting scientists to use models on their computers rather than in the cloud.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03227-4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20bc8b4b18b6a3848122bd848e635c7d51686026540252430642f6e5ee7855ec89&amp;body=Item%3A%20%22Private%2C%20offline%20and%20yours%3A%20how%20to%20search%20the%20literature%20with%20local%20AI%20systems%22%0AFingerprint%3A%20bc8b4b18b6a3848122bd848e635c7d51686026540252430642f6e5ee7855ec89%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Hacker News] Japan&apos;s Most Famous Tuna Buyer Says He Turned Somali Pirates into Fishermen</title>
@@ -380,6 +488,18 @@
 <p><a href="https://www.nature.com/articles/d41586-026-02909-3">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20010e1c2007fc2837c63e2c686e4a219f29128c5eac4ad7ee567e56d97388df98&amp;body=Item%3A%20%22An%20experiment%20to%20glimpse%20the%20future%20Amazon%20%E2%80%94%20in%20pictures%22%0AFingerprint%3A%20010e1c2007fc2837c63e2c686e4a219f29128c5eac4ad7ee567e56d97388df98%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
+      <title>[Matt Pocock] Don&apos;t underestimate the communication barrier</title>
+      <link>https://www.youtube.com/shorts/LGj1oUidC7Q</link>
+      <guid isPermaLink="false">musement:pool:12ba7f275c2c072c459b6a755220659b4562d3838498390be878e1ab95e71864</guid>
+      <pubDate>Thu, 08 Oct 2026 14:22:26 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>أكثر ما يثير جنوني هو أن الناس يقللون ببساطة، وبشكل كبير، من شأن فجوة التواصل بينهم وبين الوكلاء. عندما تطلب من الوكيل القيام بأشياء، أليس كذلك؟ فهو يشبه زميلاً في العمل أو شخصاً توظفه ليقوم بعمل ما من أجلك، أو ليكتب لك بعض الأكواد البرمجية. وكما هو الحال عند العمل مع موظف، توجد حاجز تواصل بينك وبين الوكيل. والأمر المتعلق بهذا الحاجز هو أنه لن يختفي مع تحسن النماذج. لن يعرف النموذج أبداً ما يدور في ذهنك بالضبط. لذا، سيتعين عليك دائماً التحسين وتجاوز حاجز التواصل هذا. هذا لأنها ليست مشكلة نموذج، </p>
+<p><strong>Estimated Time:</strong> 1 min (video)</p>
+<hr/>
+<p><a href="https://www.youtube.com/shorts/LGj1oUidC7Q">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2012ba7f275c2c072c459b6a755220659b4562d3838498390be878e1ab95e71864&amp;body=Item%3A%20%22Don&apos;t%20underestimate%20the%20communication%20barrier%22%0AFingerprint%3A%2012ba7f275c2c072c459b6a755220659b4562d3838498390be878e1ab95e71864%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
       <title>[Nature News] Women are talking about menopause — health systems must listen</title>
       <link>https://www.nature.com/articles/d41586-026-03218-5</link>
       <guid isPermaLink="false">musement:pool:d995ea81c41afdeb6417c9b3ece477077a7932bd90a1d2bd87f351613e72f1d1</guid>
@@ -440,18 +560,6 @@
 <p><a href="https://www.nature.com/articles/d41586-026-03199-5">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%203464a1a8bcbed2f7b0cda741da70873e9ea1a65a8fb0d528e2ce0a68ce1b9756&amp;body=Item%3A%20%22Big%20dogs%20age%20faster%20than%20little%20ones%20%E2%80%94%20rogue%20%E2%80%98jumping%20genes%E2%80%99%20might%20be%20to%20blame%22%0AFingerprint%3A%203464a1a8bcbed2f7b0cda741da70873e9ea1a65a8fb0d528e2ce0a68ce1b9756%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] How we ditched presentations and embraced silence in our lab meetings</title>
-      <link>https://www.nature.com/articles/d41586-026-02836-3</link>
-      <guid isPermaLink="false">musement:pool:a24b721cd8062f4d2fdb7bc688582a804050da54fce7f191d36f909b0f129757</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Manuel Spitschan</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 07 October 2026; doi:10.1038/d41586-026-02836-3 Swapping to a system in which lab members read memos quietly before team discussions helped to create an open culture.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-02836-3">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a24b721cd8062f4d2fdb7bc688582a804050da54fce7f191d36f909b0f129757&amp;body=Item%3A%20%22How%20we%20ditched%20presentations%20and%20embraced%20silence%20in%20our%20lab%20meetings%22%0AFingerprint%3A%20a24b721cd8062f4d2fdb7bc688582a804050da54fce7f191d36f909b0f129757%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Nature News] Semiconductors pushed into insulator territory</title>
       <link>https://www.nature.com/articles/d41586-026-02968-6</link>
       <guid isPermaLink="false">musement:pool:becbc9ba442b8fb4b996b02d0d2ae547bf1f433033f0c6656e10f45b66f7d031</guid>
@@ -498,114 +606,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-03059-2">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20d07488d3f00b9c7da96121e9e84bd44e3cabd15dc1c99e35e26fab0128a49490&amp;body=Item%3A%20%22Retrofitted%20LLM%20can%20count%20the%20letter%20%E2%80%98i%E2%80%99s%20in%20%E2%80%98artificial%20intelligence%E2%80%99%22%0AFingerprint%3A%20d07488d3f00b9c7da96121e9e84bd44e3cabd15dc1c99e35e26fab0128a49490%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Why sound, strong science alone isn’t enough in pandemic preparedness</title>
-      <link>https://www.nature.com/articles/d41586-026-02985-5</link>
-      <guid isPermaLink="false">musement:pool:8bfc5ff2a1c9c97ac331d152a6b1c6a9898df5c8e60a2dcc598360ab25847768</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Melissa Hobson</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 07 October 2026; doi:10.1038/d41586-026-02985-5 Comparable data are key to protecting the world from the next epidemic, says bioengineer Polina Brangel.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-02985-5">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%208bfc5ff2a1c9c97ac331d152a6b1c6a9898df5c8e60a2dcc598360ab25847768&amp;body=Item%3A%20%22Why%20sound%2C%20strong%20science%20alone%20isn%E2%80%99t%20enough%20in%20pandemic%20preparedness%22%0AFingerprint%3A%208bfc5ff2a1c9c97ac331d152a6b1c6a9898df5c8e60a2dcc598360ab25847768%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] ‘When prevention disappears, infections rise’: can the world still end AIDS?</title>
-      <link>https://www.nature.com/articles/d41586-026-03127-7</link>
-      <guid isPermaLink="false">musement:pool:0c013e8f2b2f8e2cc8ff5737daf3b335ee36f805dcfb2954b5bb054eb9f40110</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Bianca Nogrady</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 07 October 2026; doi:10.1038/d41586-026-03127-7 The United Nations’ deadline for eliminating HIV/AIDS as a public-health threat is unlikely to be met. But medical, political and social advances have raised hopes that longer-term success is still possible.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03127-7">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%200c013e8f2b2f8e2cc8ff5737daf3b335ee36f805dcfb2954b5bb054eb9f40110&amp;body=Item%3A%20%22%E2%80%98When%20prevention%20disappears%2C%20infections%20rise%E2%80%99%3A%20can%20the%20world%20still%20end%20AIDS%3F%22%0AFingerprint%3A%200c013e8f2b2f8e2cc8ff5737daf3b335ee36f805dcfb2954b5bb054eb9f40110%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Gut microbes that trace ancient human journeys</title>
-      <link>https://www.nature.com/articles/d41586-026-02969-5</link>
-      <guid isPermaLink="false">musement:pool:7eea2509c2a1810c2878329f25a433828baeefce60902c77171a64af1815554b</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 07 October 2026; doi:10.1038/d41586-026-02969-5 The Indigenous African Hadza and South American Tsimane share gut microorganisms that shed light on human dispersals and microbial losses in industrialized societies.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-02969-5">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%207eea2509c2a1810c2878329f25a433828baeefce60902c77171a64af1815554b&amp;body=Item%3A%20%22Gut%20microbes%20that%20trace%20ancient%20human%20journeys%22%0AFingerprint%3A%207eea2509c2a1810c2878329f25a433828baeefce60902c77171a64af1815554b%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] An early predecessor to mammals could swim, suckle and swallow</title>
-      <link>https://www.nature.com/articles/d41586-026-03069-0</link>
-      <guid isPermaLink="false">musement:pool:2328d7753f8144ab247b95988e940fefe52cdbb61bc2fb33b530a84f357dcd8c</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 07 October 2026; doi:10.1038/d41586-026-03069-0 A fossil of an early ancestor of mammals from the Jurassic period reveals a mammal-like throat passage (pharynx) and throat bones (hyoids). It fills a gap in our knowledge about throat features in the animals from which modern mammals evolved their ability to swallow as adults and suckle milk as babies.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03069-0">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%202328d7753f8144ab247b95988e940fefe52cdbb61bc2fb33b530a84f357dcd8c&amp;body=Item%3A%20%22An%20early%20predecessor%20to%20mammals%20could%20swim%2C%20suckle%20and%20swallow%22%0AFingerprint%3A%202328d7753f8144ab247b95988e940fefe52cdbb61bc2fb33b530a84f357dcd8c%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Can your brain grow new neurons? How researchers are solving a century-old puzzle</title>
-      <link>https://www.nature.com/articles/d41586-026-03132-w</link>
-      <guid isPermaLink="false">musement:pool:339a6abe09e6f6107fbbb1d614cb1befb0a0c187f8b78edbb4ac609bf7181bb7</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Mariana Lenharo</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 07 October 2026; doi:10.1038/d41586-026-03132-w Scientists have debated for decades whether the human brain sprouts new neurons throughout life. What would it mean if it could — and how much evidence is enough?</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03132-w">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20339a6abe09e6f6107fbbb1d614cb1befb0a0c187f8b78edbb4ac609bf7181bb7&amp;body=Item%3A%20%22Can%20your%20brain%20grow%20new%20neurons%3F%20How%20researchers%20are%20solving%20a%20century-old%20puzzle%22%0AFingerprint%3A%20339a6abe09e6f6107fbbb1d614cb1befb0a0c187f8b78edbb4ac609bf7181bb7%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Revealed: how this common gut microbe protects against heart disease</title>
-      <link>https://www.nature.com/articles/d41586-026-03189-7</link>
-      <guid isPermaLink="false">musement:pool:47e3a971fff155d314d01758e1b584ce1461666bdc73dab092ea1782b3af13fd</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Max Kozlov</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 07 October 2026; doi:10.1038/d41586-026-03189-7 Intestinal bacterium secretes a molecule that reduces cholesterol production, according to a mouse study.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03189-7">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2047e3a971fff155d314d01758e1b584ce1461666bdc73dab092ea1782b3af13fd&amp;body=Item%3A%20%22Revealed%3A%20how%20this%20common%20gut%20microbe%20protects%20against%20heart%20disease%22%0AFingerprint%3A%2047e3a971fff155d314d01758e1b584ce1461666bdc73dab092ea1782b3af13fd%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] How to control where semiconductor crystals start growing</title>
-      <link>https://www.nature.com/articles/d41586-026-02934-2</link>
-      <guid isPermaLink="false">musement:pool:735bbb4dc71cdeb11a81bafac32a621b8fcc73eb939d3e7dd1f1601bd4387091</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 07 October 2026; doi:10.1038/d41586-026-02934-2 Semiconductor crystals grow from tiny nuclei, but the position of these nuclei is difficult to control precisely and can affect the crystal’s properties. An approach using ‘etching flux’ has now been developed that constrains the position at which a nucleus forms, enabling spatially programmable growth of large single crystals of semiconducting material.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-02934-2">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20735bbb4dc71cdeb11a81bafac32a621b8fcc73eb939d3e7dd1f1601bd4387091&amp;body=Item%3A%20%22How%20to%20control%20where%20semiconductor%20crystals%20start%20growing%22%0AFingerprint%3A%20735bbb4dc71cdeb11a81bafac32a621b8fcc73eb939d3e7dd1f1601bd4387091%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Observation of relativistic bond weakening in seaborgium hexacarbonyl</title>
-      <link>https://www.nature.com/articles/s41586-026-11105-2</link>
-      <guid isPermaLink="false">musement:pool:b626b820be591ada9821da6f36cf890ad20de7f515a78298f7fd1c511dde1695</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 07 October 2026; doi:10.1038/s41586-026-11105-2 Gas chromatography analysis of compounds formed by the superheavy element seaborgium shows that the hexacarbonyl complex Sg(CO)6 exhibits lower first bond dissociation energy than the lighter chemical homologue W(CO)6, owing to relativistic bond weakening effects.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/s41586-026-11105-2">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20b626b820be591ada9821da6f36cf890ad20de7f515a78298f7fd1c511dde1695&amp;body=Item%3A%20%22Observation%20of%20relativistic%20bond%20weakening%20in%20seaborgium%20hexacarbonyl%22%0AFingerprint%3A%20b626b820be591ada9821da6f36cf890ad20de7f515a78298f7fd1c511dde1695%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] RNA catalysis emerges from dynamic structural ensembles</title>
-      <link>https://www.nature.com/articles/s41586-026-11140-z</link>
-      <guid isPermaLink="false">musement:pool:250b7f6139820a130705048780d21f75f9e60c3e54bdd7452f34165e9c6653d2</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 07 October 2026; doi:10.1038/s41586-026-11140-z RNase P RNA forms shifting active and inactive conformers whose catalytic activity depends on Mg2+-driven tertiary-interaction dynamics, which are modulated by binding of accessory proteins.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/s41586-026-11140-z">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20250b7f6139820a130705048780d21f75f9e60c3e54bdd7452f34165e9c6653d2&amp;body=Item%3A%20%22RNA%20catalysis%20emerges%20from%20dynamic%20structural%20ensembles%22%0AFingerprint%3A%20250b7f6139820a130705048780d21f75f9e60c3e54bdd7452f34165e9c6653d2%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
   </channel>
 </rss>
