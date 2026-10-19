@@ -5,7 +5,7 @@
     <link>https://zhenghe-md.github.io/musement</link>
     <description>Multi-year and monthly paradigm shifts, architectural deep-dives, and podcasts</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 18 Oct 2026 00:14:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 19 Oct 2026 00:22:40 GMT</lastBuildDate>
     <atom:link href="https://zhenghe-md.github.io/musement/pool-emerging.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Hacker News] Why harnesses matter for energy (and token) efficiency</title>
@@ -30,18 +30,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://claude.dev/blog/solving-code-review-at-anthropic/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20c7dfeeeb6dfb1916550c27a8b4f77f3b7baa83e8ef5781803e7af6b2ed9ab700&amp;body=Item%3A%20%22How%20the%20Claude%20Code%20team%20does%20code%20review%22%0AFingerprint%3A%20c7dfeeeb6dfb1916550c27a8b4f77f3b7baa83e8ef5781803e7af6b2ed9ab700%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Claude reveals ECDSA curve origins</title>
-      <link>https://www.anthropic.com/research/ecdsa-curve-origins</link>
-      <guid isPermaLink="false">musement:pool:918cdd953ecffda0b6789e24ddbbf1c913da8d7c807a36ec29e5347c016ec4a9</guid>
-      <pubDate>Fri, 16 Oct 2026 18:55:59 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> ahlCVA</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>https://words.filippo.io/seeds-solved/ Comments URL: https://news.ycombinator.com/item?id=50122800 Points: 608 # Comments: 252</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.anthropic.com/research/ecdsa-curve-origins">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20918cdd953ecffda0b6789e24ddbbf1c913da8d7c807a36ec29e5347c016ec4a9&amp;body=Item%3A%20%22Claude%20reveals%20ECDSA%20curve%20origins%22%0AFingerprint%3A%20918cdd953ecffda0b6789e24ddbbf1c913da8d7c807a36ec29e5347c016ec4a9%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Hacker News] C++26: The New Debugging Header</title>
@@ -150,6 +138,30 @@
 <p><strong>Estimated Time:</strong> 2 min (video)</p>
 <hr/>
 <p><a href="https://www.youtube.com/shorts/zgy8_ApYNDk">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20deaf21b8632ecb619af73248f26adb3fbe6f6739c35a24cae4d43e24a5f34ec6&amp;body=Item%3A%20%22STOP%20running%20your%20checks%20in%20harness%20hooks%22%0AFingerprint%3A%20deaf21b8632ecb619af73248f26adb3fbe6f6739c35a24cae4d43e24a5f34ec6%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Matt Pocock] Your skills are WAY TOO LONG</title>
+      <link>https://www.youtube.com/shorts/y81cjELJMI0</link>
+      <guid isPermaLink="false">musement:pool:cac8f3e79120ded8f3f0290a8f320ff9154c54c8e3ffeca241aec78c780d5c39</guid>
+      <pubDate>Tue, 13 Oct 2026 11:39:51 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>أعتقد أن أحد الأخطاء الجسيمة التي يقع فيها الناس عند التعامل مع الوكلاء هو إنتاج مهارات ضخمة، وبشكل مبالغ فيه للغاية. كلما زاد حجم مهاراتك، زادت صعوبة إدراجها ضمن نافذة السياق. لكن هذا ليس بالأمر المهم. المهم أنها تصبح صعبة المراجعة، وصعبة الصيانة، وغالباً ما تحتوي على الكثير من الرواسب والتكرار. من المضحك أن لدى الناس مواقف مختلفة تجاه الكود مقارنة بمهاراتهم. يعتقدون بشأن الكود، حسناً، يمكنني تعديل ذلك الكود لأنه لا يعمل بالطريقة التي أريدها. لكن الناس غالباً ما يخشون المساس بلغة شخص آخر. لا أع</p>
+<p><strong>Estimated Time:</strong> 2 min (video)</p>
+<hr/>
+<p><a href="https://www.youtube.com/shorts/y81cjELJMI0">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20cac8f3e79120ded8f3f0290a8f320ff9154c54c8e3ffeca241aec78c780d5c39&amp;body=Item%3A%20%22Your%20skills%20are%20WAY%20TOO%20LONG%22%0AFingerprint%3A%20cac8f3e79120ded8f3f0290a8f320ff9154c54c8e3ffeca241aec78c780d5c39%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Matt Pocock] Your effort level is STILL TOO HIGH</title>
+      <link>https://www.youtube.com/shorts/JgEsphDAXnY</link>
+      <guid isPermaLink="false">musement:pool:19a5cc294a914a9583cd192bc5a32161b33dfb6f503fee87c3e11bc2b174143d</guid>
+      <pubDate>Tue, 13 Oct 2026 11:33:13 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>ستجعلني أقول ذلك مجددًا، أليس كذلك؟ مستوى الجهد الذي تستخدمه في نموذجك مرتفع للغاية. الناس يبالغون في الأمر حقًا . يظنون أنهم بحاجة للتأكد من أن النموذج يبذل أقصى جهد ممكن لأن مشروعهم هو الأهم بالنسبة لهم. لكن، يجب أن تفكر في الجهد كما لو كنت ترسم لوحة فنية أو تبني شيئًا ما في لعبة ماينكرافت. كلما بذلت جهدًا أكبر، حصلت على تفاصيل أكثر من ذلك العمل. لكن، إذا كان وكيلك يجري تغييرات برمجية صغيرة ، أو يستكشف المستودع فقط، فما الذي سيفعله الجهد الإضافي؟ سيجعله يستهلك رموزًا أكثر في نشاط بسيط وسهل نسب</p>
+<p><strong>Estimated Time:</strong> 1 min (video)</p>
+<hr/>
+<p><a href="https://www.youtube.com/shorts/JgEsphDAXnY">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2019a5cc294a914a9583cd192bc5a32161b33dfb6f503fee87c3e11bc2b174143d&amp;body=Item%3A%20%22Your%20effort%20level%20is%20STILL%20TOO%20HIGH%22%0AFingerprint%3A%2019a5cc294a914a9583cd192bc5a32161b33dfb6f503fee87c3e11bc2b174143d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] Preserve research data for tomorrow’s AI-enabled integrity checks</title>
@@ -306,6 +318,18 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-02970-y">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20d853386fb54e089760bfb2d4027d82253461e54c2bd8918ade0861fdd084cab6&amp;body=Item%3A%20%22Beyond%20the%20solvent%20fog%3A%20watching%20molecules%20dance%20in%20the%20crowd%22%0AFingerprint%3A%20d853386fb54e089760bfb2d4027d82253461e54c2bd8918ade0861fdd084cab6%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] What does a PhD pay? Data reveal huge gaps across Europe</title>
+      <link>https://www.nature.com/articles/d41586-026-03181-1</link>
+      <guid isPermaLink="false">musement:pool:e429117e65b427373731744c2840041a6c3ca3e42f93e9fd46a26cb08502dc7c</guid>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Chris Simms</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Nature, Published online: 12 October 2026; doi:10.1038/d41586-026-03181-1 Earnings come in a combination of scholarships and salaries and vary widely between countries, an analysis by international federation Eurodoc reveals.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03181-1">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20e429117e65b427373731744c2840041a6c3ca3e42f93e9fd46a26cb08502dc7c&amp;body=Item%3A%20%22What%20does%20a%20PhD%20pay%3F%20Data%20reveal%20huge%20gaps%20across%20Europe%22%0AFingerprint%3A%20e429117e65b427373731744c2840041a6c3ca3e42f93e9fd46a26cb08502dc7c%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] Hidden signals in sleep can predict future health</title>
@@ -488,18 +512,6 @@
 <p><a href="https://www.nature.com/articles/d41586-026-02909-3">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20010e1c2007fc2837c63e2c686e4a219f29128c5eac4ad7ee567e56d97388df98&amp;body=Item%3A%20%22An%20experiment%20to%20glimpse%20the%20future%20Amazon%20%E2%80%94%20in%20pictures%22%0AFingerprint%3A%20010e1c2007fc2837c63e2c686e4a219f29128c5eac4ad7ee567e56d97388df98%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Matt Pocock] Don&apos;t underestimate the communication barrier</title>
-      <link>https://www.youtube.com/shorts/LGj1oUidC7Q</link>
-      <guid isPermaLink="false">musement:pool:12ba7f275c2c072c459b6a755220659b4562d3838498390be878e1ab95e71864</guid>
-      <pubDate>Thu, 08 Oct 2026 14:22:26 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>أكثر ما يثير جنوني هو أن الناس يقللون ببساطة، وبشكل كبير، من شأن فجوة التواصل بينهم وبين الوكلاء. عندما تطلب من الوكيل القيام بأشياء، أليس كذلك؟ فهو يشبه زميلاً في العمل أو شخصاً توظفه ليقوم بعمل ما من أجلك، أو ليكتب لك بعض الأكواد البرمجية. وكما هو الحال عند العمل مع موظف، توجد حاجز تواصل بينك وبين الوكيل. والأمر المتعلق بهذا الحاجز هو أنه لن يختفي مع تحسن النماذج. لن يعرف النموذج أبداً ما يدور في ذهنك بالضبط. لذا، سيتعين عليك دائماً التحسين وتجاوز حاجز التواصل هذا. هذا لأنها ليست مشكلة نموذج، </p>
-<p><strong>Estimated Time:</strong> 1 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/shorts/LGj1oUidC7Q">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2012ba7f275c2c072c459b6a755220659b4562d3838498390be878e1ab95e71864&amp;body=Item%3A%20%22Don&apos;t%20underestimate%20the%20communication%20barrier%22%0AFingerprint%3A%2012ba7f275c2c072c459b6a755220659b4562d3838498390be878e1ab95e71864%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Nature News] Women are talking about menopause — health systems must listen</title>
       <link>https://www.nature.com/articles/d41586-026-03218-5</link>
       <guid isPermaLink="false">musement:pool:d995ea81c41afdeb6417c9b3ece477077a7932bd90a1d2bd87f351613e72f1d1</guid>
@@ -594,18 +606,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-03060-9">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20d217b8a850a36c89c00da36e49163ded5af911df70e5998df4b1191e46c54457&amp;body=Item%3A%20%22Nuclear%20clocks%20tick%20for%20the%20first%20time%22%0AFingerprint%3A%20d217b8a850a36c89c00da36e49163ded5af911df70e5998df4b1191e46c54457%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Retrofitted LLM can count the letter ‘i’s in ‘artificial intelligence’</title>
-      <link>https://www.nature.com/articles/d41586-026-03059-2</link>
-      <guid isPermaLink="false">musement:pool:d07488d3f00b9c7da96121e9e84bd44e3cabd15dc1c99e35e26fab0128a49490</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 07 October 2026; doi:10.1038/d41586-026-03059-2 Most LLMs cannot reliably evaluate text on the level of individual letters. A technique called byteification retrofits existing models to enable it.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03059-2">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20d07488d3f00b9c7da96121e9e84bd44e3cabd15dc1c99e35e26fab0128a49490&amp;body=Item%3A%20%22Retrofitted%20LLM%20can%20count%20the%20letter%20%E2%80%98i%E2%80%99s%20in%20%E2%80%98artificial%20intelligence%E2%80%99%22%0AFingerprint%3A%20d07488d3f00b9c7da96121e9e84bd44e3cabd15dc1c99e35e26fab0128a49490%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
   </channel>
 </rss>
