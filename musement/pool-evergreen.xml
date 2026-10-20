@@ -5,7 +5,7 @@
     <link>https://zhenghe-md.github.io/musement</link>
     <description>Decadal, timeless knowledge and enduring principles</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 19 Oct 2026 00:22:40 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 20 Oct 2026 00:04:28 GMT</lastBuildDate>
     <atom:link href="https://zhenghe-md.github.io/musement/pool-evergreen.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Hacker News] You could have invented transformers from memory</title>
@@ -20,18 +20,6 @@
 <p><a href="https://alexwang.ai/posts/associative-memory/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20520b0400db3cdd5772498dfaaef1e992041b43a8326054728a4949fdc05423bb&amp;body=Item%3A%20%22You%20could%20have%20invented%20transformers%20from%20memory%22%0AFingerprint%3A%20520b0400db3cdd5772498dfaaef1e992041b43a8326054728a4949fdc05423bb%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Hacker News] Claude reveals ECDSA curve origins</title>
-      <link>https://www.anthropic.com/research/ecdsa-curve-origins</link>
-      <guid isPermaLink="false">musement:pool:918cdd953ecffda0b6789e24ddbbf1c913da8d7c807a36ec29e5347c016ec4a9</guid>
-      <pubDate>Fri, 16 Oct 2026 18:55:59 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> ahlCVA</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>https://words.filippo.io/seeds-solved/ Comments URL: https://news.ycombinator.com/item?id=50122800 Points: 608 # Comments: 252</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.anthropic.com/research/ecdsa-curve-origins">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20918cdd953ecffda0b6789e24ddbbf1c913da8d7c807a36ec29e5347c016ec4a9&amp;body=Item%3A%20%22Claude%20reveals%20ECDSA%20curve%20origins%22%0AFingerprint%3A%20918cdd953ecffda0b6789e24ddbbf1c913da8d7c807a36ec29e5347c016ec4a9%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Hacker News] What on Earth Is Dekton?</title>
       <link>https://www.worksinprogress.news/p/porcelain</link>
       <guid isPermaLink="false">musement:pool:da63495c6be4438a04903aa2999f7cd269a97fa346cdb9c4ce749ee9f3d00456</guid>
@@ -42,42 +30,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.worksinprogress.news/p/porcelain">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20da63495c6be4438a04903aa2999f7cd269a97fa346cdb9c4ce749ee9f3d00456&amp;body=Item%3A%20%22What%20on%20Earth%20Is%20Dekton%3F%22%0AFingerprint%3A%20da63495c6be4438a04903aa2999f7cd269a97fa346cdb9c4ce749ee9f3d00456%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Matt Pocock] Mutation testing is AWESOME</title>
-      <link>https://www.youtube.com/shorts/djSbndoByr8</link>
-      <guid isPermaLink="false">musement:pool:91ceaf86a4b732bba3ea461e6548c9a272113b4072411b52fc46d977ebf455d6</guid>
-      <pubDate>Wed, 14 Oct 2026 13:34:26 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>امتلاك مجموعة اختبارات عالية الجودة أمر ضروري للوكلاء، لكن كيف تعرف أن مجموعة اختباراتك هي الأفضل ممكنة؟ حسناً، إحدى طرق تحسين مجموعة اختباراتك هي إجراء اختبار الطفرات عليها. ما يفعله اختبار الطفرات هو النظر إلى الكود المصدري الخاص بك، وإجراء تغييرات &amp;quot;طفرات &amp;quot; عليه. لذا، هنا، قام بتعديل نص JavaScript هذا ليصبح مجرد نص فارغ. بعد ذلك، سيقوم بإعادة تشغيل اختباراتك ليرى ما إذا كانت ستفشل. وكل واحدة من هذه الطفرات التي تنجو من اختباراتك، تُسمى طفرة ناجية. وهي طفرة يجب القضاء عليها. هذا يمنح </p>
-<p><strong>Estimated Time:</strong> 1 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/shorts/djSbndoByr8">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2091ceaf86a4b732bba3ea461e6548c9a272113b4072411b52fc46d977ebf455d6&amp;body=Item%3A%20%22Mutation%20testing%20is%20AWESOME%22%0AFingerprint%3A%2091ceaf86a4b732bba3ea461e6548c9a272113b4072411b52fc46d977ebf455d6%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Huberman Lab] How to Rewire Your Brain to Crave Healthy Foods</title>
-      <link>https://www.youtube.com/shorts/xZAsG5MShnk</link>
-      <guid isPermaLink="false">musement:pool:cbdd6fb1692690028ccab259bfd50afe567bcd41426555e6d19efb86a146e79e</guid>
-      <pubDate>Tue, 13 Oct 2026 22:15:32 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Huberman Lab | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>إذا تناولت أطعمة صحية وأعجبني مذاقها، أجد أنني أشتهي تلك الأطعمة ولا أميل لاشتهاء غيرها، على الأرجح لأنني أشعر بالشبع. لست جائعاً بشكل مفرط. ولكن هل هناك طريقة يمكننا بها إعادة معايرة هذا النظام؟ يبدو أن هناك طريقة. &amp;gt;&amp;gt; أعتقد ذلك. أعني أن الأمثلة التي تذكرها منطقية جداً، فالأشخاص الذين يستهلكون الكثير من السكر ويتوقفون عن تناوله أو يقللون منه كثيراً، تتغير لديهم التفضيلات. فأنت تعلم، الشيء الذي كانوا يستمتعون به عادةً يصبح الآن شديد الحلاوة بالنسبة لهم. لذا، هناك الكثير من المرونة فيما يتعل</p>
-<p><strong>Estimated Time:</strong> 1 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/shorts/xZAsG5MShnk">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20cbdd6fb1692690028ccab259bfd50afe567bcd41426555e6d19efb86a146e79e&amp;body=Item%3A%20%22How%20to%20Rewire%20Your%20Brain%20to%20Crave%20Healthy%20Foods%22%0AFingerprint%3A%20cbdd6fb1692690028ccab259bfd50afe567bcd41426555e6d19efb86a146e79e%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Lead-tainted teeth reveal medieval mines’ unequal toll</title>
-      <link>https://www.nature.com/articles/d41586-026-03236-3</link>
-      <guid isPermaLink="false">musement:pool:5788800512317023a7de28909d300e50c0e55860623257baf79c38a5b6368928</guid>
-      <pubDate>Tue, 13 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Nature, Published online: 13 October 2026; doi:10.1038/d41586-026-03236-3 Burials in the United Kingdom’s Peak District, one of Europe’s largest lead-production regions in centuries past, hint at social inequality.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03236-3">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%205788800512317023a7de28909d300e50c0e55860623257baf79c38a5b6368928&amp;body=Item%3A%20%22Lead-tainted%20teeth%20reveal%20medieval%20mines%E2%80%99%20unequal%20toll%22%0AFingerprint%3A%205788800512317023a7de28909d300e50c0e55860623257baf79c38a5b6368928%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] A mysterious jelly seems to be left behind by toads</title>
@@ -102,30 +54,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-02668-1">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20f0608e9cfae8e788eb9152779096e792b79b319fe0e18a50eedebfb1b7c062a7&amp;body=Item%3A%20%22Admire%20another%20researcher%E2%80%99s%20work%3F%20Tell%20them%20about%20it%22%0AFingerprint%3A%20f0608e9cfae8e788eb9152779096e792b79b319fe0e18a50eedebfb1b7c062a7%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Veritasium] The Absurd Engineering Behind the Internet</title>
-      <link>https://www.youtube.com/watch?v=NiCgcUTL9_Q</link>
-      <guid isPermaLink="false">musement:pool:a7cc8ecb440ea1fc9d89b9bf5234127b646cb5d547a2da6a808030075bce7cc7</guid>
-      <pubDate>Mon, 12 Oct 2026 17:11:45 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Veritasium | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>- In 1887, a young physics teacher attached a thin glass rod to the end of an arrow and loaded it into his homemade crossbow. He torched the rod&amp;#39;s end until a molten glass bead. Roughly the size of a pin&amp;#39;s head, it was barely hanging on. And then he fired the arrow. (air whooshing) (suspenseful music) Bright sunlight streaming into the room glinted off a tiny glass fiber. At its thinnest, it was less than a tenth of the diameter of a human hair. Now legally we cannot shoot a crossbow ind</p>
-<p><strong>Estimated Time:</strong> 35 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/watch?v=NiCgcUTL9_Q">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a7cc8ecb440ea1fc9d89b9bf5234127b646cb5d547a2da6a808030075bce7cc7&amp;body=Item%3A%20%22The%20Absurd%20Engineering%20Behind%20the%20Internet%22%0AFingerprint%3A%20a7cc8ecb440ea1fc9d89b9bf5234127b646cb5d547a2da6a808030075bce7cc7%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Huberman Lab] How Food Choices Shape Memory, Cognition &amp;amp; Cravings | Dr. Scott Kanoski</title>
-      <link>https://www.youtube.com/watch?v=PXHRYbr3mp4</link>
-      <guid isPermaLink="false">musement:pool:983bf757f3a4f774cefa0e1a15d740b15f6dccaa66e7df70139fd21f96378b53</guid>
-      <pubDate>Mon, 12 Oct 2026 12:00:30 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Huberman Lab | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>When I started studying how diet impacts neurocognition and memory function, the first model we were studying was a high sugar model. The animals basically had ad libitum access to a sugar solution about the same percentage of calories as a soft drink that we consume and otherwise they had healthy food and water. And with this model, the animals show hypocample dependent memory deficits when they&amp;#39;re older. And these seem to persist later into life even though they&amp;#39;re not consuming the su</p>
-<p><strong>Estimated Time:</strong> 122 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/watch?v=PXHRYbr3mp4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20983bf757f3a4f774cefa0e1a15d740b15f6dccaa66e7df70139fd21f96378b53&amp;body=Item%3A%20%22How%20Food%20Choices%20Shape%20Memory%2C%20Cognition%20%26amp%3B%20Cravings%20%7C%20Dr.%20Scott%20Kanoski%22%0AFingerprint%3A%20983bf757f3a4f774cefa0e1a15d740b15f6dccaa66e7df70139fd21f96378b53%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Hacker News] No Man Is an Island</title>
@@ -176,18 +104,6 @@
 <p><a href="https://animationobsessive.substack.com/p/wallace-and-gromit-90-alone">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20459c78019c2b37a3e52d7de82085b5afda196ce6b435ebee31407b96988a4bde&amp;body=Item%3A%20%22&apos;Wallace%20and%20Gromit%2C&apos;%2090%25%20Alone%22%0AFingerprint%3A%20459c78019c2b37a3e52d7de82085b5afda196ce6b435ebee31407b96988a4bde%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Veritasium] What is edge dislocation?</title>
-      <link>https://www.youtube.com/shorts/j9p3Sn8ROL4</link>
-      <guid isPermaLink="false">musement:pool:d4a7f7c6c3776c097e46cec279a30390187317d006220eb0d34495bcb5d7fdd5</guid>
-      <pubDate>Fri, 09 Oct 2026 13:00:03 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Veritasium | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Okay, so you can see we&amp;#39;re getting a bunch of tiny little bubbles and &amp;gt;&amp;gt; [music] &amp;gt;&amp;gt; just naturally they&amp;#39;re packing into this hexagonal arrangement. And there are actually a lot of materials that have atomic structures just like this. But you can see it&amp;#39;s not perfect. Like right here you can see there&amp;#39;s an extra half plane of atoms. Well, in this case bubbles, this is called an edge dislocation. It becomes really interesting when I try to pull this raft apart. You can </p>
-<p><strong>Estimated Time:</strong> 1 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/shorts/j9p3Sn8ROL4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20d4a7f7c6c3776c097e46cec279a30390187317d006220eb0d34495bcb5d7fdd5&amp;body=Item%3A%20%22What%20is%20edge%20dislocation%3F%22%0AFingerprint%3A%20d4a7f7c6c3776c097e46cec279a30390187317d006220eb0d34495bcb5d7fdd5%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Nature News] Five movements from the edge of the singularity</title>
       <link>https://www.nature.com/articles/d41586-026-03116-w</link>
       <guid isPermaLink="false">musement:pool:5a468a8d74d655555a5ea572f04363fbec0db183c61bdd42d2f7198d7fd7d7c1</guid>
@@ -198,30 +114,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-03116-w">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%205a468a8d74d655555a5ea572f04363fbec0db183c61bdd42d2f7198d7fd7d7c1&amp;body=Item%3A%20%22Five%20movements%20from%20the%20edge%20of%20the%20singularity%22%0AFingerprint%3A%205a468a8d74d655555a5ea572f04363fbec0db183c61bdd42d2f7198d7fd7d7c1%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Matt Pocock] Don&apos;t underestimate the communication barrier</title>
-      <link>https://www.youtube.com/shorts/LGj1oUidC7Q</link>
-      <guid isPermaLink="false">musement:pool:12ba7f275c2c072c459b6a755220659b4562d3838498390be878e1ab95e71864</guid>
-      <pubDate>Thu, 08 Oct 2026 14:22:26 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>أكثر ما يثير جنوني هو أن الناس يقللون ببساطة، وبشكل كبير، من شأن فجوة التواصل بينهم وبين الوكلاء. عندما تطلب من الوكيل القيام بأشياء، أليس كذلك؟ فهو يشبه زميلاً في العمل أو شخصاً توظفه ليقوم بعمل ما من أجلك، أو ليكتب لك بعض الأكواد البرمجية. وكما هو الحال عند العمل مع موظف، توجد حاجز تواصل بينك وبين الوكيل. والأمر المتعلق بهذا الحاجز هو أنه لن يختفي مع تحسن النماذج. لن يعرف النموذج أبداً ما يدور في ذهنك بالضبط. لذا، سيتعين عليك دائماً التحسين وتجاوز حاجز التواصل هذا. هذا لأنها ليست مشكلة نموذج، </p>
-<p><strong>Estimated Time:</strong> 1 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/shorts/LGj1oUidC7Q">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2012ba7f275c2c072c459b6a755220659b4562d3838498390be878e1ab95e71864&amp;body=Item%3A%20%22Don&apos;t%20underestimate%20the%20communication%20barrier%22%0AFingerprint%3A%2012ba7f275c2c072c459b6a755220659b4562d3838498390be878e1ab95e71864%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Huberman Lab] Essentials: Manage Stress &amp;amp; Build Resilience | Dr. Elissa Epel</title>
-      <link>https://www.youtube.com/watch?v=RqMWvhvt0DQ</link>
-      <guid isPermaLink="false">musement:pool:1e94f0c2539a4268f7e29a8ddb6953e9382abb07c93941eb312951fd1c0c65ec</guid>
-      <pubDate>Thu, 08 Oct 2026 12:00:29 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Huberman Lab | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>مرحبًا بكم في &amp;quot; أساسيات مختبر هوبرمان&amp;quot;، حيث نستعرض حلقاتنا السابقة لتقديم الأدوات الأكثر فاعلية والمستندة إلى العلم من أجل الصحة العقلية والجسدية والأداء. أنا أندرو هوبرمان، وأنا أستاذ في علم الأحياء العصبي وطب العيون في كلية الطب بجامعة ستانفورد. والآن، ننتقل إلى نقاشي مع الدكتورة إليسا إيبل. دكتورة إيبل، أهلاً بكِ. &amp;gt;&amp;gt; شكرًا لك. &amp;gt;&amp;gt; سعيد جدًا بوجودكِ معنا هنا. أود أن نبدأ بأن تشرحي لنا قليلاً عن أشكال التوتر المختلفة. كما تعلمين، نسمع أن التوتر سيء، وأنه قد يقتلنا، ولا أحد </p>
-<p><strong>Estimated Time:</strong> 31 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/watch?v=RqMWvhvt0DQ">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%201e94f0c2539a4268f7e29a8ddb6953e9382abb07c93941eb312951fd1c0c65ec&amp;body=Item%3A%20%22Essentials%3A%20Manage%20Stress%20%26amp%3B%20Build%20Resilience%20%7C%20Dr.%20Elissa%20Epel%22%0AFingerprint%3A%201e94f0c2539a4268f7e29a8ddb6953e9382abb07c93941eb312951fd1c0c65ec%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] How we ditched presentations and embraced silence in our lab meetings</title>
@@ -248,28 +140,16 @@
 <p><a href="https://www.nature.com/articles/d41586-026-02864-z">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20b011674e6b2faa492c16a5bc7c1ae0355338f4a813c2c614118dae419cc7c755&amp;body=Item%3A%20%22Blend%22%0AFingerprint%3A%20b011674e6b2faa492c16a5bc7c1ae0355338f4a813c2c614118dae419cc7c755%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] An early predecessor to mammals could swim, suckle and swallow</title>
-      <link>https://www.nature.com/articles/d41586-026-03069-0</link>
-      <guid isPermaLink="false">musement:pool:2328d7753f8144ab247b95988e940fefe52cdbb61bc2fb33b530a84f357dcd8c</guid>
+      <title>[Nature News] Nuclear clocks tick for the first time</title>
+      <link>https://www.nature.com/articles/d41586-026-03060-9</link>
+      <guid isPermaLink="false">musement:pool:d217b8a850a36c89c00da36e49163ded5af911df70e5998df4b1191e46c54457</guid>
       <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Akio Kawasaki</p>
 <p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Nature, Published online: 07 October 2026; doi:10.1038/d41586-026-03069-0 A fossil of an early ancestor of mammals from the Jurassic period reveals a mammal-like throat passage (pharynx) and throat bones (hyoids). It fills a gap in our knowledge about throat features in the animals from which modern mammals evolved their ability to swallow as adults and suckle milk as babies.</p>
+<p>Nature, Published online: 07 October 2026; doi:10.1038/d41586-026-03060-9 Ultraprecise clocks that use transitions in atomic nuclei to keep time show promise as a next-generation time standard and for probing fundamental physics.</p>
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03069-0">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%202328d7753f8144ab247b95988e940fefe52cdbb61bc2fb33b530a84f357dcd8c&amp;body=Item%3A%20%22An%20early%20predecessor%20to%20mammals%20could%20swim%2C%20suckle%20and%20swallow%22%0AFingerprint%3A%202328d7753f8144ab247b95988e940fefe52cdbb61bc2fb33b530a84f357dcd8c%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Australia’s bush fires got worse after British colonization — this is why</title>
-      <link>https://www.nature.com/articles/d41586-026-03184-y</link>
-      <guid isPermaLink="false">musement:pool:6693ae8e5b4688d25fb9628dc38f532c7f2d8336151c0a5e722d4ac493b91cb2</guid>
-      <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> James Dinneen</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Nature, Published online: 07 October 2026; doi:10.1038/d41586-026-03184-y The suppression of Indigenous burning practices probably spurred the growth of flammable forests.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03184-y">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%206693ae8e5b4688d25fb9628dc38f532c7f2d8336151c0a5e722d4ac493b91cb2&amp;body=Item%3A%20%22Australia%E2%80%99s%20bush%20fires%20got%20worse%20after%20British%20colonization%20%E2%80%94%20this%20is%20why%22%0AFingerprint%3A%206693ae8e5b4688d25fb9628dc38f532c7f2d8336151c0a5e722d4ac493b91cb2%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+<p><a href="https://www.nature.com/articles/d41586-026-03060-9">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20d217b8a850a36c89c00da36e49163ded5af911df70e5998df4b1191e46c54457&amp;body=Item%3A%20%22Nuclear%20clocks%20tick%20for%20the%20first%20time%22%0AFingerprint%3A%20d217b8a850a36c89c00da36e49163ded5af911df70e5998df4b1191e46c54457%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] Scientists take a radiometer for a spin in a hot-air balloon</title>
@@ -380,30 +260,6 @@
 <p><a href="https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2026AV002570">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20324038cf3add70ccab6c153e28091c7b17aee130402797d1a0d5fd7f15a6b563&amp;body=Item%3A%20%22Oxygen-deprived%20underwater%20zones%20may%20not%20be%20%E2%80%9Cdead%20zones%E2%80%9D%20but%20clue%20to%20early%20life%22%0AFingerprint%3A%20324038cf3add70ccab6c153e28091c7b17aee130402797d1a0d5fd7f15a6b563%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Dwarkesh Podcast] Si Sheppard – How did a few hundred Spanish soldiers topple two empires?</title>
-      <link>https://www.dwarkesh.com/p/si-sheppard</link>
-      <guid isPermaLink="false">musement:pool:5a5b19102292d48de42735da0b798aff6ebe71ab8051abcf6326f26a4ad985a4</guid>
-      <pubDate>Thu, 01 Oct 2026 15:28:28 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Dwarkesh Podcast | <strong>Author:</strong> Dwarkesh Patel</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>New episode with military historian Si Sheppard . The conquests of the Aztec and Inca empires might be the most shocking events in human history. Hernan Cortés and some hundreds of Conquistadors landed on a new continent they knew basically nothing about, and within 2 and a half years, conquered the 6 million strong Aztec empire. Then, a decade later, Francisco Pizarro did the same thing to an Incan Empire of some 10 million inhabitants. In both cases, the Conquistadors consistently beat native </p>
-<p><strong>Estimated Time:</strong> 97 min (podcast)</p>
-<hr/>
-<p><a href="https://www.dwarkesh.com/p/si-sheppard">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%205a5b19102292d48de42735da0b798aff6ebe71ab8051abcf6326f26a4ad985a4&amp;body=Item%3A%20%22Si%20Sheppard%20%E2%80%93%20How%20did%20a%20few%20hundred%20Spanish%20soldiers%20topple%20two%20empires%3F%22%0AFingerprint%3A%205a5b19102292d48de42735da0b798aff6ebe71ab8051abcf6326f26a4ad985a4%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Huberman Lab] Tools to Improve Your Focus &amp;amp; Concentration | Huberman Lab Essentials</title>
-      <link>https://www.youtube.com/watch?v=8e3RC1L5V_Y</link>
-      <guid isPermaLink="false">musement:pool:e538e62e620cfb7b682533af3eb4424c8c4d261713fc524d1f8da0a1f7081292</guid>
-      <pubDate>Thu, 01 Oct 2026 12:00:35 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Huberman Lab | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>مرحبًا بكم في أساسيات مختبر هوبرمان، حيث نستعرض الحلقات السابقة لاستخلاص أكثر الأدوات العلمية فعالية وقابلية للتطبيق لتحسين الصحة العقلية والبدنية والأداء. أنا أندرو هوبرمان، أستاذ علم الأحياء العصبية وطب العيون في كلية الطب بجامعة ستانفورد. نناقش اليوم التركيز والانتباه والأدوات المتاحة لتحسين قدرتك على التركيز. ستتيح لك هذه الأدوات الاستفادة من الكيمياء العصبية والدوائر العصبية داخل دماغك وجسمك، والتي أثبتت الدراسات العلمية الموثوقة أنها قادرة على تحسين قدراتك على التركيز بشكل ملحوظ. لأعطيكم ل</p>
-<p><strong>Estimated Time:</strong> 37 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/watch?v=8e3RC1L5V_Y">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20e538e62e620cfb7b682533af3eb4424c8c4d261713fc524d1f8da0a1f7081292&amp;body=Item%3A%20%22Tools%20to%20Improve%20Your%20Focus%20%26amp%3B%20Concentration%20%7C%20Huberman%20Lab%20Essentials%22%0AFingerprint%3A%20e538e62e620cfb7b682533af3eb4424c8c4d261713fc524d1f8da0a1f7081292%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Nature News] The buck stops with me</title>
       <link>https://www.nature.com/articles/d41586-026-02863-0</link>
       <guid isPermaLink="false">musement:pool:b64d7fea5b50c890126ea29adf7b48a5b10a7cfe262b395b39240800f4a0d7a3</guid>
@@ -464,18 +320,6 @@
 <p><a href="https://www.nature.com/articles/d41586-026-03046-7">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2048190739234e0f04bf8d9b2c64719d00f054645315e3fa3d4e81282d2cc6f8c1&amp;body=Item%3A%20%22AI-powered%20medical%20devices%20must%20be%20tested%20in%20real-world%20settings%22%0AFingerprint%3A%2048190739234e0f04bf8d9b2c64719d00f054645315e3fa3d4e81282d2cc6f8c1%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Huberman Lab] What Humans, Animals and Plants Tell Us About Consciousness | Michael Pollan</title>
-      <link>https://www.youtube.com/watch?v=nk15CT41MFc</link>
-      <guid isPermaLink="false">musement:pool:bf233a6237edbe77a7294643391370cfe9efd21196b7b873471883a991af37be</guid>
-      <pubDate>Mon, 28 Sep 2026 12:00:07 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Huberman Lab | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>I came out of this experience of studying consciousness and looking at all the theories of consciousness. I don&amp;#39;t want to give it away but we have no idea about consciousness really how it&amp;#39;s how how brain matter generates consciousness if indeed that&amp;#39;s how it happens and there are people who doubt that&amp;#39;s how it happens it could be that the brain channels consciousness right I mean that if you conceive of consciousness as like electromagnetic waves &amp;gt;&amp;gt; um brains are like radi</p>
-<p><strong>Estimated Time:</strong> 2 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/watch?v=nk15CT41MFc">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20bf233a6237edbe77a7294643391370cfe9efd21196b7b873471883a991af37be&amp;body=Item%3A%20%22What%20Humans%2C%20Animals%20and%20Plants%20Tell%20Us%20About%20Consciousness%20%7C%20Michael%20Pollan%22%0AFingerprint%3A%20bf233a6237edbe77a7294643391370cfe9efd21196b7b873471883a991af37be%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Nature News] Stephen Hawking biography explores an ‘exceptionally clear, uncluttered mind’</title>
       <link>https://www.nature.com/articles/d41586-026-02959-7</link>
       <guid isPermaLink="false">musement:pool:b36a9fa67e160869a573cc70366972d6c541d63d4c22704ab4eb977fdd019ece</guid>
@@ -488,18 +332,6 @@
 <p><a href="https://www.nature.com/articles/d41586-026-02959-7">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20b36a9fa67e160869a573cc70366972d6c541d63d4c22704ab4eb977fdd019ece&amp;body=Item%3A%20%22Stephen%20Hawking%20biography%20explores%20an%20%E2%80%98exceptionally%20clear%2C%20uncluttered%20mind%E2%80%99%22%0AFingerprint%3A%20b36a9fa67e160869a573cc70366972d6c541d63d4c22704ab4eb977fdd019ece%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[3Blue1Brown] The Phone Number puzzle</title>
-      <link>https://www.youtube.com/shorts/ausLKMojXaY</link>
-      <guid isPermaLink="false">musement:pool:9c172cd9f77615635d6bc64f08ccbe4eef3bd4e27e57f4f9eaa9162bff985e38</guid>
-      <pubDate>Fri, 25 Sep 2026 13:35:02 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> 3Blue1Brown | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Here&amp;#39;s a surprising fact. If you take your phone number, it&amp;#39;s possible to find another whole number bigger than zero such that multiplying the two of these results in an even bigger number consisting of just ones and zeros. What&amp;#39;s more, if your phone number happens to end with a 1, 3, 7 or 9, it&amp;#39;s possible to find a product like this where every single digit in the result is just a 1. This is part of a series of monthly puzzlers, and the puzzle for you this month. is to prove why</p>
-<p><strong>Estimated Time:</strong> 1 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/shorts/ausLKMojXaY">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%209c172cd9f77615635d6bc64f08ccbe4eef3bd4e27e57f4f9eaa9162bff985e38&amp;body=Item%3A%20%22The%20Phone%20Number%20puzzle%22%0AFingerprint%3A%209c172cd9f77615635d6bc64f08ccbe4eef3bd4e27e57f4f9eaa9162bff985e38%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Nature News] Why science wouldn’t exist without alchemy, curiosity and great writing: Books in brief</title>
       <link>https://www.nature.com/articles/d41586-026-03032-z</link>
       <guid isPermaLink="false">musement:pool:bda5a0b4bb8d22c66c40c90644c4c42eca14744ddb6a294d20c0824143b005df</guid>
@@ -510,18 +342,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-03032-z">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20bda5a0b4bb8d22c66c40c90644c4c42eca14744ddb6a294d20c0824143b005df&amp;body=Item%3A%20%22Why%20science%20wouldn%E2%80%99t%20exist%20without%20alchemy%2C%20curiosity%20and%20great%20writing%3A%20Books%20in%20brief%22%0AFingerprint%3A%20bda5a0b4bb8d22c66c40c90644c4c42eca14744ddb6a294d20c0824143b005df%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Huberman Lab] Dr. Arthur Brooks: The 3 Macronutrients of True Happiness</title>
-      <link>https://www.youtube.com/shorts/xmEnK-WWlUY</link>
-      <guid isPermaLink="false">musement:pool:5b9959c8a65330bad0fb3e7d1c63f81ad2d3d057efeed1545b95da66a9aef7de</guid>
-      <pubDate>Thu, 24 Sep 2026 21:44:43 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Huberman Lab | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>There are three macronutrients to the happiest life. The happiest people have enjoyment, satisfaction, and meaning. Those are the three macronutrients. Now, that&amp;#39;s important, because it means you need to enjoy your life and you need to know the difference between enjoyment and pleasure, which many people don&amp;#39;t. I mean, the pursuit of pleasure is not the secret to happiness, it&amp;#39;s the secret to rehab. Satisfaction, which is the joy of an accomplishment or an activity after struggle. An</p>
-<p><strong>Estimated Time:</strong> 1 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/shorts/xmEnK-WWlUY">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%205b9959c8a65330bad0fb3e7d1c63f81ad2d3d057efeed1545b95da66a9aef7de&amp;body=Item%3A%20%22Dr.%20Arthur%20Brooks%3A%20The%203%20Macronutrients%20of%20True%20Happiness%22%0AFingerprint%3A%205b9959c8a65330bad0fb3e7d1c63f81ad2d3d057efeed1545b95da66a9aef7de%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Hacker News] The Board Game of the Alpha Nerds (2014)</title>
@@ -546,30 +366,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://dynomight.substack.com/p/liver">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%203179c5de5974307ad0f47e603ff9f815b6abb2b6ecbfc18a413e6f9af4fd59ce&amp;body=Item%3A%20%22Why%20is%20the%20liver%20so%20weirdly%20regenerative%3F%22%0AFingerprint%3A%203179c5de5974307ad0f47e603ff9f815b6abb2b6ecbfc18a413e6f9af4fd59ce%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Veritasium] What happens to these balloons when you open the valve?</title>
-      <link>https://www.youtube.com/shorts/VKlulHwMxgU</link>
-      <guid isPermaLink="false">musement:pool:a7bce9c9b81e9ea582f5c9f15cf3ceda048d982a0bd2a67de6d467570153328b</guid>
-      <pubDate>Thu, 24 Sep 2026 13:00:24 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Veritasium | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>I&amp;#39;ve got a big balloon and a small balloon separated by a valve. What happens when I open it? How is that air going to flow? What&amp;#39;s going to happen to the big balloon? What&amp;#39;s going to happen to the small balloon? &amp;gt;&amp;gt; Um Um &amp;gt;&amp;gt; I think they may be swap sizes. &amp;gt;&amp;gt; I think nothing&amp;#39;s going to &amp;gt;&amp;gt; atmospheric pressure, I think nothing will happen. &amp;gt;&amp;gt; Nothing&amp;#39;s going to happen? &amp;gt;&amp;gt; This one is going to get bigger because I feel like this one&amp;#39;s alr</p>
-<p><strong>Estimated Time:</strong> 2 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/shorts/VKlulHwMxgU">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a7bce9c9b81e9ea582f5c9f15cf3ceda048d982a0bd2a67de6d467570153328b&amp;body=Item%3A%20%22What%20happens%20to%20these%20balloons%20when%20you%20open%20the%20valve%3F%22%0AFingerprint%3A%20a7bce9c9b81e9ea582f5c9f15cf3ceda048d982a0bd2a67de6d467570153328b%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Huberman Lab] Essentials: Optimal Protocols to Build Strength &amp;amp; Grow Muscles | Dr. Andy Galpin</title>
-      <link>https://www.youtube.com/watch?v=Gu04f6aFuBY</link>
-      <guid isPermaLink="false">musement:pool:70e0b72343fee3d664bc3e08beeb55d26c60393b17bec29637a428ddf3c2e4bb</guid>
-      <pubDate>Thu, 24 Sep 2026 12:00:24 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Huberman Lab | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Welcome to Huberman Lab Essentials, [music] where we revisit past episodes for the most potent and actionable science-based [music] tools for mental health, physical health, and performance. &amp;gt;&amp;gt; [music] &amp;gt;&amp;gt; I&amp;#39;m Andrew Huberman, and I&amp;#39;m a professor of neurobiology and ophthalmology at Stanford School of Medicine. And now, for my discussion with Dr. Andy Galpin. Today, we&amp;#39;re talking about strength and hypertrophy. And so, right out the gate, I just want to ask you, why should</p>
-<p><strong>Estimated Time:</strong> 1 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/watch?v=Gu04f6aFuBY">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2070e0b72343fee3d664bc3e08beeb55d26c60393b17bec29637a428ddf3c2e4bb&amp;body=Item%3A%20%22Essentials%3A%20Optimal%20Protocols%20to%20Build%20Strength%20%26amp%3B%20Grow%20Muscles%20%7C%20Dr.%20Andy%20Galpin%22%0AFingerprint%3A%2070e0b72343fee3d664bc3e08beeb55d26c60393b17bec29637a428ddf3c2e4bb%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] Huge hoard of metal bars hints at vast Iron Age trade</title>
@@ -606,6 +402,210 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/s41586-026-11007-3">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2062cb8d84659f41197b0c08d74da44071894f33cda18c527a65dfdc861381d0e5&amp;body=Item%3A%20%22Reference%20genomes%20and%20fossils%20revise%20bat%20family%20phylogeny%20and%20biogeography%22%0AFingerprint%3A%2062cb8d84659f41197b0c08d74da44071894f33cda18c527a65dfdc861381d0e5%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Six principles for supporting academic freedom in universities</title>
+      <link>https://www.nature.com/articles/d41586-026-02932-4</link>
+      <guid isPermaLink="false">musement:pool:b9262f4477d5b08d2c120b2a7084485cefce51e0f7262ff9fd4c7a0209f6505e</guid>
+      <pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Sarah de Rijcke</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Nature, Published online: 21 September 2026; doi:10.1038/d41586-026-02932-4 Many academics are concerned about threats to independent enquiry in higher education. Here’s how it can be protected while taking legitimate concerns into account.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02932-4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20b9262f4477d5b08d2c120b2a7084485cefce51e0f7262ff9fd4c7a0209f6505e&amp;body=Item%3A%20%22Six%20principles%20for%20supporting%20academic%20freedom%20in%20universities%22%0AFingerprint%3A%20b9262f4477d5b08d2c120b2a7084485cefce51e0f7262ff9fd4c7a0209f6505e%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] How do I change labs gracefully during my PhD?</title>
+      <link>https://www.nature.com/articles/d41586-026-02441-4</link>
+      <guid isPermaLink="false">musement:pool:4c6f99b416dbfd931e0f097227cb85ba04d6521fff7c45fca6fcd7f76729582d</guid>
+      <pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> N. G. Boeck</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Nature, Published online: 21 September 2026; doi:10.1038/d41586-026-02441-4 A scientist in training seeks help in finding a new adviser without damaging existing working relationships.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02441-4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%204c6f99b416dbfd931e0f097227cb85ba04d6521fff7c45fca6fcd7f76729582d&amp;body=Item%3A%20%22How%20do%20I%20change%20labs%20gracefully%20during%20my%20PhD%3F%22%0AFingerprint%3A%204c6f99b416dbfd931e0f097227cb85ba04d6521fff7c45fca6fcd7f76729582d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] How research funding took me out of the lab and into leadership</title>
+      <link>https://www.nature.com/articles/d41586-026-02184-2</link>
+      <guid isPermaLink="false">musement:pool:4930f58b3b20d1cbdea2b03fb9dd5ab3ea2ff9d6596e45fb65197abba0d3055d</guid>
+      <pubDate>Fri, 18 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Anna  Sandak</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Nature, Published online: 18 September 2026; doi:10.1038/d41586-026-02184-2 Landing two large grants caused Anna Sandak to take on a managerial role in her team and made her reflect on what it means to contribute to research.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02184-2">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%204930f58b3b20d1cbdea2b03fb9dd5ab3ea2ff9d6596e45fb65197abba0d3055d&amp;body=Item%3A%20%22How%20research%20funding%20took%20me%20out%20of%20the%20lab%20and%20into%20leadership%22%0AFingerprint%3A%204930f58b3b20d1cbdea2b03fb9dd5ab3ea2ff9d6596e45fb65197abba0d3055d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Backups Aren&apos;t Simple</title>
+      <link>https://filipovski.net/2026/09/16/backups-arent-simple.html</link>
+      <guid isPermaLink="false">musement:pool:ec59fc440715f439a843e9a3f85531fec551dfcc4749232cba57365c8ff64a02</guid>
+      <pubDate>Wed, 16 Sep 2026 20:27:16 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> afilipovski</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Article URL: https://filipovski.net/2026/09/16/backups-arent-simple.html Comments URL: https://news.ycombinator.com/item?id=49732513 Points: 52 # Comments: 20</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://filipovski.net/2026/09/16/backups-arent-simple.html">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20ec59fc440715f439a843e9a3f85531fec551dfcc4749232cba57365c8ff64a02&amp;body=Item%3A%20%22Backups%20Aren&apos;t%20Simple%22%0AFingerprint%3A%20ec59fc440715f439a843e9a3f85531fec551dfcc4749232cba57365c8ff64a02%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Why Does the Universe Expand?</title>
+      <link>https://cosmicave.org/2026/09/15/why-does-the-universe-expand/</link>
+      <guid isPermaLink="false">musement:pool:47c13a0d554cb7a072b25bcf1abb1fe3df6efcf98c3f25959b4074f54882c10a</guid>
+      <pubDate>Wed, 16 Sep 2026 19:56:38 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> the__alchemist</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Article URL: https://cosmicave.org/2026/09/15/why-does-the-universe-expand/ Comments URL: https://news.ycombinator.com/item?id=49732087 Points: 19 # Comments: 8</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://cosmicave.org/2026/09/15/why-does-the-universe-expand/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2047c13a0d554cb7a072b25bcf1abb1fe3df6efcf98c3f25959b4074f54882c10a&amp;body=Item%3A%20%22Why%20Does%20the%20Universe%20Expand%3F%22%0AFingerprint%3A%2047c13a0d554cb7a072b25bcf1abb1fe3df6efcf98c3f25959b4074f54882c10a%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Small programming tricks</title>
+      <link>https://will-keleher.com/posts/small-programming-tricks-matter/</link>
+      <guid isPermaLink="false">musement:pool:fa71584bf1aa1550272025020ca0dc5bd7cadb729c8ab929023775c77e68fbfd</guid>
+      <pubDate>Wed, 16 Sep 2026 15:56:47 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> signa11</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Article URL: https://will-keleher.com/posts/small-programming-tricks-matter/ Comments URL: https://news.ycombinator.com/item?id=49729000 Points: 378 # Comments: 180</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://will-keleher.com/posts/small-programming-tricks-matter/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20fa71584bf1aa1550272025020ca0dc5bd7cadb729c8ab929023775c77e68fbfd&amp;body=Item%3A%20%22Small%20programming%20tricks%22%0AFingerprint%3A%20fa71584bf1aa1550272025020ca0dc5bd7cadb729c8ab929023775c77e68fbfd%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Anatomy of a Texture</title>
+      <link>https://agentlien.github.io/texture/</link>
+      <guid isPermaLink="false">musement:pool:badd6cdc24a87b9a97c5232f522b656aaf85d2a235a5a860f01a1e02f1126a1c</guid>
+      <pubDate>Wed, 16 Sep 2026 14:28:28 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> Agentlien</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>I just uploaded a new article describing how a modern video game texture is stored in graphics memory, why it&apos;s done this way, and how it may differ between platforms. It is called Anatomy of a Texture. Comments URL: https://news.ycombinator.com/item?id=49727592 Points: 71 # Comments: 12</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://agentlien.github.io/texture/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20badd6cdc24a87b9a97c5232f522b656aaf85d2a235a5a860f01a1e02f1126a1c&amp;body=Item%3A%20%22Anatomy%20of%20a%20Texture%22%0AFingerprint%3A%20badd6cdc24a87b9a97c5232f522b656aaf85d2a235a5a860f01a1e02f1126a1c%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Mechanisms of Transcriptional Regulation by Salicylic Acid Receptors</title>
+      <link>https://www.nature.com/articles/s41586-026-11123-0</link>
+      <guid isPermaLink="false">musement:pool:5670e65585e4677b9189801eb91c92000102cd5ca9b9bced4c9e7cea6b64c5c2</guid>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Nature, Published online: 16 September 2026; doi:10.1038/s41586-026-11123-0 Mechanisms of Transcriptional Regulation by Salicylic Acid Receptors</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/s41586-026-11123-0">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%205670e65585e4677b9189801eb91c92000102cd5ca9b9bced4c9e7cea6b64c5c2&amp;body=Item%3A%20%22Mechanisms%20of%20Transcriptional%20Regulation%20by%20Salicylic%20Acid%20Receptors%22%0AFingerprint%3A%205670e65585e4677b9189801eb91c92000102cd5ca9b9bced4c9e7cea6b64c5c2%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Assessing biological degradation of non-hydrolysable synthetic polymers</title>
+      <link>https://www.nature.com/articles/s41586-026-10918-5</link>
+      <guid isPermaLink="false">musement:pool:7611f5a6bbec8e6843cf65c815e295088b6a68b3e2436820d3b4f62678ebc8f5</guid>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Nature, Published online: 16 September 2026; doi:10.1038/s41586-026-10918-5 The evidence for biological degradation of non-hydrolysable synthetic polymers is critically evaluated to propose best-practice principles for experimental design that should promote reproducibility and impact across this field.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/s41586-026-10918-5">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%207611f5a6bbec8e6843cf65c815e295088b6a68b3e2436820d3b4f62678ebc8f5&amp;body=Item%3A%20%22Assessing%20biological%20degradation%20of%20non-hydrolysable%20synthetic%20polymers%22%0AFingerprint%3A%207611f5a6bbec8e6843cf65c815e295088b6a68b3e2436820d3b4f62678ebc8f5%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] I who have never known trees</title>
+      <link>https://www.nature.com/articles/d41586-026-02859-w</link>
+      <guid isPermaLink="false">musement:pool:b9f34aa74e59ed5d200dd550d88b93c193e2e65a4b909643f437a2f4dda3065d</guid>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Hannah Cocks</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Nature, Published online: 16 September 2026; doi:10.1038/d41586-026-02859-w Lost connections.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02859-w">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20b9f34aa74e59ed5d200dd550d88b93c193e2e65a4b909643f437a2f4dda3065d&amp;body=Item%3A%20%22I%20who%20have%20never%20known%20trees%22%0AFingerprint%3A%20b9f34aa74e59ed5d200dd550d88b93c193e2e65a4b909643f437a2f4dda3065d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Fraud sealed the fate of controversial zoologist Paul Kammerer — 100 years on, his ideas deserve revisiting</title>
+      <link>https://www.nature.com/articles/d41586-026-02851-4</link>
+      <guid isPermaLink="false">musement:pool:b2f506bcc4f6e6697e9a21ff05995584ba8a472d2f24df678f9eb4fc7b711b77</guid>
+      <pubDate>Mon, 14 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Max Telford</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Nature, Published online: 14 September 2026; doi:10.1038/d41586-026-02851-4 After an eventful life in the limelight, the discovery of a manipulated specimen preceded the biologist’s death. Questions about his findings remain.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02851-4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20b2f506bcc4f6e6697e9a21ff05995584ba8a472d2f24df678f9eb4fc7b711b77&amp;body=Item%3A%20%22Fraud%20sealed%20the%20fate%20of%20controversial%20zoologist%20Paul%20Kammerer%20%E2%80%94%20100%20years%20on%2C%20his%20ideas%20deserve%20revisiting%22%0AFingerprint%3A%20b2f506bcc4f6e6697e9a21ff05995584ba8a472d2f24df678f9eb4fc7b711b77%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Ruins of ancient Asian city show engineering prowess and organization</title>
+      <link>https://www.nature.com/articles/d41586-026-02821-w</link>
+      <guid isPermaLink="false">musement:pool:d7c0235d2b97db62901ccd2c9b47fcb8a0bb609169b2c28f4fa7cbd6244ff858</guid>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Nature, Published online: 09 September 2026; doi:10.1038/d41586-026-02821-w The 5,000-year-old city of Liangzhu has mounds, dams and city walls built in a challenging waterlogged site.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02821-w">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20d7c0235d2b97db62901ccd2c9b47fcb8a0bb609169b2c28f4fa7cbd6244ff858&amp;body=Item%3A%20%22Ruins%20of%20ancient%20Asian%20city%20show%20engineering%20prowess%20and%20organization%22%0AFingerprint%3A%20d7c0235d2b97db62901ccd2c9b47fcb8a0bb609169b2c28f4fa7cbd6244ff858%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Denisovans from southwestern China and their subsistence strategies</title>
+      <link>https://www.nature.com/articles/s41586-026-10997-4</link>
+      <guid isPermaLink="false">musement:pool:bfcfa4de2ce464baa52298f66772be3c0946d2940c2def922e2d9122479a6fcd</guid>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Nature, Published online: 09 September 2026; doi:10.1038/s41586-026-10997-4 Evidence from Bianfu Cave shows specialized hunting, expedient stone-tool production and extensive bone use of Denisovans, providing new insights into their ecology, behaviour and cultural legacy in eastern Asia.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/s41586-026-10997-4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20bfcfa4de2ce464baa52298f66772be3c0946d2940c2def922e2d9122479a6fcd&amp;body=Item%3A%20%22Denisovans%20from%20southwestern%20China%20and%20their%20subsistence%20strategies%22%0AFingerprint%3A%20bfcfa4de2ce464baa52298f66772be3c0946d2940c2def922e2d9122479a6fcd%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Ancient proteins identify various Denisovan remains from Southwest China</title>
+      <link>https://www.nature.com/articles/s41586-026-10976-9</link>
+      <guid isPermaLink="false">musement:pool:26a705ac76b06527908f2f9951d696729eb11ba6a46acf7e22c54758034ed55c</guid>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Nature, Published online: 09 September 2026; doi:10.1038/s41586-026-10976-9 Identification and proteomic analysis of bone fragments and teeth from an excavation in Southwest China provide insight into the evolution and phenotype of Denisovans and fill a geographical gap in their documented distribution.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/s41586-026-10976-9">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2026a705ac76b06527908f2f9951d696729eb11ba6a46acf7e22c54758034ed55c&amp;body=Item%3A%20%22Ancient%20proteins%20identify%20various%20Denisovan%20remains%20from%20Southwest%20China%22%0AFingerprint%3A%2026a705ac76b06527908f2f9951d696729eb11ba6a46acf7e22c54758034ed55c%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Use AI as a sparring partner, not an oracle</title>
+      <link>https://www.nature.com/articles/d41586-026-02846-1</link>
+      <guid isPermaLink="false">musement:pool:5a3336b6255158a619a02bfa9a916c9511bcf940d15de0f0819cbb6d2e7adf65</guid>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Marc Schmitt</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Nature, Published online: 09 September 2026; doi:10.1038/d41586-026-02846-1 As artificial-intelligence tools become crucial collaborators in science, universities must teach students to challenge such systems and assess their ability to do so.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02846-1">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%205a3336b6255158a619a02bfa9a916c9511bcf940d15de0f0819cbb6d2e7adf65&amp;body=Item%3A%20%22Use%20AI%20as%20a%20sparring%20partner%2C%20not%20an%20oracle%22%0AFingerprint%3A%205a3336b6255158a619a02bfa9a916c9511bcf940d15de0f0819cbb6d2e7adf65%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Medicines do no good if people don’t take them</title>
+      <link>https://www.nature.com/articles/d41586-026-02658-3</link>
+      <guid isPermaLink="false">musement:pool:007806fda83a71a352032e7f7953a4f183d6fb22a2db660de2137455f74e05e2</guid>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Laura Vargas-Parada</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Nature, Published online: 09 September 2026; doi:10.1038/d41586-026-02658-3 Health psychologist Rob Horne explains why medication non-adherence is such a problem, and how behavioural science can help to address it.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02658-3">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20007806fda83a71a352032e7f7953a4f183d6fb22a2db660de2137455f74e05e2&amp;body=Item%3A%20%22Medicines%20do%20no%20good%20if%20people%20don%E2%80%99t%20take%20them%22%0AFingerprint%3A%20007806fda83a71a352032e7f7953a4f183d6fb22a2db660de2137455f74e05e2%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] A good drug is useless if it misses its target</title>
+      <link>https://www.nature.com/articles/d41586-026-02653-8</link>
+      <guid isPermaLink="false">musement:pool:d5a1f02c2a072176fcbeb94416b52243b45068955df57c16b29d4fdaaf773582</guid>
+      <pubDate>Wed, 09 Sep 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Richard Hodson</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p>Nature, Published online: 09 September 2026; doi:10.1038/d41586-026-02653-8 The best medicines go exactly where they’re needed in the body— and nowhere else.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-02653-8">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20d5a1f02c2a072176fcbeb94416b52243b45068955df57c16b29d4fdaaf773582&amp;body=Item%3A%20%22A%20good%20drug%20is%20useless%20if%20it%20misses%20its%20target%22%0AFingerprint%3A%20d5a1f02c2a072176fcbeb94416b52243b45068955df57c16b29d4fdaaf773582%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
   </channel>
 </rss>
