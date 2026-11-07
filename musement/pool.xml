@@ -5,7 +5,7 @@
     <link>https://zhenghe-md.github.io/musement</link>
     <description>Unexposed candidate materials collected from configured sources</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 06 Nov 2026 00:16:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 07 Nov 2026 00:17:04 GMT</lastBuildDate>
     <atom:link href="https://zhenghe-md.github.io/musement/pool.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Hacker News] Introducing Images 2.6</title>
@@ -25,7 +25,7 @@
       <guid isPermaLink="false">musement:pool:86d5c720b5bd89c83e644ef4fa8b65095c449c109db6c038350b0cfc37ec280b</guid>
       <pubDate>Wed, 04 Nov 2026 23:33:14 GMT</pubDate>
       <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> dangelosaurus</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
 <p>Article URL: https://openai.com/index/a-thousand-fewer-paths-to-root/ Comments URL: https://news.ycombinator.com/item?id=50372929 Points: 13 # Comments: 6</p>
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
@@ -61,7 +61,7 @@
       <guid isPermaLink="false">musement:pool:fe9765a0625b59e8a9b43e7a0431a03b94307d72301e4b29903a8b8f35751be2</guid>
       <pubDate>Wed, 04 Nov 2026 22:01:49 GMT</pubDate>
       <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> muricula</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
 <p>Article URL: https://icode4.coffee/?p=1746 Comments URL: https://news.ycombinator.com/item?id=50372164 Points: 40 # Comments: 2</p>
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
@@ -73,7 +73,7 @@
       <guid isPermaLink="false">musement:pool:7ec74436867870eebb52052ab58eb2910ff8fbec389bae57226d8ef70f8324a0</guid>
       <pubDate>Wed, 04 Nov 2026 20:57:10 GMT</pubDate>
       <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> colejohnson66</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
 <p>Article URL: https://dbushell.com/2026/11/03/xslt-rip/ Comments URL: https://news.ycombinator.com/item?id=50371408 Points: 27 # Comments: 5</p>
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
@@ -121,7 +121,7 @@
       <guid isPermaLink="false">musement:pool:b6a6340ff31bca12eae41bbcc9fedac16b1fadeaee16b0b87be509774f63a738</guid>
       <pubDate>Wed, 04 Nov 2026 19:50:23 GMT</pubDate>
       <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> speckx</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
 <p>Article URL: https://www.birdsoutsidemywindow.org/2026/11/03/insects-dont-swarm-at-led-lights/ Comments URL: https://news.ycombinator.com/item?id=50370610 Points: 146 # Comments: 87</p>
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
@@ -145,7 +145,7 @@
       <guid isPermaLink="false">musement:pool:7490cc27f825470bfc4b811091e4c1b4e089f09415a81447976c8cac72014d65</guid>
       <pubDate>Wed, 04 Nov 2026 18:51:27 GMT</pubDate>
       <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> daniel_rh</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
 <p>Article URL: https://fireflyk64.github.io/wcmulti/ Comments URL: https://news.ycombinator.com/item?id=50369895 Points: 93 # Comments: 11</p>
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
@@ -157,7 +157,7 @@
       <guid isPermaLink="false">musement:pool:7274d352b0b758925373fd3c549cb83056fc379ab8c18b06419a9f709eb3b3b3</guid>
       <pubDate>Wed, 04 Nov 2026 18:40:54 GMT</pubDate>
       <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> gmays</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
 <p>Article URL: https://longreads.com/2026/11/03/murder-friendship-doubt/ Comments URL: https://news.ycombinator.com/item?id=50369754 Points: 100 # Comments: 56</p>
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
@@ -248,6 +248,18 @@
 <p><a href="https://pcdealcheck.com/">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%202b6dc67e5ac6a764de85ba55e10971101289af0153f8aea0b86a28975a88f127&amp;body=Item%3A%20%22Show%20HN%3A%20I%20built%20a%20tool%20that%20prices%20a%20pre-built%20PC%20part%20by%20part%22%0AFingerprint%3A%202b6dc67e5ac6a764de85ba55e10971101289af0153f8aea0b86a28975a88f127%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
+      <title>[Nature News] Spider snooze stages</title>
+      <link>https://www.nature.com/articles/d41586-026-03487-0</link>
+      <guid isPermaLink="false">musement:pool:5291820b5979d7a334fe6c7e47c2ae05d9ed392845e6c02542e1573c3e334248</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Mary Abraham</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03487-0 How similar are vertebrate and invertebrate sleeping behaviours? An analysis of spiders offers insights about how sleep evolved.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03487-0">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%205291820b5979d7a334fe6c7e47c2ae05d9ed392845e6c02542e1573c3e334248&amp;body=Item%3A%20%22Spider%20snooze%20stages%22%0AFingerprint%3A%205291820b5979d7a334fe6c7e47c2ae05d9ed392845e6c02542e1573c3e334248%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
       <title>[Nature News] Toothbrush zaps bacteria with electricity made when bristles move</title>
       <link>https://www.nature.com/articles/d41586-026-03586-y</link>
       <guid isPermaLink="false">musement:pool:bd7c9d4009a5c8e917f0832006cb1d943be41feef82d81f31184d12f6dbc7958</guid>
@@ -260,16 +272,16 @@
 <p><a href="https://www.nature.com/articles/d41586-026-03586-y">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20bd7c9d4009a5c8e917f0832006cb1d943be41feef82d81f31184d12f6dbc7958&amp;body=Item%3A%20%22Toothbrush%20zaps%20bacteria%20with%20electricity%20made%20when%20bristles%20move%22%0AFingerprint%3A%20bd7c9d4009a5c8e917f0832006cb1d943be41feef82d81f31184d12f6dbc7958%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] A guide to Nature Index tables</title>
-      <link>https://www.nature.com/articles/d41586-026-03344-0</link>
-      <guid isPermaLink="false">musement:pool:bd1d3b726388ec5e0c4278b3dea468bdc433b2afaef66cc3dd85d62aabe67106</guid>
+      <title>[Nature News] First-of-its-kind planetary wreckage holds clues to our Solar System’s fate</title>
+      <link>https://www.nature.com/articles/d41586-026-03537-7</link>
+      <guid isPermaLink="false">musement:pool:0b6c2eccba206bca71362b319fa3d0e69663348d40e2bf7ea55f9755372c085f</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
 <p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03344-0 Information on the methodology used in the ranking for the 2026 Nature Spotlight: Neuroscience.</p>
+<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03537-7 Astronomers spot an unprecedented double disk of debris around a dead star.</p>
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03344-0">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20bd1d3b726388ec5e0c4278b3dea468bdc433b2afaef66cc3dd85d62aabe67106&amp;body=Item%3A%20%22A%20guide%20to%20Nature%20Index%20tables%22%0AFingerprint%3A%20bd1d3b726388ec5e0c4278b3dea468bdc433b2afaef66cc3dd85d62aabe67106%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+<p><a href="https://www.nature.com/articles/d41586-026-03537-7">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%200b6c2eccba206bca71362b319fa3d0e69663348d40e2bf7ea55f9755372c085f&amp;body=Item%3A%20%22First-of-its-kind%20planetary%20wreckage%20holds%20clues%20to%20our%20Solar%20System%E2%80%99s%20fate%22%0AFingerprint%3A%200b6c2eccba206bca71362b319fa3d0e69663348d40e2bf7ea55f9755372c085f%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] &lt;b&gt;Ancient DNA charts spread of Celtic and Germanic languages&lt;/b&gt;</title>
@@ -488,18 +500,6 @@
 <p><a href="https://www.nature.com/articles/d41586-026-03295-6">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%206b2f96b6343d559ca284fc538e3bc6b4cfe86dbf7e25f0d496edee586bd40a56&amp;body=Item%3A%20%22Faint%20exoplanets%20detected%20using%20computational%20approach%20to%20remove%20glare%20from%20stars%22%0AFingerprint%3A%206b2f96b6343d559ca284fc538e3bc6b4cfe86dbf7e25f0d496edee586bd40a56%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] People’s social networks can be unintentionally reshaped during randomized interventions</title>
-      <link>https://www.nature.com/articles/d41586-026-03267-w</link>
-      <guid isPermaLink="false">musement:pool:8b69c95c2b0a1ad96dd7ed199b4dfe3e8d88d90c2a3ba65bef52569efcb6deb7</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03267-w A re-examination of a randomized controlled trial for a health-advice intervention reveals ripple effects and altered relationships in communities in rural Honduras.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03267-w">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%208b69c95c2b0a1ad96dd7ed199b4dfe3e8d88d90c2a3ba65bef52569efcb6deb7&amp;body=Item%3A%20%22People%E2%80%99s%20social%20networks%20can%20be%20unintentionally%20reshaped%20during%20randomized%20interventions%22%0AFingerprint%3A%208b69c95c2b0a1ad96dd7ed199b4dfe3e8d88d90c2a3ba65bef52569efcb6deb7%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Nature News] Fine-tuning brain stimulation to fight Parkinson’s disease</title>
       <link>https://www.nature.com/articles/d41586-026-03168-y</link>
       <guid isPermaLink="false">musement:pool:fd5a6cd50372685699afc9a87037b4428a11b839fa14a27e63b208fc2d89cd84</guid>
@@ -546,6 +546,18 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-03166-0">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%208a798e52825c640f9f5aedb3555ac8819f4a487cf7c2682a3c4392783794eb77&amp;body=Item%3A%20%22Replacing%20the%20neurons%20that%20Parkinson%E2%80%99s%20destroys%22%0AFingerprint%3A%208a798e52825c640f9f5aedb3555ac8819f4a487cf7c2682a3c4392783794eb77%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Why are we conscious? &lt;i&gt;Nature&lt;/i&gt; investigates the theories</title>
+      <link>https://www.nature.com/articles/d41586-026-03413-4</link>
+      <guid isPermaLink="false">musement:pool:f8b352f1808385caca3d9ae603559905a42d7e37ce981c1bc165b8a1a4821895</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Amanda Heidt</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03413-4 Scientists have yet to reveal how the human brain produces the subjective experience we perceive as consciousness, but research has pushed the field in exciting directions.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03413-4">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20f8b352f1808385caca3d9ae603559905a42d7e37ce981c1bc165b8a1a4821895&amp;body=Item%3A%20%22Why%20are%20we%20conscious%3F%20%3Ci%3ENature%3C%2Fi%3E%20investigates%20the%20theories%22%0AFingerprint%3A%20f8b352f1808385caca3d9ae603559905a42d7e37ce981c1bc165b8a1a4821895%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] Infrared image detectors grown directly on read-out chips</title>
@@ -860,18 +872,6 @@
 <p><a href="https://www.nature.com/articles/s41586-026-11213-z">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20efb522d996014dc7cbef208a54bbb25cd780e0a6c18c82c7172b5cc25fd6c632&amp;body=Item%3A%20%22Imaging%20exoplanets%20below%20the%20telescope%20stability%20limit%22%0AFingerprint%3A%20efb522d996014dc7cbef208a54bbb25cd780e0a6c18c82c7172b5cc25fd6c632%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] Spider snooze stages</title>
-      <link>https://www.nature.com/articles/d41586-026-03487-0</link>
-      <guid isPermaLink="false">musement:pool:5291820b5979d7a334fe6c7e47c2ae05d9ed392845e6c02542e1573c3e334248</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Mary Abraham</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03487-0 How similar are vertebrate and invertebrate sleeping behaviours? An analysis of spiders offers insights about how sleep evolved.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03487-0">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%205291820b5979d7a334fe6c7e47c2ae05d9ed392845e6c02542e1573c3e334248&amp;body=Item%3A%20%22Spider%20snooze%20stages%22%0AFingerprint%3A%205291820b5979d7a334fe6c7e47c2ae05d9ed392845e6c02542e1573c3e334248%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Nature News] Why not to wait even a few minutes before fleeing a tsunami</title>
       <link>https://www.nature.com/articles/d41586-026-03539-5</link>
       <guid isPermaLink="false">musement:pool:3785e700c95a22e7f592774b85e2835bb381789c8c03b6a8aae2366441304214</guid>
@@ -882,18 +882,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-03539-5">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%203785e700c95a22e7f592774b85e2835bb381789c8c03b6a8aae2366441304214&amp;body=Item%3A%20%22Why%20not%20to%20wait%20even%20a%20few%20minutes%20before%20fleeing%20a%20tsunami%22%0AFingerprint%3A%203785e700c95a22e7f592774b85e2835bb381789c8c03b6a8aae2366441304214%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] First-of-its-kind planetary wreckage holds clues to our Solar System’s fate</title>
-      <link>https://www.nature.com/articles/d41586-026-03537-7</link>
-      <guid isPermaLink="false">musement:pool:0b6c2eccba206bca71362b319fa3d0e69663348d40e2bf7ea55f9755372c085f</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03537-7 Astronomers spot an unprecedented double disk of debris around a dead star.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03537-7">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%200b6c2eccba206bca71362b319fa3d0e69663348d40e2bf7ea55f9755372c085f&amp;body=Item%3A%20%22First-of-its-kind%20planetary%20wreckage%20holds%20clues%20to%20our%20Solar%20System%E2%80%99s%20fate%22%0AFingerprint%3A%200b6c2eccba206bca71362b319fa3d0e69663348d40e2bf7ea55f9755372c085f%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] The oracle of the second quadrant</title>
@@ -920,16 +908,16 @@
 <p><a href="https://www.nature.com/articles/d41586-026-03544-8">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%206bc7ebf14d6fd8fefb2748fe6e56aee7e2edbc36c01ebefd34ff5a0a6200be7a&amp;body=Item%3A%20%22Ecosystems%20depend%20on%20people%3A%20don%E2%80%99t%20abandon%20them%22%0AFingerprint%3A%206bc7ebf14d6fd8fefb2748fe6e56aee7e2edbc36c01ebefd34ff5a0a6200be7a%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] Why are we conscious? &lt;i&gt;Nature&lt;/i&gt; investigates the theories</title>
-      <link>https://www.nature.com/articles/d41586-026-03413-4</link>
-      <guid isPermaLink="false">musement:pool:f8b352f1808385caca3d9ae603559905a42d7e37ce981c1bc165b8a1a4821895</guid>
+      <title>[Nature News] People’s social networks can be unintentionally reshaped during randomized interventions</title>
+      <link>https://www.nature.com/articles/d41586-026-03267-w</link>
+      <guid isPermaLink="false">musement:pool:8b69c95c2b0a1ad96dd7ed199b4dfe3e8d88d90c2a3ba65bef52569efcb6deb7</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Amanda Heidt</p>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
 <p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03413-4 Scientists have yet to reveal how the human brain produces the subjective experience we perceive as consciousness, but research has pushed the field in exciting directions.</p>
+<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03267-w A re-examination of a randomized controlled trial for a health-advice intervention reveals ripple effects and altered relationships in communities in rural Honduras.</p>
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03413-4">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20f8b352f1808385caca3d9ae603559905a42d7e37ce981c1bc165b8a1a4821895&amp;body=Item%3A%20%22Why%20are%20we%20conscious%3F%20%3Ci%3ENature%3C%2Fi%3E%20investigates%20the%20theories%22%0AFingerprint%3A%20f8b352f1808385caca3d9ae603559905a42d7e37ce981c1bc165b8a1a4821895%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+<p><a href="https://www.nature.com/articles/d41586-026-03267-w">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%208b69c95c2b0a1ad96dd7ed199b4dfe3e8d88d90c2a3ba65bef52569efcb6deb7&amp;body=Item%3A%20%22People%E2%80%99s%20social%20networks%20can%20be%20unintentionally%20reshaped%20during%20randomized%20interventions%22%0AFingerprint%3A%208b69c95c2b0a1ad96dd7ed199b4dfe3e8d88d90c2a3ba65bef52569efcb6deb7%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] Tracing the spread of Celtic languages using ancient genomics</title>
@@ -954,6 +942,18 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/s41586-026-11156-5">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20b0597876e89fee0c87a2d20c8c8798370e8ba73ff19eeb7eb64086318d87c22f&amp;body=Item%3A%20%22The%20deep%20Earth%20origin%20of%20the%20Great%20Unconformity%22%0AFingerprint%3A%20b0597876e89fee0c87a2d20c8c8798370e8ba73ff19eeb7eb64086318d87c22f%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] A guide to Nature Index tables</title>
+      <link>https://www.nature.com/articles/d41586-026-03344-0</link>
+      <guid isPermaLink="false">musement:pool:bd1d3b726388ec5e0c4278b3dea468bdc433b2afaef66cc3dd85d62aabe67106</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03344-0 Information on the methodology used in the ranking for the 2026 Nature Spotlight: Neuroscience.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03344-0">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20bd1d3b726388ec5e0c4278b3dea468bdc433b2afaef66cc3dd85d62aabe67106&amp;body=Item%3A%20%22A%20guide%20to%20Nature%20Index%20tables%22%0AFingerprint%3A%20bd1d3b726388ec5e0c4278b3dea468bdc433b2afaef66cc3dd85d62aabe67106%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] ‘Historic change’: what the 2026 US mid-term election results mean for science</title>
@@ -1004,18 +1004,6 @@
 <p><a href="https://www.nature.com/articles/d41586-026-03559-1">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2016be8edd6005e146c47ddfb694ee48397256eca4f8c029b02e22b82f0a672576&amp;body=Item%3A%20%22Universities%20must%20measure%20learning%2C%20both%20with%20and%20without%20AI%20assistance%22%0AFingerprint%3A%2016be8edd6005e146c47ddfb694ee48397256eca4f8c029b02e22b82f0a672576%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] China should share the evidence behind animal-testing alternatives openly</title>
-      <link>https://www.nature.com/articles/d41586-026-03561-7</link>
-      <guid isPermaLink="false">musement:pool:904c3f392bc5319617929d2c901ea6772eafbd546cb9012271fe3b1345616be3</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 03 November 2026; doi:10.1038/d41586-026-03561-7 China should share the evidence behind animal-testing alternatives openly</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03561-7">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20904c3f392bc5319617929d2c901ea6772eafbd546cb9012271fe3b1345616be3&amp;body=Item%3A%20%22China%20should%20share%20the%20evidence%20behind%20animal-testing%20alternatives%20openly%22%0AFingerprint%3A%20904c3f392bc5319617929d2c901ea6772eafbd546cb9012271fe3b1345616be3%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Nature News] Will AI grant reviews make science more conservative?</title>
       <link>https://www.nature.com/articles/d41586-026-03340-4</link>
       <guid isPermaLink="false">musement:pool:e5527c0f1a060c0b3531c2ebdc75d852ff05b48e21dca45eb0bbe753b26d4620</guid>
@@ -1052,30 +1040,6 @@
 <p><a href="https://www.nature.com/articles/d41586-026-03504-2">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20b10960cd02e2008c4b47dabee7e9e01422ea6fb8cd517171dca68dec29abc3bb&amp;body=Item%3A%20%22This%20cholesterol%20drug%20promised%20to%20be%20a%20game-changer.%20Why%20did%20it%20flop%20in%20the%20clinic%20%E2%80%94%20and%20is%20there%20still%20hope%3F%22%0AFingerprint%3A%20b10960cd02e2008c4b47dabee7e9e01422ea6fb8cd517171dca68dec29abc3bb%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] Research bonuses need clear and fair rules</title>
-      <link>https://www.nature.com/articles/d41586-026-03562-6</link>
-      <guid isPermaLink="false">musement:pool:21a7f449fa37973a432bd8aeb74cb8adea16d13554c0acf0c4d57e709f998174</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Xianjun Xiao</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Nature, Published online: 03 November 2026; doi:10.1038/d41586-026-03562-6 Research bonuses need clear and fair rules</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03562-6">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2021a7f449fa37973a432bd8aeb74cb8adea16d13554c0acf0c4d57e709f998174&amp;body=Item%3A%20%22Research%20bonuses%20need%20clear%20and%20fair%20rules%22%0AFingerprint%3A%2021a7f449fa37973a432bd8aeb74cb8adea16d13554c0acf0c4d57e709f998174%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Safety alerts must reach visiting PhD students</title>
-      <link>https://www.nature.com/articles/d41586-026-03560-8</link>
-      <guid isPermaLink="false">musement:pool:0f4927b313d99841d691e5ee116bead3cb63b671a1861779602bb7c024324e83</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Lixiang Wang</p>
-<p><strong>Durability Tier:</strong> [EVERGREEN]</p>
-<p>Nature, Published online: 03 November 2026; doi:10.1038/d41586-026-03560-8 Safety alerts must reach visiting PhD students</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03560-8">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%200f4927b313d99841d691e5ee116bead3cb63b671a1861779602bb7c024324e83&amp;body=Item%3A%20%22Safety%20alerts%20must%20reach%20visiting%20PhD%20students%22%0AFingerprint%3A%200f4927b313d99841d691e5ee116bead3cb63b671a1861779602bb7c024324e83%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Nature News] How democracy depends on science — and must protect it</title>
       <link>https://www.nature.com/articles/d41586-026-03510-4</link>
       <guid isPermaLink="false">musement:pool:8358a2d56f20fa79ee7c635844a153ea9e66ecef1ec725bf2c78d452434d3949</guid>
@@ -1098,6 +1062,42 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-03277-8">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20c42389b2e0c3aa2ad34428710d3802e49b5c342fb57ef43ad92ee246bac0012c&amp;body=Item%3A%20%22Whence%20dragons%3F%22%0AFingerprint%3A%20c42389b2e0c3aa2ad34428710d3802e49b5c342fb57ef43ad92ee246bac0012c%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Research bonuses need clear and fair rules</title>
+      <link>https://www.nature.com/articles/d41586-026-03562-6</link>
+      <guid isPermaLink="false">musement:pool:21a7f449fa37973a432bd8aeb74cb8adea16d13554c0acf0c4d57e709f998174</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Xianjun Xiao</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 03 November 2026; doi:10.1038/d41586-026-03562-6 Research bonuses need clear and fair rules</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03562-6">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2021a7f449fa37973a432bd8aeb74cb8adea16d13554c0acf0c4d57e709f998174&amp;body=Item%3A%20%22Research%20bonuses%20need%20clear%20and%20fair%20rules%22%0AFingerprint%3A%2021a7f449fa37973a432bd8aeb74cb8adea16d13554c0acf0c4d57e709f998174%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Safety alerts must reach visiting PhD students</title>
+      <link>https://www.nature.com/articles/d41586-026-03560-8</link>
+      <guid isPermaLink="false">musement:pool:0f4927b313d99841d691e5ee116bead3cb63b671a1861779602bb7c024324e83</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Lixiang Wang</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 03 November 2026; doi:10.1038/d41586-026-03560-8 Safety alerts must reach visiting PhD students</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03560-8">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%200f4927b313d99841d691e5ee116bead3cb63b671a1861779602bb7c024324e83&amp;body=Item%3A%20%22Safety%20alerts%20must%20reach%20visiting%20PhD%20students%22%0AFingerprint%3A%200f4927b313d99841d691e5ee116bead3cb63b671a1861779602bb7c024324e83%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] China should share the evidence behind animal-testing alternatives openly</title>
+      <link>https://www.nature.com/articles/d41586-026-03561-7</link>
+      <guid isPermaLink="false">musement:pool:904c3f392bc5319617929d2c901ea6772eafbd546cb9012271fe3b1345616be3</guid>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 03 November 2026; doi:10.1038/d41586-026-03561-7 China should share the evidence behind animal-testing alternatives openly</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03561-7">👉 Read Article</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20904c3f392bc5319617929d2c901ea6772eafbd546cb9012271fe3b1345616be3&amp;body=Item%3A%20%22China%20should%20share%20the%20evidence%20behind%20animal-testing%20alternatives%20openly%22%0AFingerprint%3A%20904c3f392bc5319617929d2c901ea6772eafbd546cb9012271fe3b1345616be3%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] Historic Marburg outbreak hints at long-term viral hideout</title>

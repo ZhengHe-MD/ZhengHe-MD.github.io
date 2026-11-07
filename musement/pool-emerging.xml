@@ -5,8 +5,20 @@
     <link>https://zhenghe-md.github.io/musement</link>
     <description>Multi-year and monthly paradigm shifts, architectural deep-dives, and podcasts</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 06 Nov 2026 00:16:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 07 Nov 2026 00:17:04 GMT</lastBuildDate>
     <atom:link href="https://zhenghe-md.github.io/musement/pool-emerging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Hacker News] Local privilege escalation vulnerabilities in Linux</title>
+      <link>https://openai.com/index/a-thousand-fewer-paths-to-root/</link>
+      <guid isPermaLink="false">musement:pool:86d5c720b5bd89c83e644ef4fa8b65095c449c109db6c038350b0cfc37ec280b</guid>
+      <pubDate>Wed, 04 Nov 2026 23:33:14 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> dangelosaurus</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Article URL: https://openai.com/index/a-thousand-fewer-paths-to-root/ Comments URL: https://news.ycombinator.com/item?id=50372929 Points: 13 # Comments: 6</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://openai.com/index/a-thousand-fewer-paths-to-root/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2086d5c720b5bd89c83e644ef4fa8b65095c449c109db6c038350b0cfc37ec280b&amp;body=Item%3A%20%22Local%20privilege%20escalation%20vulnerabilities%20in%20Linux%22%0AFingerprint%3A%2086d5c720b5bd89c83e644ef4fa8b65095c449c109db6c038350b0cfc37ec280b%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
     <item>
       <title>[Hacker News] Less Popular Than Coal</title>
       <link>https://www.argmin.net/p/less-popular-than-coal</link>
@@ -20,40 +32,28 @@
 <p><a href="https://www.argmin.net/p/less-popular-than-coal">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2039342e71823a3fda0a0cefe8f3986e0177a1bf5b88aa0aa83fe6d2ec99a18feb&amp;body=Item%3A%20%22Less%20Popular%20Than%20Coal%22%0AFingerprint%3A%2039342e71823a3fda0a0cefe8f3986e0177a1bf5b88aa0aa83fe6d2ec99a18feb%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Hacker News] Hacking the Xbox 360 Hypervisor Part 3: Bad Update Improvements</title>
-      <link>https://icode4.coffee/?p=1746</link>
-      <guid isPermaLink="false">musement:pool:fe9765a0625b59e8a9b43e7a0431a03b94307d72301e4b29903a8b8f35751be2</guid>
-      <pubDate>Wed, 04 Nov 2026 22:01:49 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> muricula</p>
+      <title>[Hacker News] Death Comes for XSLT</title>
+      <link>https://dbushell.com/2026/11/03/xslt-rip/</link>
+      <guid isPermaLink="false">musement:pool:7ec74436867870eebb52052ab58eb2910ff8fbec389bae57226d8ef70f8324a0</guid>
+      <pubDate>Wed, 04 Nov 2026 20:57:10 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> colejohnson66</p>
 <p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Article URL: https://icode4.coffee/?p=1746 Comments URL: https://news.ycombinator.com/item?id=50372164 Points: 40 # Comments: 2</p>
+<p>Article URL: https://dbushell.com/2026/11/03/xslt-rip/ Comments URL: https://news.ycombinator.com/item?id=50371408 Points: 27 # Comments: 5</p>
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
-<p><a href="https://icode4.coffee/?p=1746">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20fe9765a0625b59e8a9b43e7a0431a03b94307d72301e4b29903a8b8f35751be2&amp;body=Item%3A%20%22Hacking%20the%20Xbox%20360%20Hypervisor%20Part%203%3A%20Bad%20Update%20Improvements%22%0AFingerprint%3A%20fe9765a0625b59e8a9b43e7a0431a03b94307d72301e4b29903a8b8f35751be2%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+<p><a href="https://dbushell.com/2026/11/03/xslt-rip/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%207ec74436867870eebb52052ab58eb2910ff8fbec389bae57226d8ef70f8324a0&amp;body=Item%3A%20%22Death%20Comes%20for%20XSLT%22%0AFingerprint%3A%207ec74436867870eebb52052ab58eb2910ff8fbec389bae57226d8ef70f8324a0%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Hacker News] Show HN: After a decade of reversing, I got co-op working in DOS Wing Commander</title>
-      <link>https://fireflyk64.github.io/wcmulti/</link>
-      <guid isPermaLink="false">musement:pool:7490cc27f825470bfc4b811091e4c1b4e089f09415a81447976c8cac72014d65</guid>
-      <pubDate>Wed, 04 Nov 2026 18:51:27 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> daniel_rh</p>
+      <title>[Hacker News] Insects don&apos;t swarm at LED lights</title>
+      <link>https://www.birdsoutsidemywindow.org/2026/11/03/insects-dont-swarm-at-led-lights/</link>
+      <guid isPermaLink="false">musement:pool:b6a6340ff31bca12eae41bbcc9fedac16b1fadeaee16b0b87be509774f63a738</guid>
+      <pubDate>Wed, 04 Nov 2026 19:50:23 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> speckx</p>
 <p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Article URL: https://fireflyk64.github.io/wcmulti/ Comments URL: https://news.ycombinator.com/item?id=50369895 Points: 93 # Comments: 11</p>
+<p>Article URL: https://www.birdsoutsidemywindow.org/2026/11/03/insects-dont-swarm-at-led-lights/ Comments URL: https://news.ycombinator.com/item?id=50370610 Points: 146 # Comments: 87</p>
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
-<p><a href="https://fireflyk64.github.io/wcmulti/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%207490cc27f825470bfc4b811091e4c1b4e089f09415a81447976c8cac72014d65&amp;body=Item%3A%20%22Show%20HN%3A%20After%20a%20decade%20of%20reversing%2C%20I%20got%20co-op%20working%20in%20DOS%20Wing%20Commander%22%0AFingerprint%3A%207490cc27f825470bfc4b811091e4c1b4e089f09415a81447976c8cac72014d65%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Have I befriended a murderer?</title>
-      <link>https://longreads.com/2026/11/03/murder-friendship-doubt/</link>
-      <guid isPermaLink="false">musement:pool:7274d352b0b758925373fd3c549cb83056fc379ab8c18b06419a9f709eb3b3b3</guid>
-      <pubDate>Wed, 04 Nov 2026 18:40:54 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> gmays</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Article URL: https://longreads.com/2026/11/03/murder-friendship-doubt/ Comments URL: https://news.ycombinator.com/item?id=50369754 Points: 100 # Comments: 56</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://longreads.com/2026/11/03/murder-friendship-doubt/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%207274d352b0b758925373fd3c549cb83056fc379ab8c18b06419a9f709eb3b3b3&amp;body=Item%3A%20%22Have%20I%20befriended%20a%20murderer%3F%22%0AFingerprint%3A%207274d352b0b758925373fd3c549cb83056fc379ab8c18b06419a9f709eb3b3b3%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+<p><a href="https://www.birdsoutsidemywindow.org/2026/11/03/insects-dont-swarm-at-led-lights/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20b6a6340ff31bca12eae41bbcc9fedac16b1fadeaee16b0b87be509774f63a738&amp;body=Item%3A%20%22Insects%20don&apos;t%20swarm%20at%20LED%20lights%22%0AFingerprint%3A%20b6a6340ff31bca12eae41bbcc9fedac16b1fadeaee16b0b87be509774f63a738%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Hacker News] A new Go API for JSON</title>
@@ -80,6 +80,18 @@
 <p><a href="https://www.anthropic.com/research/provable-inference">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2043862ef771dfba655e31d47f5f3fba512fc1609345b0a2f5a572fe4e8eddc516&amp;body=Item%3A%20%22Progress%20on%20provable%20inference%20for%20large%20language%20models%22%0AFingerprint%3A%2043862ef771dfba655e31d47f5f3fba512fc1609345b0a2f5a572fe4e8eddc516%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
+      <title>[Nature News] Spider snooze stages</title>
+      <link>https://www.nature.com/articles/d41586-026-03487-0</link>
+      <guid isPermaLink="false">musement:pool:5291820b5979d7a334fe6c7e47c2ae05d9ed392845e6c02542e1573c3e334248</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Mary Abraham</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03487-0 How similar are vertebrate and invertebrate sleeping behaviours? An analysis of spiders offers insights about how sleep evolved.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03487-0">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%205291820b5979d7a334fe6c7e47c2ae05d9ed392845e6c02542e1573c3e334248&amp;body=Item%3A%20%22Spider%20snooze%20stages%22%0AFingerprint%3A%205291820b5979d7a334fe6c7e47c2ae05d9ed392845e6c02542e1573c3e334248%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
       <title>[Nature News] Toothbrush zaps bacteria with electricity made when bristles move</title>
       <link>https://www.nature.com/articles/d41586-026-03586-y</link>
       <guid isPermaLink="false">musement:pool:bd7c9d4009a5c8e917f0832006cb1d943be41feef82d81f31184d12f6dbc7958</guid>
@@ -92,16 +104,16 @@
 <p><a href="https://www.nature.com/articles/d41586-026-03586-y">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20bd7c9d4009a5c8e917f0832006cb1d943be41feef82d81f31184d12f6dbc7958&amp;body=Item%3A%20%22Toothbrush%20zaps%20bacteria%20with%20electricity%20made%20when%20bristles%20move%22%0AFingerprint%3A%20bd7c9d4009a5c8e917f0832006cb1d943be41feef82d81f31184d12f6dbc7958%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] A guide to Nature Index tables</title>
-      <link>https://www.nature.com/articles/d41586-026-03344-0</link>
-      <guid isPermaLink="false">musement:pool:bd1d3b726388ec5e0c4278b3dea468bdc433b2afaef66cc3dd85d62aabe67106</guid>
+      <title>[Nature News] First-of-its-kind planetary wreckage holds clues to our Solar System’s fate</title>
+      <link>https://www.nature.com/articles/d41586-026-03537-7</link>
+      <guid isPermaLink="false">musement:pool:0b6c2eccba206bca71362b319fa3d0e69663348d40e2bf7ea55f9755372c085f</guid>
       <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
       <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
 <p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03344-0 Information on the methodology used in the ranking for the 2026 Nature Spotlight: Neuroscience.</p>
+<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03537-7 Astronomers spot an unprecedented double disk of debris around a dead star.</p>
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03344-0">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20bd1d3b726388ec5e0c4278b3dea468bdc433b2afaef66cc3dd85d62aabe67106&amp;body=Item%3A%20%22A%20guide%20to%20Nature%20Index%20tables%22%0AFingerprint%3A%20bd1d3b726388ec5e0c4278b3dea468bdc433b2afaef66cc3dd85d62aabe67106%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+<p><a href="https://www.nature.com/articles/d41586-026-03537-7">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%200b6c2eccba206bca71362b319fa3d0e69663348d40e2bf7ea55f9755372c085f&amp;body=Item%3A%20%22First-of-its-kind%20planetary%20wreckage%20holds%20clues%20to%20our%20Solar%20System%E2%80%99s%20fate%22%0AFingerprint%3A%200b6c2eccba206bca71362b319fa3d0e69663348d40e2bf7ea55f9755372c085f%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] &lt;b&gt;Ancient DNA charts spread of Celtic and Germanic languages&lt;/b&gt;</title>
@@ -320,18 +332,6 @@
 <p><a href="https://www.nature.com/articles/d41586-026-03295-6">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%206b2f96b6343d559ca284fc538e3bc6b4cfe86dbf7e25f0d496edee586bd40a56&amp;body=Item%3A%20%22Faint%20exoplanets%20detected%20using%20computational%20approach%20to%20remove%20glare%20from%20stars%22%0AFingerprint%3A%206b2f96b6343d559ca284fc538e3bc6b4cfe86dbf7e25f0d496edee586bd40a56%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] People’s social networks can be unintentionally reshaped during randomized interventions</title>
-      <link>https://www.nature.com/articles/d41586-026-03267-w</link>
-      <guid isPermaLink="false">musement:pool:8b69c95c2b0a1ad96dd7ed199b4dfe3e8d88d90c2a3ba65bef52569efcb6deb7</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03267-w A re-examination of a randomized controlled trial for a health-advice intervention reveals ripple effects and altered relationships in communities in rural Honduras.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03267-w">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%208b69c95c2b0a1ad96dd7ed199b4dfe3e8d88d90c2a3ba65bef52569efcb6deb7&amp;body=Item%3A%20%22People%E2%80%99s%20social%20networks%20can%20be%20unintentionally%20reshaped%20during%20randomized%20interventions%22%0AFingerprint%3A%208b69c95c2b0a1ad96dd7ed199b4dfe3e8d88d90c2a3ba65bef52569efcb6deb7%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Nature News] Fine-tuning brain stimulation to fight Parkinson’s disease</title>
       <link>https://www.nature.com/articles/d41586-026-03168-y</link>
       <guid isPermaLink="false">musement:pool:fd5a6cd50372685699afc9a87037b4428a11b839fa14a27e63b208fc2d89cd84</guid>
@@ -378,6 +378,18 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-03166-0">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%208a798e52825c640f9f5aedb3555ac8819f4a487cf7c2682a3c4392783794eb77&amp;body=Item%3A%20%22Replacing%20the%20neurons%20that%20Parkinson%E2%80%99s%20destroys%22%0AFingerprint%3A%208a798e52825c640f9f5aedb3555ac8819f4a487cf7c2682a3c4392783794eb77%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Why are we conscious? &lt;i&gt;Nature&lt;/i&gt; investigates the theories</title>
+      <link>https://www.nature.com/articles/d41586-026-03413-4</link>
+      <guid isPermaLink="false">musement:pool:f8b352f1808385caca3d9ae603559905a42d7e37ce981c1bc165b8a1a4821895</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Amanda Heidt</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03413-4 Scientists have yet to reveal how the human brain produces the subjective experience we perceive as consciousness, but research has pushed the field in exciting directions.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03413-4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20f8b352f1808385caca3d9ae603559905a42d7e37ce981c1bc165b8a1a4821895&amp;body=Item%3A%20%22Why%20are%20we%20conscious%3F%20%3Ci%3ENature%3C%2Fi%3E%20investigates%20the%20theories%22%0AFingerprint%3A%20f8b352f1808385caca3d9ae603559905a42d7e37ce981c1bc165b8a1a4821895%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] Infrared image detectors grown directly on read-out chips</title>
@@ -594,18 +606,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/s41586-026-11217-9">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20fd276a33d4614c46b79e81f6d3679e7861d996e61ea37c7d1ac7d1c3fa39fe8b&amp;body=Item%3A%20%22Aggression%20experience%20and%20observation%20drive%20shared%20behavioural%20and%20neural%20changes%22%0AFingerprint%3A%20fd276a33d4614c46b79e81f6d3679e7861d996e61ea37c7d1ac7d1c3fa39fe8b%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Transcriptomic convergence and the female protective effect in autism</title>
-      <link>https://www.nature.com/articles/s41586-026-11236-6</link>
-      <guid isPermaLink="false">musement:pool:5e1e23b6a0f05209d0374140a149ba88f43a3df59ad83bbc061d31b057adebd7</guid>
-      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 04 November 2026; doi:10.1038/s41586-026-11236-6 Gene network analysis shows how mutations in diverse genes associated with autism spectrum disorder can converge to exert shared effects, with X-linked transcription factor ZFX emerging as a key protective factor in the female brain.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/s41586-026-11236-6">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%205e1e23b6a0f05209d0374140a149ba88f43a3df59ad83bbc061d31b057adebd7&amp;body=Item%3A%20%22Transcriptomic%20convergence%20and%20the%20female%20protective%20effect%20in%20autism%22%0AFingerprint%3A%205e1e23b6a0f05209d0374140a149ba88f43a3df59ad83bbc061d31b057adebd7%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
   </channel>
 </rss>
