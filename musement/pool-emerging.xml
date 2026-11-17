@@ -5,8 +5,32 @@
     <link>https://zhenghe-md.github.io/musement</link>
     <description>Multi-year and monthly paradigm shifts, architectural deep-dives, and podcasts</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 16 Nov 2026 00:25:20 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 17 Nov 2026 00:24:50 GMT</lastBuildDate>
     <atom:link href="https://zhenghe-md.github.io/musement/pool-emerging.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Matt Pocock] The Home Repo Pattern</title>
+      <link>https://www.youtube.com/shorts/zyQxyNQZ8B4</link>
+      <guid isPermaLink="false">musement:pool:20623758fd0839f5963cf3315c7bbc4aa58a841a6f198624987086b6bfe22940</guid>
+      <pubDate>Thu, 12 Nov 2026 12:46:57 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>هناك تقنية أستخدمها منذ فترة واعتقدت أنها مملة وواضحة جداً لدرجة لا تستحق النشر. لكن هذه التقنية تحل مشكلة كيفية العمل مع الوكلاء في مستودعات متعددة في وقت واحد. ما يحدث غالباً هو أنك تمتلك مهاراتك وأدواتك وملفات agents.md الخاصة بك، وربما حتى روابط ويكي، وكلها مكررة في مستودعات متعددة. هذا يسبب إزعاجاً كبيراً لأنك تحتاج بعدها لإبقاء كل تلك المهارات والأدوات متزامنة عبر مستودعات مختلفة، قد تصل إلى 30 أو 40 مستودعاً. لذا، الحل الذي أقترحه يسمى &amp;quot;المستودع الرئيسي&amp;quot;( home repo). لدي مستودع </p>
+<p><strong>Estimated Time:</strong> 1 min (video)</p>
+<hr/>
+<p><a href="https://www.youtube.com/shorts/zyQxyNQZ8B4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2020623758fd0839f5963cf3315c7bbc4aa58a841a6f198624987086b6bfe22940&amp;body=Item%3A%20%22The%20Home%20Repo%20Pattern%22%0AFingerprint%3A%2020623758fd0839f5963cf3315c7bbc4aa58a841a6f198624987086b6bfe22940%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Matt Pocock] The Home Repo: The effortless multi-repo agent setup</title>
+      <link>https://www.youtube.com/watch?v=hWe-j78vNpc</link>
+      <guid isPermaLink="false">musement:pool:0247398ac06d881ea8e91d299997da0ba7fc3d6c796353dbc4b3afce4377f7df</guid>
+      <pubDate>Thu, 12 Nov 2026 11:55:26 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>هناك تقنية أستخدمها منذ فترة واعتقدت أنها مملة وبديهية للغاية بحيث لا تستحق النشر عنها. ثم خلال ساعات العمل في المجموعة التي كنت أديرها هذا الأسبوع، استعرضتها فقط وكان رد فعل الناس: واو، هذا رائع حقاً. لم أتخيل أبداً أنها يمكن أن تكون بهذه البساطة. ثم نشرت عنها على تويتر ولقيت تفاعلاً هائلاً. لذا من الواضح أن هذا شيء يحتاج الناس إلى معرفته . وهذه التقنية تحل مشكلة وهي كيفية العمل مع الوكلاء في مستودعات متعددة في آن واحد . دعونا نعد هذا الإعداد. تخيل أن مؤسستك تبدو هكذا، وهو حال معظم المؤسسات. لد</p>
+<p><strong>Estimated Time:</strong> 9 min (video)</p>
+<hr/>
+<p><a href="https://www.youtube.com/watch?v=hWe-j78vNpc">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%200247398ac06d881ea8e91d299997da0ba7fc3d6c796353dbc4b3afce4377f7df&amp;body=Item%3A%20%22The%20Home%20Repo%3A%20The%20effortless%20multi-repo%20agent%20setup%22%0AFingerprint%3A%200247398ac06d881ea8e91d299997da0ba7fc3d6c796353dbc4b3afce4377f7df%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
     <item>
       <title>[Hacker News] Modern Web Guidance 1.0: The web platform expertise your coding agent is missing</title>
       <link>https://developer.chrome.com/blog/modern-web-guidance-v1</link>
@@ -344,6 +368,18 @@
 <p><a href="https://www.nature.com/articles/s41586-026-11204-0">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%207ae7940e02eebe0d75e66a92694caa18f6723f84f79a3fe686c144acf6b196d9&amp;body=Item%3A%20%22Human%20replisomes%20direct%20a%20dedicated%20leading-strand%20primase%20for%20fork%20restart%22%0AFingerprint%3A%207ae7940e02eebe0d75e66a92694caa18f6723f84f79a3fe686c144acf6b196d9%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
+      <title>[Nature News] Bureaucratic incentives shaped effectiveness of the one-child policy in China</title>
+      <link>https://www.nature.com/articles/s41586-026-11232-w</link>
+      <guid isPermaLink="false">musement:pool:69a0fdd7d1cf677bc039a0d84c10e9230633dd9bac73506a2c6c8695df004647</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Nature, Published online: 11 November 2026; doi:10.1038/s41586-026-11232-w Stronger bureaucratic incentives under China’s one vote veto policy intensified enforcement of the one-child policy, accounting for nearly half of China’s fertility decline during the 1990s.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/s41586-026-11232-w">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2069a0fdd7d1cf677bc039a0d84c10e9230633dd9bac73506a2c6c8695df004647&amp;body=Item%3A%20%22Bureaucratic%20incentives%20shaped%20effectiveness%20of%20the%20one-child%20policy%20in%20China%22%0AFingerprint%3A%2069a0fdd7d1cf677bc039a0d84c10e9230633dd9bac73506a2c6c8695df004647%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
       <title>[Nature News] Validation of clinical and preclinical obesity across global cohorts</title>
       <link>https://www.nature.com/articles/s41586-026-11237-5</link>
       <guid isPermaLink="false">musement:pool:72150fcaab225cf6b657601950f53b064a3fed4dd6c131d00a873cfd85da4c81</guid>
@@ -438,6 +474,18 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/s41586-026-11278-w">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20b6983d2be89781be1a23120a5a203eb59c4480488205c832fe363d1ce3d5959e&amp;body=Item%3A%20%22Flexible%20rubber%20blades%20for%20tidal%20turbines%22%0AFingerprint%3A%20b6983d2be89781be1a23120a5a203eb59c4480488205c832fe363d1ce3d5959e%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Hadean mantle depletion and 3.95-Gyr subduction implied by North China rocks</title>
+      <link>https://www.nature.com/articles/s41586-026-11280-2</link>
+      <guid isPermaLink="false">musement:pool:a5105911127c53612d5772daa421c00c9ef71d97ed072c5d047ddbdcee19cfd1</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Nature, Published online: 11 November 2026; doi:10.1038/s41586-026-11280-2 Analysis of a 3.95-Gyr-old trondhjemitic gneiss from eastern Hebei, China, reveals a composition suggesting a low-temperature altered basaltic source, that originated from a mantle depleted in the Hadean, was most likely transported to mantle depths through a transient subduction event and partially melted to produce the trondhjemite.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/s41586-026-11280-2">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a5105911127c53612d5772daa421c00c9ef71d97ed072c5d047ddbdcee19cfd1&amp;body=Item%3A%20%22Hadean%20mantle%20depletion%20and%203.95-Gyr%20subduction%20implied%20by%20North%20China%20rocks%22%0AFingerprint%3A%20a5105911127c53612d5772daa421c00c9ef71d97ed072c5d047ddbdcee19cfd1%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] Human land use drives microplastic abundance in terrestrial wildlife</title>
@@ -558,54 +606,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/s41586-026-11272-2">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2059360bd6cd686ad2dc83ae9a83bf6765a524e7cab6c0779ee15710e38246c1a6&amp;body=Item%3A%20%22Low-power%202D%20CFETs%20using%20single-crystal%20high-%3Ci%3E%CE%BA%3C%2Fi%3E%20dielectrics%22%0AFingerprint%3A%2059360bd6cd686ad2dc83ae9a83bf6765a524e7cab6c0779ee15710e38246c1a6%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Mitochondrial protein import defects enhance tumour immunogenicity</title>
-      <link>https://www.nature.com/articles/s41586-026-11249-1</link>
-      <guid isPermaLink="false">musement:pool:b086f572373ecda974aa6e2238a2444598d865cfd0541e7efceb3b58d62351ae</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 11 November 2026; doi:10.1038/s41586-026-11249-1 Inhibition of mitochondrial protein import can enhance tumour immunogenicity by promoting mitochondrial DNA release.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/s41586-026-11249-1">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20b086f572373ecda974aa6e2238a2444598d865cfd0541e7efceb3b58d62351ae&amp;body=Item%3A%20%22Mitochondrial%20protein%20import%20defects%20enhance%20tumour%20immunogenicity%22%0AFingerprint%3A%20b086f572373ecda974aa6e2238a2444598d865cfd0541e7efceb3b58d62351ae%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Metasurface waveguides for all-day augmented reality glasses</title>
-      <link>https://www.nature.com/articles/s41586-026-11277-x</link>
-      <guid isPermaLink="false">musement:pool:985d5a28d5b09ecdbbd0d45eab4f00b30d35e57dc9fa1b29c7811d6e47c04fa9</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 11 November 2026; doi:10.1038/s41586-026-11277-x An all-day-wearable augmented reality glasses prototype using a dual-layer metasurface-based waveguide and three matched grating patterns achieves a 30° field of view in an 8 × 8-mm2 two-dimensional eyebox while maintaining high luminance efficiency.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/s41586-026-11277-x">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20985d5a28d5b09ecdbbd0d45eab4f00b30d35e57dc9fa1b29c7811d6e47c04fa9&amp;body=Item%3A%20%22Metasurface%20waveguides%20for%20all-day%20augmented%20reality%20glasses%22%0AFingerprint%3A%20985d5a28d5b09ecdbbd0d45eab4f00b30d35e57dc9fa1b29c7811d6e47c04fa9%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Lex Fridman Podcast] #504 – Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare</title>
-      <link>https://lexfridman.com/ukraine-war-preston-stewart-michael-kofman/?utm_source=rss&amp;#038;utm_medium=rss&amp;#038;utm_campaign=ukraine-war-preston-stewart-michael-kofman</link>
-      <guid isPermaLink="false">musement:pool:88a238d0a95d3f6c0e35b4760e681c3f80f33a6a31792925b456cd343c6bd43b</guid>
-      <pubDate>Tue, 10 Nov 2026 23:52:44 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Lex Fridman Podcast | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Preston Stewart is a West Point graduate and Afghanistan veteran who covers the Ukraine war extensively on his YouTube channel, his podcast called War and Conflict, and his newsletter called Defense Tech News. Michael Kofman is a world-class military analyst specializing in the Russian and Ukrainian militaries. He is a senior fellow at the Carnegie Endowment and he hosts The Russia Contingency podcast on the War on the Rocks platform. Thank you for listening ❤ Check out our sponsors: https://lex</p>
-<p><strong>Estimated Time:</strong> 181 min (podcast)</p>
-<hr/>
-<p><a href="https://lexfridman.com/ukraine-war-preston-stewart-michael-kofman/?utm_source=rss&amp;#038;utm_medium=rss&amp;#038;utm_campaign=ukraine-war-preston-stewart-michael-kofman">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2088a238d0a95d3f6c0e35b4760e681c3f80f33a6a31792925b456cd343c6bd43b&amp;body=Item%3A%20%22%23504%20%E2%80%93%20Russia-Ukraine%20War%3A%20Putin%2C%20Zelenskyy%2C%20Drones%20and%20the%20Future%20of%20Warfare%22%0AFingerprint%3A%2088a238d0a95d3f6c0e35b4760e681c3f80f33a6a31792925b456cd343c6bd43b%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Students need AI-free spaces to learn core skills</title>
-      <link>https://www.nature.com/articles/d41586-026-03644-5</link>
-      <guid isPermaLink="false">musement:pool:e64d6a218724965f4dc64f2a38cabd62645cfaac2e108c3251fc093937e88a6a</guid>
-      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Pablo Neira-Castro</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03644-5 Students need AI-free spaces to learn core skills</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03644-5">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20e64d6a218724965f4dc64f2a38cabd62645cfaac2e108c3251fc093937e88a6a&amp;body=Item%3A%20%22Students%20need%20AI-free%20spaces%20to%20learn%20core%20skills%22%0AFingerprint%3A%20e64d6a218724965f4dc64f2a38cabd62645cfaac2e108c3251fc093937e88a6a%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
   </channel>
 </rss>
