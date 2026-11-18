@@ -5,8 +5,20 @@
     <link>https://zhenghe-md.github.io/musement</link>
     <description>Fast-moving ambient updates, current events, and tangents</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 17 Nov 2026 00:24:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 18 Nov 2026 00:24:39 GMT</lastBuildDate>
     <atom:link href="https://zhenghe-md.github.io/musement/pool-horizon.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>[Hacker News] A general purpose Apple Silicon layer for x86-64 PCs</title>
+      <link>https://github.com/tylertms/Stela</link>
+      <guid isPermaLink="false">musement:pool:0ca78acb174e9e7a6d1e34f7b6dd8f052a356f82630c6a8ac3b4bafefa87cbd1</guid>
+      <pubDate>Wed, 11 Nov 2026 23:02:38 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> iceboundrock</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Article URL: https://github.com/tylertms/Stela Comments URL: https://news.ycombinator.com/item?id=50460154 Points: 19 # Comments: 9</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://github.com/tylertms/Stela">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%200ca78acb174e9e7a6d1e34f7b6dd8f052a356f82630c6a8ac3b4bafefa87cbd1&amp;body=Item%3A%20%22A%20general%20purpose%20Apple%20Silicon%20layer%20for%20x86-64%20PCs%22%0AFingerprint%3A%200ca78acb174e9e7a6d1e34f7b6dd8f052a356f82630c6a8ac3b4bafefa87cbd1%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
     <item>
       <title>[Hacker News] Nvidia prepares to fire CEO Jensen Huang, WSJ reports</title>
       <link>https://twitter.com/watcherguru/status/2120645607866188008</link>
@@ -128,18 +140,6 @@
 <p><a href="https://news.ycombinator.com/item?id=50455811">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2004f1f74e8fe8352066e78cca818163d533c0a3f0977bb21d709572141562ce1d&amp;body=Item%3A%20%22Launch%20HN%3A%20Pomerado%20(YC%20F26)%20%E2%80%93%20Turn%20any%20website%20into%20an%20MCP%20for%20agents%22%0AFingerprint%3A%2004f1f74e8fe8352066e78cca818163d533c0a3f0977bb21d709572141562ce1d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Matt Pocock] LIVE: Writing code that doesn&apos;t suck with the creators of Pi</title>
-      <link>https://www.youtube.com/watch?v=ZBTegd8DUZM</link>
-      <guid isPermaLink="false">musement:pool:a05a250356587acd63efa6afc1fe6234e6a60a4983f9e62957ba9149ffb3712c</guid>
-      <pubDate>Wed, 11 Nov 2026 16:30:02 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Matt Pocock talks with Mario Zechner and Armin Ronacher about how to write code with agents that isn&apos;t absolute garbage.</p>
-<p><strong>Estimated Time:</strong> 1 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/watch?v=ZBTegd8DUZM">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a05a250356587acd63efa6afc1fe6234e6a60a4983f9e62957ba9149ffb3712c&amp;body=Item%3A%20%22LIVE%3A%20Writing%20code%20that%20doesn&apos;t%20suck%20with%20the%20creators%20of%20Pi%22%0AFingerprint%3A%20a05a250356587acd63efa6afc1fe6234e6a60a4983f9e62957ba9149ffb3712c%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Hacker News] Show HN: Yogurt – Free, private, open-source alternative to Granola</title>
       <link>https://github.com/FrigadeHQ/yogurt</link>
       <guid isPermaLink="false">musement:pool:e40297c9b5a8aa9019bb2c0af4d139202655e3d67fd7e9252fdd403af59b2217</guid>
@@ -176,18 +176,6 @@
 <p><a href="https://www.nature.com/articles/d41586-026-03673-0">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20d73960e0921c19e98df8e1be17b92e2a5e9d86f8f96ca67305d49b2cd44b7741&amp;body=Item%3A%20%22DeepMind&apos;s%20ultra-powerful%20AI%20for%20genome%20mapping%20wows%20scientists%22%0AFingerprint%3A%20d73960e0921c19e98df8e1be17b92e2a5e9d86f8f96ca67305d49b2cd44b7741%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] How to avoid aliens and live</title>
-      <link>https://www.nature.com/articles/d41586-026-03515-z</link>
-      <guid isPermaLink="false">musement:pool:e5a2d8aeec5ad9660641233c3dee4256cf0063c201383104fa81d180d4f7d88f</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Mark Arnold</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 11 November 2026; doi:10.1038/d41586-026-03515-z Silence is golden.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03515-z">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20e5a2d8aeec5ad9660641233c3dee4256cf0063c201383104fa81d180d4f7d88f&amp;body=Item%3A%20%22How%20to%20avoid%20aliens%20and%20live%22%0AFingerprint%3A%20e5a2d8aeec5ad9660641233c3dee4256cf0063c201383104fa81d180d4f7d88f%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Nature News] Anthropic bought a one-person, AI-powered biotech: is this drug discovery’s future?</title>
       <link>https://www.nature.com/articles/d41586-026-03640-9</link>
       <guid isPermaLink="false">musement:pool:7953c1b796878bad7e3e5f59d384cf7cfb1c8a034affbbaaab8a30df1e5f75ca</guid>
@@ -198,6 +186,18 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-03640-9">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%207953c1b796878bad7e3e5f59d384cf7cfb1c8a034affbbaaab8a30df1e5f75ca&amp;body=Item%3A%20%22Anthropic%20bought%20a%20one-person%2C%20AI-powered%20biotech%3A%20is%20this%20drug%20discovery%E2%80%99s%20future%3F%22%0AFingerprint%3A%207953c1b796878bad7e3e5f59d384cf7cfb1c8a034affbbaaab8a30df1e5f75ca%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Lex Fridman Podcast] #504 – Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare</title>
+      <link>https://lexfridman.com/ukraine-war-preston-stewart-michael-kofman/?utm_source=rss&amp;#038;utm_medium=rss&amp;#038;utm_campaign=ukraine-war-preston-stewart-michael-kofman</link>
+      <guid isPermaLink="false">musement:pool:88a238d0a95d3f6c0e35b4760e681c3f80f33a6a31792925b456cd343c6bd43b</guid>
+      <pubDate>Tue, 10 Nov 2026 23:52:44 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Lex Fridman Podcast | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Preston Stewart is a West Point graduate and Afghanistan veteran who covers the Ukraine war extensively on his YouTube channel, his podcast called War and Conflict, and his newsletter called Defense Tech News. Michael Kofman is a world-class military analyst specializing in the Russian and Ukrainian militaries. He is a senior fellow at the Carnegie Endowment and he hosts The Russia Contingency podcast on the War on the Rocks platform. Thank you for listening ❤ Check out our sponsors: https://lex</p>
+<p><strong>Estimated Time:</strong> 181 min (podcast)</p>
+<hr/>
+<p><a href="https://lexfridman.com/ukraine-war-preston-stewart-michael-kofman/?utm_source=rss&amp;#038;utm_medium=rss&amp;#038;utm_campaign=ukraine-war-preston-stewart-michael-kofman">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2088a238d0a95d3f6c0e35b4760e681c3f80f33a6a31792925b456cd343c6bd43b&amp;body=Item%3A%20%22%23504%20%E2%80%93%20Russia-Ukraine%20War%3A%20Putin%2C%20Zelenskyy%2C%20Drones%20and%20the%20Future%20of%20Warfare%22%0AFingerprint%3A%2088a238d0a95d3f6c0e35b4760e681c3f80f33a6a31792925b456cd343c6bd43b%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] Chile’s postdoc rules risk driving talent away</title>
@@ -248,18 +248,6 @@
 <p><a href="https://www.nature.com/articles/d41586-026-03588-w">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%209b6bc5a8d1ba8fef5eeea11cd7baf7d46d516d5ce5313a14254b5e6526f1ee6a&amp;body=Item%3A%20%22He%20spent%20a%20year%20on%20%E2%80%98Mars%E2%80%99%3A%20NASA%20science%20officer%20emerges%20from%20mock%20mission%22%0AFingerprint%3A%209b6bc5a8d1ba8fef5eeea11cd7baf7d46d516d5ce5313a14254b5e6526f1ee6a%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] The super El Niño is more than a climate shock – it’s a health one, too</title>
-      <link>https://www.nature.com/articles/d41586-026-03628-5</link>
-      <guid isPermaLink="false">musement:pool:32b61793e72583908c0c24df5a142301459b555ec60618e97ffae02a06bcf183</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 09 November 2026; doi:10.1038/d41586-026-03628-5 Food shortages and disease outbreaks are to be expected and need to be addressed together.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/d41586-026-03628-5">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2032b61793e72583908c0c24df5a142301459b555ec60618e97ffae02a06bcf183&amp;body=Item%3A%20%22The%20super%20El%20Ni%C3%B1o%20is%20more%20than%20a%20climate%20shock%20%E2%80%93%20it%E2%80%99s%20a%20health%20one%2C%20too%22%0AFingerprint%3A%2032b61793e72583908c0c24df5a142301459b555ec60618e97ffae02a06bcf183%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Nature News] COP31 kicks off as planet faces imminent overshoot of 1.5 °C climate target</title>
       <link>https://www.nature.com/articles/d41586-026-03631-w</link>
       <guid isPermaLink="false">musement:pool:280da92c1b85705f5b6b9baf521e684955b431e75d926c993a87c529f7fb30a1</guid>
@@ -270,18 +258,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-03631-w">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20280da92c1b85705f5b6b9baf521e684955b431e75d926c993a87c529f7fb30a1&amp;body=Item%3A%20%22COP31%20kicks%20off%20as%20planet%20faces%20imminent%20overshoot%20of%201.5%20%C2%B0C%20climate%20target%22%0AFingerprint%3A%20280da92c1b85705f5b6b9baf521e684955b431e75d926c993a87c529f7fb30a1%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Author Correction: Histone H3 trimethylation at lysine 36 guides m&lt;sup&gt;6&lt;/sup&gt;A RNA modification co-transcriptionally</title>
-      <link>https://www.nature.com/articles/s41586-026-11375-w</link>
-      <guid isPermaLink="false">musement:pool:6a089eaa315080343fae54c3ccc448f618ecc99fb023184c5fa89b5846ec6657</guid>
-      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Nature, Published online: 09 November 2026; doi:10.1038/s41586-026-11375-w Author Correction: Histone H3 trimethylation at lysine 36 guides m 6 A RNA modification co-transcriptionally</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/s41586-026-11375-w">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%206a089eaa315080343fae54c3ccc448f618ecc99fb023184c5fa89b5846ec6657&amp;body=Item%3A%20%22Author%20Correction%3A%20Histone%20H3%20trimethylation%20at%20lysine%2036%20guides%20m%3Csup%3E6%3C%2Fsup%3EA%20RNA%20modification%20co-transcriptionally%22%0AFingerprint%3A%206a089eaa315080343fae54c3ccc448f618ecc99fb023184c5fa89b5846ec6657%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] Daily briefing: The ‘overshoot COP’ kicks off</title>
@@ -606,6 +582,30 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://nango.dev/careers">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2069dbb9011b73222b34ff06af115eedd26821d4c5956941c0339efd2d8a6c154a&amp;body=Item%3A%20%22Nango%20(YC%20W23)%20Is%20Hiring%20Across%20Eng%2C%20FDE%2C%20Marketing%2C%20DevRel%22%0AFingerprint%3A%2069dbb9011b73222b34ff06af115eedd26821d4c5956941c0339efd2d8a6c154a%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Leak website releases data on DHS employees</title>
+      <link>https://www.reuters.com/legal/government/leak-website-releases-data-tens-thousands-dhs-employees-2026-10-28/</link>
+      <guid isPermaLink="false">musement:pool:a4781b02c804263d5349533a0fa45a0ba59e12d0e2a0c44245eb8380ea0c5bf1</guid>
+      <pubDate>Wed, 28 Oct 2026 20:46:52 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> wondersky</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Article URL: https://www.reuters.com/legal/government/leak-website-releases-data-tens-thousands-dhs-employees-2026-10-28/ Comments URL: https://news.ycombinator.com/item?id=50280662 Points: 46 # Comments: 2</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.reuters.com/legal/government/leak-website-releases-data-tens-thousands-dhs-employees-2026-10-28/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a4781b02c804263d5349533a0fa45a0ba59e12d0e2a0c44245eb8380ea0c5bf1&amp;body=Item%3A%20%22Leak%20website%20releases%20data%20on%20DHS%20employees%22%0AFingerprint%3A%20a4781b02c804263d5349533a0fa45a0ba59e12d0e2a0c44245eb8380ea0c5bf1%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] MacBook Pro with PROLED XDR Display and Touch</title>
+      <link>https://www.apple.com/macbook-pro/proled-xdr-display/</link>
+      <guid isPermaLink="false">musement:pool:493bfba901220868e78d425b0c3610b9d6d86e01e05bd56bb7e184ae627a1ad9</guid>
+      <pubDate>Wed, 28 Oct 2026 17:10:37 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> etothet</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>https://www.apple.com/newsroom/2026/10/apple-unveils-groundb... Comments URL: https://news.ycombinator.com/item?id=50276940 Points: 474 # Comments: 820</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.apple.com/macbook-pro/proled-xdr-display/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20493bfba901220868e78d425b0c3610b9d6d86e01e05bd56bb7e184ae627a1ad9&amp;body=Item%3A%20%22MacBook%20Pro%20with%20PROLED%20XDR%20Display%20and%20Touch%22%0AFingerprint%3A%20493bfba901220868e78d425b0c3610b9d6d86e01e05bd56bb7e184ae627a1ad9%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
   </channel>
 </rss>

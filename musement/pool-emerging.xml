@@ -5,7 +5,7 @@
     <link>https://zhenghe-md.github.io/musement</link>
     <description>Multi-year and monthly paradigm shifts, architectural deep-dives, and podcasts</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 17 Nov 2026 00:24:50 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 18 Nov 2026 00:24:39 GMT</lastBuildDate>
     <atom:link href="https://zhenghe-md.github.io/musement/pool-emerging.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Matt Pocock] The Home Repo Pattern</title>
@@ -42,18 +42,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://developer.chrome.com/blog/modern-web-guidance-v1">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%209085c4cc9f2275d3b9b8e00494abb1dea2024eae92d433e7b577a6458c693294&amp;body=Item%3A%20%22Modern%20Web%20Guidance%201.0%3A%20The%20web%20platform%20expertise%20your%20coding%20agent%20is%20missing%22%0AFingerprint%3A%209085c4cc9f2275d3b9b8e00494abb1dea2024eae92d433e7b577a6458c693294%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] A general purpose Apple Silicon layer for x86-64 PCs</title>
-      <link>https://github.com/tylertms/Stela</link>
-      <guid isPermaLink="false">musement:pool:0ca78acb174e9e7a6d1e34f7b6dd8f052a356f82630c6a8ac3b4bafefa87cbd1</guid>
-      <pubDate>Wed, 11 Nov 2026 23:02:38 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> iceboundrock</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Article URL: https://github.com/tylertms/Stela Comments URL: https://news.ycombinator.com/item?id=50460154 Points: 19 # Comments: 9</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://github.com/tylertms/Stela">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%200ca78acb174e9e7a6d1e34f7b6dd8f052a356f82630c6a8ac3b4bafefa87cbd1&amp;body=Item%3A%20%22A%20general%20purpose%20Apple%20Silicon%20layer%20for%20x86-64%20PCs%22%0AFingerprint%3A%200ca78acb174e9e7a6d1e34f7b6dd8f052a356f82630c6a8ac3b4bafefa87cbd1%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Hacker News] Lock Your GitHub Actions</title>
@@ -102,6 +90,18 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%201d87023686021195eef835e116b8afd820fe4391f167fcb94a64721c25d4120f&amp;body=Item%3A%20%22A%20false%20smoke%20alarm%20almost%20drowned%20Jane%20Street&apos;s%20only%20NYC%20datacenter%22%0AFingerprint%3A%201d87023686021195eef835e116b8afd820fe4391f167fcb94a64721c25d4120f%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Matt Pocock] LIVE: Writing code that doesn&apos;t suck with the creators of Pi</title>
+      <link>https://www.youtube.com/watch?v=ZBTegd8DUZM</link>
+      <guid isPermaLink="false">musement:pool:a05a250356587acd63efa6afc1fe6234e6a60a4983f9e62957ba9149ffb3712c</guid>
+      <pubDate>Wed, 11 Nov 2026 16:30:02 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Matt Pocock talks with Mario Zechner and Armin Ronacher about how to write code with agents that isn&apos;t absolute garbage.</p>
+<p><strong>Estimated Time:</strong> 1 min (video)</p>
+<hr/>
+<p><a href="https://www.youtube.com/watch?v=ZBTegd8DUZM">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a05a250356587acd63efa6afc1fe6234e6a60a4983f9e62957ba9149ffb3712c&amp;body=Item%3A%20%22LIVE%3A%20Writing%20code%20that%20doesn&apos;t%20suck%20with%20the%20creators%20of%20Pi%22%0AFingerprint%3A%20a05a250356587acd63efa6afc1fe6234e6a60a4983f9e62957ba9149ffb3712c%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] Rattlesnakes have personalities too — to venomous effect</title>
@@ -368,18 +368,6 @@
 <p><a href="https://www.nature.com/articles/s41586-026-11204-0">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%207ae7940e02eebe0d75e66a92694caa18f6723f84f79a3fe686c144acf6b196d9&amp;body=Item%3A%20%22Human%20replisomes%20direct%20a%20dedicated%20leading-strand%20primase%20for%20fork%20restart%22%0AFingerprint%3A%207ae7940e02eebe0d75e66a92694caa18f6723f84f79a3fe686c144acf6b196d9%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Nature News] Bureaucratic incentives shaped effectiveness of the one-child policy in China</title>
-      <link>https://www.nature.com/articles/s41586-026-11232-w</link>
-      <guid isPermaLink="false">musement:pool:69a0fdd7d1cf677bc039a0d84c10e9230633dd9bac73506a2c6c8695df004647</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 11 November 2026; doi:10.1038/s41586-026-11232-w Stronger bureaucratic incentives under China’s one vote veto policy intensified enforcement of the one-child policy, accounting for nearly half of China’s fertility decline during the 1990s.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/s41586-026-11232-w">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2069a0fdd7d1cf677bc039a0d84c10e9230633dd9bac73506a2c6c8695df004647&amp;body=Item%3A%20%22Bureaucratic%20incentives%20shaped%20effectiveness%20of%20the%20one-child%20policy%20in%20China%22%0AFingerprint%3A%2069a0fdd7d1cf677bc039a0d84c10e9230633dd9bac73506a2c6c8695df004647%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Nature News] Validation of clinical and preclinical obesity across global cohorts</title>
       <link>https://www.nature.com/articles/s41586-026-11237-5</link>
       <guid isPermaLink="false">musement:pool:72150fcaab225cf6b657601950f53b064a3fed4dd6c131d00a873cfd85da4c81</guid>
@@ -474,18 +462,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/s41586-026-11278-w">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20b6983d2be89781be1a23120a5a203eb59c4480488205c832fe363d1ce3d5959e&amp;body=Item%3A%20%22Flexible%20rubber%20blades%20for%20tidal%20turbines%22%0AFingerprint%3A%20b6983d2be89781be1a23120a5a203eb59c4480488205c832fe363d1ce3d5959e%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Hadean mantle depletion and 3.95-Gyr subduction implied by North China rocks</title>
-      <link>https://www.nature.com/articles/s41586-026-11280-2</link>
-      <guid isPermaLink="false">musement:pool:a5105911127c53612d5772daa421c00c9ef71d97ed072c5d047ddbdcee19cfd1</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 11 November 2026; doi:10.1038/s41586-026-11280-2 Analysis of a 3.95-Gyr-old trondhjemitic gneiss from eastern Hebei, China, reveals a composition suggesting a low-temperature altered basaltic source, that originated from a mantle depleted in the Hadean, was most likely transported to mantle depths through a transient subduction event and partially melted to produce the trondhjemite.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/s41586-026-11280-2">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a5105911127c53612d5772daa421c00c9ef71d97ed072c5d047ddbdcee19cfd1&amp;body=Item%3A%20%22Hadean%20mantle%20depletion%20and%203.95-Gyr%20subduction%20implied%20by%20North%20China%20rocks%22%0AFingerprint%3A%20a5105911127c53612d5772daa421c00c9ef71d97ed072c5d047ddbdcee19cfd1%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] Human land use drives microplastic abundance in terrestrial wildlife</title>
@@ -606,6 +582,30 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/s41586-026-11272-2">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2059360bd6cd686ad2dc83ae9a83bf6765a524e7cab6c0779ee15710e38246c1a6&amp;body=Item%3A%20%22Low-power%202D%20CFETs%20using%20single-crystal%20high-%3Ci%3E%CE%BA%3C%2Fi%3E%20dielectrics%22%0AFingerprint%3A%2059360bd6cd686ad2dc83ae9a83bf6765a524e7cab6c0779ee15710e38246c1a6%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Mitochondrial protein import defects enhance tumour immunogenicity</title>
+      <link>https://www.nature.com/articles/s41586-026-11249-1</link>
+      <guid isPermaLink="false">musement:pool:b086f572373ecda974aa6e2238a2444598d865cfd0541e7efceb3b58d62351ae</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Nature, Published online: 11 November 2026; doi:10.1038/s41586-026-11249-1 Inhibition of mitochondrial protein import can enhance tumour immunogenicity by promoting mitochondrial DNA release.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/s41586-026-11249-1">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20b086f572373ecda974aa6e2238a2444598d865cfd0541e7efceb3b58d62351ae&amp;body=Item%3A%20%22Mitochondrial%20protein%20import%20defects%20enhance%20tumour%20immunogenicity%22%0AFingerprint%3A%20b086f572373ecda974aa6e2238a2444598d865cfd0541e7efceb3b58d62351ae%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Metasurface waveguides for all-day augmented reality glasses</title>
+      <link>https://www.nature.com/articles/s41586-026-11277-x</link>
+      <guid isPermaLink="false">musement:pool:985d5a28d5b09ecdbbd0d45eab4f00b30d35e57dc9fa1b29c7811d6e47c04fa9</guid>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Nature, Published online: 11 November 2026; doi:10.1038/s41586-026-11277-x An all-day-wearable augmented reality glasses prototype using a dual-layer metasurface-based waveguide and three matched grating patterns achieves a 30° field of view in an 8 × 8-mm2 two-dimensional eyebox while maintaining high luminance efficiency.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/s41586-026-11277-x">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20985d5a28d5b09ecdbbd0d45eab4f00b30d35e57dc9fa1b29c7811d6e47c04fa9&amp;body=Item%3A%20%22Metasurface%20waveguides%20for%20all-day%20augmented%20reality%20glasses%22%0AFingerprint%3A%20985d5a28d5b09ecdbbd0d45eab4f00b30d35e57dc9fa1b29c7811d6e47c04fa9%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
   </channel>
 </rss>
