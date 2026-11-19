@@ -5,19 +5,19 @@
     <link>https://zhenghe-md.github.io/musement</link>
     <description>Fast-moving ambient updates, current events, and tangents</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 18 Nov 2026 00:24:39 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 19 Nov 2026 00:24:58 GMT</lastBuildDate>
     <atom:link href="https://zhenghe-md.github.io/musement/pool-horizon.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>[Hacker News] A general purpose Apple Silicon layer for x86-64 PCs</title>
-      <link>https://github.com/tylertms/Stela</link>
-      <guid isPermaLink="false">musement:pool:0ca78acb174e9e7a6d1e34f7b6dd8f052a356f82630c6a8ac3b4bafefa87cbd1</guid>
-      <pubDate>Wed, 11 Nov 2026 23:02:38 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> iceboundrock</p>
+      <title>[Hacker News] Modern Web Guidance 1.0: The web platform expertise your coding agent is missing</title>
+      <link>https://developer.chrome.com/blog/modern-web-guidance-v1</link>
+      <guid isPermaLink="false">musement:pool:9085c4cc9f2275d3b9b8e00494abb1dea2024eae92d433e7b577a6458c693294</guid>
+      <pubDate>Wed, 11 Nov 2026 23:22:29 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> qainsights</p>
 <p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://github.com/tylertms/Stela Comments URL: https://news.ycombinator.com/item?id=50460154 Points: 19 # Comments: 9</p>
+<p>Article URL: https://developer.chrome.com/blog/modern-web-guidance-v1 Comments URL: https://news.ycombinator.com/item?id=50460398 Points: 8 # Comments: 2</p>
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
-<p><a href="https://github.com/tylertms/Stela">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%200ca78acb174e9e7a6d1e34f7b6dd8f052a356f82630c6a8ac3b4bafefa87cbd1&amp;body=Item%3A%20%22A%20general%20purpose%20Apple%20Silicon%20layer%20for%20x86-64%20PCs%22%0AFingerprint%3A%200ca78acb174e9e7a6d1e34f7b6dd8f052a356f82630c6a8ac3b4bafefa87cbd1%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+<p><a href="https://developer.chrome.com/blog/modern-web-guidance-v1">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%209085c4cc9f2275d3b9b8e00494abb1dea2024eae92d433e7b577a6458c693294&amp;body=Item%3A%20%22Modern%20Web%20Guidance%201.0%3A%20The%20web%20platform%20expertise%20your%20coding%20agent%20is%20missing%22%0AFingerprint%3A%209085c4cc9f2275d3b9b8e00494abb1dea2024eae92d433e7b577a6458c693294%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Hacker News] Nvidia prepares to fire CEO Jensen Huang, WSJ reports</title>
@@ -140,6 +140,18 @@
 <p><a href="https://news.ycombinator.com/item?id=50455811">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2004f1f74e8fe8352066e78cca818163d533c0a3f0977bb21d709572141562ce1d&amp;body=Item%3A%20%22Launch%20HN%3A%20Pomerado%20(YC%20F26)%20%E2%80%93%20Turn%20any%20website%20into%20an%20MCP%20for%20agents%22%0AFingerprint%3A%2004f1f74e8fe8352066e78cca818163d533c0a3f0977bb21d709572141562ce1d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
+      <title>[Matt Pocock] LIVE: Writing code that doesn&apos;t suck with the creators of Pi</title>
+      <link>https://www.youtube.com/watch?v=ZBTegd8DUZM</link>
+      <guid isPermaLink="false">musement:pool:a05a250356587acd63efa6afc1fe6234e6a60a4983f9e62957ba9149ffb3712c</guid>
+      <pubDate>Wed, 11 Nov 2026 16:30:02 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Matt Pocock talks with Mario Zechner and Armin Ronacher about how to write code with agents that isn&apos;t absolute garbage.</p>
+<p><strong>Estimated Time:</strong> 1 min (video)</p>
+<hr/>
+<p><a href="https://www.youtube.com/watch?v=ZBTegd8DUZM">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a05a250356587acd63efa6afc1fe6234e6a60a4983f9e62957ba9149ffb3712c&amp;body=Item%3A%20%22LIVE%3A%20Writing%20code%20that%20doesn&apos;t%20suck%20with%20the%20creators%20of%20Pi%22%0AFingerprint%3A%20a05a250356587acd63efa6afc1fe6234e6a60a4983f9e62957ba9149ffb3712c%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
       <title>[Hacker News] Show HN: Yogurt – Free, private, open-source alternative to Granola</title>
       <link>https://github.com/FrigadeHQ/yogurt</link>
       <guid isPermaLink="false">musement:pool:e40297c9b5a8aa9019bb2c0af4d139202655e3d67fd7e9252fdd403af59b2217</guid>
@@ -188,18 +200,6 @@
 <p><a href="https://www.nature.com/articles/d41586-026-03640-9">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%207953c1b796878bad7e3e5f59d384cf7cfb1c8a034affbbaaab8a30df1e5f75ca&amp;body=Item%3A%20%22Anthropic%20bought%20a%20one-person%2C%20AI-powered%20biotech%3A%20is%20this%20drug%20discovery%E2%80%99s%20future%3F%22%0AFingerprint%3A%207953c1b796878bad7e3e5f59d384cf7cfb1c8a034affbbaaab8a30df1e5f75ca%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Lex Fridman Podcast] #504 – Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare</title>
-      <link>https://lexfridman.com/ukraine-war-preston-stewart-michael-kofman/?utm_source=rss&amp;#038;utm_medium=rss&amp;#038;utm_campaign=ukraine-war-preston-stewart-michael-kofman</link>
-      <guid isPermaLink="false">musement:pool:88a238d0a95d3f6c0e35b4760e681c3f80f33a6a31792925b456cd343c6bd43b</guid>
-      <pubDate>Tue, 10 Nov 2026 23:52:44 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Lex Fridman Podcast | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Preston Stewart is a West Point graduate and Afghanistan veteran who covers the Ukraine war extensively on his YouTube channel, his podcast called War and Conflict, and his newsletter called Defense Tech News. Michael Kofman is a world-class military analyst specializing in the Russian and Ukrainian militaries. He is a senior fellow at the Carnegie Endowment and he hosts The Russia Contingency podcast on the War on the Rocks platform. Thank you for listening ❤ Check out our sponsors: https://lex</p>
-<p><strong>Estimated Time:</strong> 181 min (podcast)</p>
-<hr/>
-<p><a href="https://lexfridman.com/ukraine-war-preston-stewart-michael-kofman/?utm_source=rss&amp;#038;utm_medium=rss&amp;#038;utm_campaign=ukraine-war-preston-stewart-michael-kofman">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2088a238d0a95d3f6c0e35b4760e681c3f80f33a6a31792925b456cd343c6bd43b&amp;body=Item%3A%20%22%23504%20%E2%80%93%20Russia-Ukraine%20War%3A%20Putin%2C%20Zelenskyy%2C%20Drones%20and%20the%20Future%20of%20Warfare%22%0AFingerprint%3A%2088a238d0a95d3f6c0e35b4760e681c3f80f33a6a31792925b456cd343c6bd43b%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Nature News] Chile’s postdoc rules risk driving talent away</title>
       <link>https://www.nature.com/articles/d41586-026-03643-6</link>
       <guid isPermaLink="false">musement:pool:18a9ea9a3e2c3bcdd83395d16cb2b3dd31c7cf73635e8b52c956a7861a595df9</guid>
@@ -234,6 +234,18 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-03664-1">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20b232d2b2388f75b8fcf7106f302f01105520afb5d01490cc74467eb8d515d32c&amp;body=Item%3A%20%22Daily%20briefing%3A%20Where%20academic%20freedom%20is%20declining%20%E2%80%94%20and%20where%20it%E2%80%99s%20on%20the%20rise%22%0AFingerprint%3A%20b232d2b2388f75b8fcf7106f302f01105520afb5d01490cc74467eb8d515d32c%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] The public trusts scientists with AI — more than it does anyone else</title>
+      <link>https://www.nature.com/articles/d41586-026-03578-y</link>
+      <guid isPermaLink="false">musement:pool:a75c4294249e412cd62b7609389fb3242162794b014d8da8fbaac5ecd4b0031d</guid>
+      <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Elliot Yates</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 10 November 2026; doi:10.1038/d41586-026-03578-y Public confidence in scientists’ use of generative artificial intelligence remains high, but that trust comes with conditions.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03578-y">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a75c4294249e412cd62b7609389fb3242162794b014d8da8fbaac5ecd4b0031d&amp;body=Item%3A%20%22The%20public%20trusts%20scientists%20with%20AI%20%E2%80%94%20more%20than%20it%20does%20anyone%20else%22%0AFingerprint%3A%20a75c4294249e412cd62b7609389fb3242162794b014d8da8fbaac5ecd4b0031d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Nature News] He spent a year on ‘Mars’: NASA science officer emerges from mock mission</title>
@@ -594,18 +606,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.reuters.com/legal/government/leak-website-releases-data-tens-thousands-dhs-employees-2026-10-28/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20a4781b02c804263d5349533a0fa45a0ba59e12d0e2a0c44245eb8380ea0c5bf1&amp;body=Item%3A%20%22Leak%20website%20releases%20data%20on%20DHS%20employees%22%0AFingerprint%3A%20a4781b02c804263d5349533a0fa45a0ba59e12d0e2a0c44245eb8380ea0c5bf1%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] MacBook Pro with PROLED XDR Display and Touch</title>
-      <link>https://www.apple.com/macbook-pro/proled-xdr-display/</link>
-      <guid isPermaLink="false">musement:pool:493bfba901220868e78d425b0c3610b9d6d86e01e05bd56bb7e184ae627a1ad9</guid>
-      <pubDate>Wed, 28 Oct 2026 17:10:37 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> etothet</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>https://www.apple.com/newsroom/2026/10/apple-unveils-groundb... Comments URL: https://news.ycombinator.com/item?id=50276940 Points: 474 # Comments: 820</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.apple.com/macbook-pro/proled-xdr-display/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20493bfba901220868e78d425b0c3610b9d6d86e01e05bd56bb7e184ae627a1ad9&amp;body=Item%3A%20%22MacBook%20Pro%20with%20PROLED%20XDR%20Display%20and%20Touch%22%0AFingerprint%3A%20493bfba901220868e78d425b0c3610b9d6d86e01e05bd56bb7e184ae627a1ad9%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
   </channel>
 </rss>
