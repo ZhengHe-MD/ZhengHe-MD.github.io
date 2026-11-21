@@ -5,20 +5,8 @@
     <link>https://zhenghe-md.github.io/musement</link>
     <description>Fast-moving ambient updates, current events, and tangents</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 20 Nov 2026 00:22:49 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 21 Nov 2026 00:22:54 GMT</lastBuildDate>
     <atom:link href="https://zhenghe-md.github.io/musement/pool-horizon.xml" rel="self" type="application/rss+xml"/>
-    <item>
-      <title>[Hacker News] We Need Smart People Who Give a Shit</title>
-      <link>https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/</link>
-      <guid isPermaLink="false">musement:pool:763d275708865eb475744a326e8c7486cce59d88fbbd472e10c4b02fe0a7f27f</guid>
-      <pubDate>Wed, 18 Nov 2026 23:53:49 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> ExMachina73</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/ Comments URL: https://news.ycombinator.com/item?id=50554045 Points: 84 # Comments: 23</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20763d275708865eb475744a326e8c7486cce59d88fbbd472e10c4b02fe0a7f27f&amp;body=Item%3A%20%22We%20Need%20Smart%20People%20Who%20Give%20a%20Shit%22%0AFingerprint%3A%20763d275708865eb475744a326e8c7486cce59d88fbbd472e10c4b02fe0a7f27f%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
     <item>
       <title>[Hacker News] Multiple vulnerabilities in Regexp and String case conversion</title>
       <link>https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/</link>
@@ -32,6 +20,18 @@
 <p><a href="https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2092460c3cc95e98a3dd813d62e7ad1f83042fa093f33b82b313cb35bec87c71af&amp;body=Item%3A%20%22Multiple%20vulnerabilities%20in%20Regexp%20and%20String%20case%20conversion%22%0AFingerprint%3A%2092460c3cc95e98a3dd813d62e7ad1f83042fa093f33b82b313cb35bec87c71af%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
+      <title>[Hacker News] GTA6-like as a 942Kb UEFI bootable image</title>
+      <link>https://github.com/eklavya-raj/gta6-uefi</link>
+      <guid isPermaLink="false">musement:pool:27a62a530c41610cfe5a46f0bcf64c8d38bee5070426af94aa6eb5be74d42ff4</guid>
+      <pubDate>Wed, 18 Nov 2026 22:26:48 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> bananaboy</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Article URL: https://github.com/eklavya-raj/gta6-uefi Comments URL: https://news.ycombinator.com/item?id=50553192 Points: 22 # Comments: 21</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://github.com/eklavya-raj/gta6-uefi">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2027a62a530c41610cfe5a46f0bcf64c8d38bee5070426af94aa6eb5be74d42ff4&amp;body=Item%3A%20%22GTA6-like%20as%20a%20942Kb%20UEFI%20bootable%20image%22%0AFingerprint%3A%2027a62a530c41610cfe5a46f0bcf64c8d38bee5070426af94aa6eb5be74d42ff4%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
       <title>[Hacker News] Gemini 4 Neon</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/</link>
       <guid isPermaLink="false">musement:pool:f539fcdaf975fdb95a5bae097e6d5ad73098fb6ef262c35175e2b68cea5d0ea8</guid>
@@ -42,18 +42,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20f539fcdaf975fdb95a5bae097e6d5ad73098fb6ef262c35175e2b68cea5d0ea8&amp;body=Item%3A%20%22Gemini%204%20Neon%22%0AFingerprint%3A%20f539fcdaf975fdb95a5bae097e6d5ad73098fb6ef262c35175e2b68cea5d0ea8%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Horizon Labs Report</title>
-      <link>https://horizon-labs.ai/</link>
-      <guid isPermaLink="false">musement:pool:5e6040894c7fe0c2e3b5263a8dd6cf47c49e8ccba6f2decfef87df938e0b74f0</guid>
-      <pubDate>Wed, 18 Nov 2026 20:12:34 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> gmays</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://horizon-labs.ai/ Comments URL: https://news.ycombinator.com/item?id=50551509 Points: 20 # Comments: 6</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://horizon-labs.ai/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%205e6040894c7fe0c2e3b5263a8dd6cf47c49e8ccba6f2decfef87df938e0b74f0&amp;body=Item%3A%20%22Horizon%20Labs%20Report%22%0AFingerprint%3A%205e6040894c7fe0c2e3b5263a8dd6cf47c49e8ccba6f2decfef87df938e0b74f0%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Hacker News] Search Browser – Minimalist WebKit browser with Chrome extension support</title>
@@ -150,18 +138,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://exitpath-ruddy.vercel.app/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20c1172ed18ac8a1aafcda4317cca7d0cea698a09a49462724f697a8ef468fb52d&amp;body=Item%3A%20%22Show%20HN%3A%20ExitPath%20%E2%80%93%20Open-source%20ways%20out%20of%20Slack%2C%20Notion%20and%20Microsoft%20365%22%0AFingerprint%3A%20c1172ed18ac8a1aafcda4317cca7d0cea698a09a49462724f697a8ef468fb52d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] AI agents ask better questions than KPMG accountants in audit trial</title>
-      <link>https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/</link>
-      <guid isPermaLink="false">musement:pool:ee3431af9f197f0e42bf99c06080bce3c267b9a44201bbc0294fefa6d824eda1</guid>
-      <pubDate>Wed, 18 Nov 2026 15:49:34 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> Betelbuddy</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/ Comments URL: https://news.ycombinator.com/item?id=50547777 Points: 325 # Comments: 146</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20ee3431af9f197f0e42bf99c06080bce3c267b9a44201bbc0294fefa6d824eda1&amp;body=Item%3A%20%22AI%20agents%20ask%20better%20questions%20than%20KPMG%20accountants%20in%20audit%20trial%22%0AFingerprint%3A%20ee3431af9f197f0e42bf99c06080bce3c267b9a44201bbc0294fefa6d824eda1%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Dwarkesh Podcast] Paul Christiano – We could be 12 months away from AIs that can overthrow the government</title>
@@ -606,6 +582,30 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://pcdealcheck.com/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%202b6dc67e5ac6a764de85ba55e10971101289af0153f8aea0b86a28975a88f127&amp;body=Item%3A%20%22Show%20HN%3A%20I%20built%20a%20tool%20that%20prices%20a%20pre-built%20PC%20part%20by%20part%22%0AFingerprint%3A%202b6dc67e5ac6a764de85ba55e10971101289af0153f8aea0b86a28975a88f127%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] AI agents run this automated biology lab that sequences DNA and more</title>
+      <link>https://www.nature.com/articles/d41586-026-03552-8</link>
+      <guid isPermaLink="false">musement:pool:70e39eeaf477d3272867ba46c65b8de35c2c8070b2377e14a02774e85c5426b5</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Heidi Ledford</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03552-8 Self-driving lab in China requires only a simple prompt to encode messages in DNA and read them out.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03552-8">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2070e39eeaf477d3272867ba46c65b8de35c2c8070b2377e14a02774e85c5426b5&amp;body=Item%3A%20%22AI%20agents%20run%20this%20automated%20biology%20lab%20that%20sequences%20DNA%20and%20more%22%0AFingerprint%3A%2070e39eeaf477d3272867ba46c65b8de35c2c8070b2377e14a02774e85c5426b5%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] ‘Historic change’: what the 2026 US mid-term election results mean for science</title>
+      <link>https://www.nature.com/articles/d41586-026-03579-x</link>
+      <guid isPermaLink="false">musement:pool:211411fb168ccbdfa6b2b9fb577a34f12b1c1a841dd672183e1b7f348824e6ca</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03579-x Researchers hope that US lawmakers will push back against the Trump administration’s science policies — but there are limits to what Congress can do.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03579-x">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20211411fb168ccbdfa6b2b9fb577a34f12b1c1a841dd672183e1b7f348824e6ca&amp;body=Item%3A%20%22%E2%80%98Historic%20change%E2%80%99%3A%20what%20the%202026%20US%20mid-term%20election%20results%20mean%20for%20science%22%0AFingerprint%3A%20211411fb168ccbdfa6b2b9fb577a34f12b1c1a841dd672183e1b7f348824e6ca%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
   </channel>
 </rss>
