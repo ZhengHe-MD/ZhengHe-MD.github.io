@@ -5,7 +5,7 @@
     <link>https://zhenghe-md.github.io/musement</link>
     <description>Fast-moving ambient updates, current events, and tangents</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 21 Nov 2026 00:22:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 00:22:36 GMT</lastBuildDate>
     <atom:link href="https://zhenghe-md.github.io/musement/pool-horizon.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Hacker News] Multiple vulnerabilities in Regexp and String case conversion</title>
@@ -18,18 +18,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2092460c3cc95e98a3dd813d62e7ad1f83042fa093f33b82b313cb35bec87c71af&amp;body=Item%3A%20%22Multiple%20vulnerabilities%20in%20Regexp%20and%20String%20case%20conversion%22%0AFingerprint%3A%2092460c3cc95e98a3dd813d62e7ad1f83042fa093f33b82b313cb35bec87c71af%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] GTA6-like as a 942Kb UEFI bootable image</title>
-      <link>https://github.com/eklavya-raj/gta6-uefi</link>
-      <guid isPermaLink="false">musement:pool:27a62a530c41610cfe5a46f0bcf64c8d38bee5070426af94aa6eb5be74d42ff4</guid>
-      <pubDate>Wed, 18 Nov 2026 22:26:48 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> bananaboy</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://github.com/eklavya-raj/gta6-uefi Comments URL: https://news.ycombinator.com/item?id=50553192 Points: 22 # Comments: 21</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://github.com/eklavya-raj/gta6-uefi">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2027a62a530c41610cfe5a46f0bcf64c8d38bee5070426af94aa6eb5be74d42ff4&amp;body=Item%3A%20%22GTA6-like%20as%20a%20942Kb%20UEFI%20bootable%20image%22%0AFingerprint%3A%2027a62a530c41610cfe5a46f0bcf64c8d38bee5070426af94aa6eb5be74d42ff4%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Hacker News] Gemini 4 Neon</title>
@@ -126,18 +114,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.cve.org/CVERecord?id=CVE-2026-99312">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20d9e519af9ddc0b7e681c442294ff939c715701b27e0878e1236b93d517ca51d9&amp;body=Item%3A%20%22KVM%3A%20x86%3A%20Unconditionally%20reset%20MMU%20context%20when%20emulating%20INIT%20(CVE-2026-99312)%22%0AFingerprint%3A%20d9e519af9ddc0b7e681c442294ff939c715701b27e0878e1236b93d517ca51d9%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Hacker News] Show HN: ExitPath – Open-source ways out of Slack, Notion and Microsoft 365</title>
-      <link>https://exitpath-ruddy.vercel.app/</link>
-      <guid isPermaLink="false">musement:pool:c1172ed18ac8a1aafcda4317cca7d0cea698a09a49462724f697a8ef468fb52d</guid>
-      <pubDate>Wed, 18 Nov 2026 16:04:43 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> zerocool0101</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>Article URL: https://exitpath-ruddy.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=50547980 Points: 148 # Comments: 44</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://exitpath-ruddy.vercel.app/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20c1172ed18ac8a1aafcda4317cca7d0cea698a09a49462724f697a8ef468fb52d&amp;body=Item%3A%20%22Show%20HN%3A%20ExitPath%20%E2%80%93%20Open-source%20ways%20out%20of%20Slack%2C%20Notion%20and%20Microsoft%20365%22%0AFingerprint%3A%20c1172ed18ac8a1aafcda4317cca7d0cea698a09a49462724f697a8ef468fb52d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Dwarkesh Podcast] Paul Christiano – We could be 12 months away from AIs that can overthrow the government</title>
@@ -606,6 +582,30 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-03579-x">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20211411fb168ccbdfa6b2b9fb577a34f12b1c1a841dd672183e1b7f348824e6ca&amp;body=Item%3A%20%22%E2%80%98Historic%20change%E2%80%99%3A%20what%20the%202026%20US%20mid-term%20election%20results%20mean%20for%20science%22%0AFingerprint%3A%20211411fb168ccbdfa6b2b9fb577a34f12b1c1a841dd672183e1b7f348824e6ca%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] See a tardigrade shed its skin — October’s best science images</title>
+      <link>https://www.nature.com/articles/d41586-026-03563-5</link>
+      <guid isPermaLink="false">musement:pool:61f36203ae4e6f849c53a2674896827b9878a5f2b9482821b3b1936f8f80f200</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Davide Castelvecchi</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03563-5 The month’s sharpest science shots, selected by Nature’s photo team.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03563-5">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2061f36203ae4e6f849c53a2674896827b9878a5f2b9482821b3b1936f8f80f200&amp;body=Item%3A%20%22See%20a%20tardigrade%20shed%20its%20skin%20%E2%80%94%20October%E2%80%99s%20best%20science%20images%22%0AFingerprint%3A%2061f36203ae4e6f849c53a2674896827b9878a5f2b9482821b3b1936f8f80f200%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Epileptic seizures nearly vanish after people receive experimental gene therapy in their brains</title>
+      <link>https://www.nature.com/articles/d41586-026-03566-2</link>
+      <guid isPermaLink="false">musement:pool:e57ed86165161164a1d3ea4092b2f7ca76027e9be12026991cf37bd397b659d7</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Mariana Lenharo</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03566-2 A clinical trial in three people tested a combination of gene-laden viruses and a drug.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03566-2">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20e57ed86165161164a1d3ea4092b2f7ca76027e9be12026991cf37bd397b659d7&amp;body=Item%3A%20%22Epileptic%20seizures%20nearly%20vanish%20after%20people%20receive%20experimental%20gene%20therapy%20in%20their%20brains%22%0AFingerprint%3A%20e57ed86165161164a1d3ea4092b2f7ca76027e9be12026991cf37bd397b659d7%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,7 @@
     <link>https://zhenghe-md.github.io/musement</link>
     <description>Multi-year and monthly paradigm shifts, architectural deep-dives, and podcasts</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 21 Nov 2026 00:22:54 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 22 Nov 2026 00:22:36 GMT</lastBuildDate>
     <atom:link href="https://zhenghe-md.github.io/musement/pool-emerging.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Hacker News] We Need Smart People Who Give a Shit</title>
@@ -44,6 +44,18 @@
 <p><a href="https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20f255b78c66f1c4647739aae9d6571888ac4d35cd872f0b8caba622330eef3cf2&amp;body=Item%3A%20%22LLM%20Assisted%20Reverse%20Engineering%22%0AFingerprint%3A%20f255b78c66f1c4647739aae9d6571888ac4d35cd872f0b8caba622330eef3cf2%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
+      <title>[Hacker News] GTA6-like as a 942Kb UEFI bootable image</title>
+      <link>https://github.com/eklavya-raj/gta6-uefi</link>
+      <guid isPermaLink="false">musement:pool:27a62a530c41610cfe5a46f0bcf64c8d38bee5070426af94aa6eb5be74d42ff4</guid>
+      <pubDate>Wed, 18 Nov 2026 22:26:48 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> bananaboy</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Article URL: https://github.com/eklavya-raj/gta6-uefi Comments URL: https://news.ycombinator.com/item?id=50553192 Points: 22 # Comments: 21</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://github.com/eklavya-raj/gta6-uefi">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2027a62a530c41610cfe5a46f0bcf64c8d38bee5070426af94aa6eb5be74d42ff4&amp;body=Item%3A%20%22GTA6-like%20as%20a%20942Kb%20UEFI%20bootable%20image%22%0AFingerprint%3A%2027a62a530c41610cfe5a46f0bcf64c8d38bee5070426af94aa6eb5be74d42ff4%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
       <title>[Hacker News] Horizon Labs Report</title>
       <link>https://horizon-labs.ai/</link>
       <guid isPermaLink="false">musement:pool:5e6040894c7fe0c2e3b5263a8dd6cf47c49e8ccba6f2decfef87df938e0b74f0</guid>
@@ -66,6 +78,18 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://openai.com/index/advancing-chip-design-with-our-models/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20e88bc937214729b32fc5abc5876a2b14ddde371ed3e0f5aeb236c74fd978d84a&amp;body=Item%3A%20%22Advancing%20chip%20design%20with%20OpenAI%20models%22%0AFingerprint%3A%20e88bc937214729b32fc5abc5876a2b14ddde371ed3e0f5aeb236c74fd978d84a%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Show HN: ExitPath – Open-source ways out of Slack, Notion and Microsoft 365</title>
+      <link>https://exitpath-ruddy.vercel.app/</link>
+      <guid isPermaLink="false">musement:pool:c1172ed18ac8a1aafcda4317cca7d0cea698a09a49462724f697a8ef468fb52d</guid>
+      <pubDate>Wed, 18 Nov 2026 16:04:43 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> zerocool0101</p>
+<p><strong>Durability Tier:</strong> [EMERGING]</p>
+<p>Article URL: https://exitpath-ruddy.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=50547980 Points: 148 # Comments: 44</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://exitpath-ruddy.vercel.app/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20c1172ed18ac8a1aafcda4317cca7d0cea698a09a49462724f697a8ef468fb52d&amp;body=Item%3A%20%22Show%20HN%3A%20ExitPath%20%E2%80%93%20Open-source%20ways%20out%20of%20Slack%2C%20Notion%20and%20Microsoft%20365%22%0AFingerprint%3A%20c1172ed18ac8a1aafcda4317cca7d0cea698a09a49462724f697a8ef468fb52d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Hacker News] AI agents ask better questions than KPMG accountants in audit trial</title>
@@ -582,30 +606,6 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/s41586-026-11285-x">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2049bcbc6d2212b409445bec83fa199af9eb9b0883067b8d53407504728f8bb692&amp;body=Item%3A%20%22Human%20land%20use%20drives%20microplastic%20abundance%20in%20terrestrial%20wildlife%22%0AFingerprint%3A%2049bcbc6d2212b409445bec83fa199af9eb9b0883067b8d53407504728f8bb692%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Transient nuclear softening for zygotic gene activation in mice</title>
-      <link>https://www.nature.com/articles/s41586-026-11240-w</link>
-      <guid isPermaLink="false">musement:pool:321bc0c2c5bf5b6ea718590854a45657cc307ec4ec67618e3ad03839fd482133</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 11 November 2026; doi:10.1038/s41586-026-11240-w A distinct physical nuclear state acquired by embryos at the beginning of life supports the initiation of the zygotic transcription program.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/s41586-026-11240-w">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20321bc0c2c5bf5b6ea718590854a45657cc307ec4ec67618e3ad03839fd482133&amp;body=Item%3A%20%22Transient%20nuclear%20softening%20for%20zygotic%20gene%20activation%20in%20mice%22%0AFingerprint%3A%20321bc0c2c5bf5b6ea718590854a45657cc307ec4ec67618e3ad03839fd482133%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Nature News] Suppression of epithelial proliferation and tumorigenesis by IgA</title>
-      <link>https://www.nature.com/articles/s41586-026-11264-2</link>
-      <guid isPermaLink="false">musement:pool:d77ba2f35ebe9e03f0b489ba65a8eb04af7b9ce76d14f546ebac0dc8457bc317</guid>
-      <pubDate>Wed, 11 Nov 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [EMERGING]</p>
-<p>Nature, Published online: 11 November 2026; doi:10.1038/s41586-026-11264-2 Experiments in mouse models show that immunoglobulin A in the gut lumen has a role in regulating the turnover of colon epithelial cells and reduces the susceptibility of mice to colorectal cancer.</p>
-<p><strong>Estimated Time:</strong> 1 min (article)</p>
-<hr/>
-<p><a href="https://www.nature.com/articles/s41586-026-11264-2">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20d77ba2f35ebe9e03f0b489ba65a8eb04af7b9ce76d14f546ebac0dc8457bc317&amp;body=Item%3A%20%22Suppression%20of%20epithelial%20proliferation%20and%20tumorigenesis%20by%20IgA%22%0AFingerprint%3A%20d77ba2f35ebe9e03f0b489ba65a8eb04af7b9ce76d14f546ebac0dc8457bc317%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
   </channel>
 </rss>
