@@ -5,7 +5,7 @@
     <link>https://zhenghe-md.github.io/musement</link>
     <description>Fast-moving ambient updates, current events, and tangents</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 22 Nov 2026 00:22:36 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 00:18:55 GMT</lastBuildDate>
     <atom:link href="https://zhenghe-md.github.io/musement/pool-horizon.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[Hacker News] Multiple vulnerabilities in Regexp and String case conversion</title>
@@ -18,6 +18,18 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.ruby-lang.org/en/news/2026/11/18/multiple-vulnerabilities-in-regexp-and-string/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2092460c3cc95e98a3dd813d62e7ad1f83042fa093f33b82b313cb35bec87c71af&amp;body=Item%3A%20%22Multiple%20vulnerabilities%20in%20Regexp%20and%20String%20case%20conversion%22%0AFingerprint%3A%2092460c3cc95e98a3dd813d62e7ad1f83042fa093f33b82b313cb35bec87c71af%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] GTA6-like as a 942Kb UEFI bootable image</title>
+      <link>https://github.com/eklavya-raj/gta6-uefi</link>
+      <guid isPermaLink="false">musement:pool:27a62a530c41610cfe5a46f0bcf64c8d38bee5070426af94aa6eb5be74d42ff4</guid>
+      <pubDate>Wed, 18 Nov 2026 22:26:48 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> bananaboy</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Article URL: https://github.com/eklavya-raj/gta6-uefi Comments URL: https://news.ycombinator.com/item?id=50553192 Points: 22 # Comments: 21</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://github.com/eklavya-raj/gta6-uefi">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2027a62a530c41610cfe5a46f0bcf64c8d38bee5070426af94aa6eb5be74d42ff4&amp;body=Item%3A%20%22GTA6-like%20as%20a%20942Kb%20UEFI%20bootable%20image%22%0AFingerprint%3A%2027a62a530c41610cfe5a46f0bcf64c8d38bee5070426af94aa6eb5be74d42ff4%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Hacker News] Gemini 4 Neon</title>
@@ -114,6 +126,18 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.cve.org/CVERecord?id=CVE-2026-99312">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20d9e519af9ddc0b7e681c442294ff939c715701b27e0878e1236b93d517ca51d9&amp;body=Item%3A%20%22KVM%3A%20x86%3A%20Unconditionally%20reset%20MMU%20context%20when%20emulating%20INIT%20(CVE-2026-99312)%22%0AFingerprint%3A%20d9e519af9ddc0b7e681c442294ff939c715701b27e0878e1236b93d517ca51d9%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Hacker News] Show HN: ExitPath – Open-source ways out of Slack, Notion and Microsoft 365</title>
+      <link>https://exitpath-ruddy.vercel.app/</link>
+      <guid isPermaLink="false">musement:pool:c1172ed18ac8a1aafcda4317cca7d0cea698a09a49462724f697a8ef468fb52d</guid>
+      <pubDate>Wed, 18 Nov 2026 16:04:43 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Hacker News | <strong>Author:</strong> zerocool0101</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Article URL: https://exitpath-ruddy.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=50547980 Points: 148 # Comments: 44</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://exitpath-ruddy.vercel.app/">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20c1172ed18ac8a1aafcda4317cca7d0cea698a09a49462724f697a8ef468fb52d&amp;body=Item%3A%20%22Show%20HN%3A%20ExitPath%20%E2%80%93%20Open-source%20ways%20out%20of%20Slack%2C%20Notion%20and%20Microsoft%20365%22%0AFingerprint%3A%20c1172ed18ac8a1aafcda4317cca7d0cea698a09a49462724f697a8ef468fb52d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
       <title>[Dwarkesh Podcast] Paul Christiano – We could be 12 months away from AIs that can overthrow the government</title>
@@ -392,42 +416,6 @@
 <p><a href="https://www.nature.com/articles/d41586-026-03658-z">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%202d538969455ed2a4fa4543541987174e5e48a91230e9e7eeca9746051de7f015&amp;body=Item%3A%20%22Daily%20briefing%3A%20The%20%E2%80%98overshoot%20COP%E2%80%99%20kicks%20off%22%0AFingerprint%3A%202d538969455ed2a4fa4543541987174e5e48a91230e9e7eeca9746051de7f015%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
     <item>
-      <title>[Matt Pocock] Someone wrote a PAPER about my skill</title>
-      <link>https://www.youtube.com/shorts/KJr1Q-k-yH0</link>
-      <guid isPermaLink="false">musement:pool:94b1242bc8da192cceef71ad05adc13c3fd267c2c66bfffeb5724989a5f9233d</guid>
-      <pubDate>Fri, 06 Nov 2026 21:19:15 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>أردت فقط أن أريكم ما قد يكون أغرب تقرير خطأ على الإطلاق، وهو أن أحدهم أخذ إحدى مهاراتي وكتب عنها ورقة بحثية أكاديمية. هذا عنوانها: كيف يسخر وكيل البرمجة التطوير الذاتي، دراسة تجريبية للتكيف الاسترجاعي. وهذه نظرة على مهارة &amp;quot; الاسترجاع&amp;quot; الخاصة بي. إنها في الأساس نظرة على جلسة العمل وتقترح تحسينات للمستودع البرمجي. لذا فهي تراجع جلسات &amp;quot; Claude Code&amp;quot; أو جلسات الوكيل التي أجريتها وتقول: حسناً، ربما يمكننا منع هذا الخطأ بقاعدة تدقيق، أو يمكننا منع ذلك بمزيد من مراجعة الكود. والاستن</p>
-<p><strong>Estimated Time:</strong> 1 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/shorts/KJr1Q-k-yH0">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2094b1242bc8da192cceef71ad05adc13c3fd267c2c66bfffeb5724989a5f9233d&amp;body=Item%3A%20%22Someone%20wrote%20a%20PAPER%20about%20my%20skill%22%0AFingerprint%3A%2094b1242bc8da192cceef71ad05adc13c3fd267c2c66bfffeb5724989a5f9233d%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[小Lin说] 从影视飓风那侥幸赢得10万奖金，给粉丝们抽了10根金条~~</title>
-      <link>https://www.youtube.com/shorts/mUkr5ja_wyg</link>
-      <guid isPermaLink="false">musement:pool:4d71d37278737931d1617e63c677e298d6894eea7218d2b61168dc5e28681b52</guid>
-      <pubDate>Fri, 06 Nov 2026 07:49:21 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> 小Lin说 | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p></p>
-<p><strong>Estimated Time:</strong> 1 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/shorts/mUkr5ja_wyg">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%204d71d37278737931d1617e63c677e298d6894eea7218d2b61168dc5e28681b52&amp;body=Item%3A%20%22%E4%BB%8E%E5%BD%B1%E8%A7%86%E9%A3%93%E9%A3%8E%E9%82%A3%E4%BE%A5%E5%B9%B8%E8%B5%A2%E5%BE%9710%E4%B8%87%E5%A5%96%E9%87%91%EF%BC%8C%E7%BB%99%E7%B2%89%E4%B8%9D%E4%BB%AC%E6%8A%BD%E4%BA%8610%E6%A0%B9%E9%87%91%E6%9D%A1~~%22%0AFingerprint%3A%204d71d37278737931d1617e63c677e298d6894eea7218d2b61168dc5e28681b52%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
-      <title>[Matt Pocock] Is vibe coding an insult?</title>
-      <link>https://www.youtube.com/shorts/Jy8vX_CIsBw</link>
-      <guid isPermaLink="false">musement:pool:65a1cbeb42a1c862a4022912f78994c88e29ab49f72ce75adaad7fa02e50c65c</guid>
-      <pubDate>Thu, 05 Nov 2026 13:02:02 GMT</pubDate>
-      <description><![CDATA[<p><strong>Source:</strong> Matt Pocock | <strong>Author:</strong> Unknown</p>
-<p><strong>Durability Tier:</strong> [HORIZON]</p>
-<p>هل أعتقد أن &amp;quot;البرمجة بالمزاج&amp;quot;(vibe coding) هي إساءة كما يقول البعض، أم أنها مصطلح دقيق؟ يا إلهي. الأمر المتعلق بـ &amp;quot; البرمجة بالمزاج&amp;quot; يصيبني بالجنون. فقد أصبح تعريف هذا المصطلح بعيداً جداً عما كان يعنيه في الأصل. يقول أندريه كارباتي إن هناك نوعاً جديداً من البرمجة أسميه &amp;quot; البرمجة بالمزاج&amp;quot;، حيث تستسلم تماماً للمشاعر، وتتبنى التطورات المتسارعة، وتنسى وجود الكود نفسه. أعتقد حقاً أن &amp;quot; البرمجة بالمزاج&amp;quot;، بهذا التعريف، لا تصلح كنهج عمل، أليس كذلك؟ إنها لا تبدو منط</p>
-<p><strong>Estimated Time:</strong> 1 min (video)</p>
-<hr/>
-<p><a href="https://www.youtube.com/shorts/Jy8vX_CIsBw">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%2065a1cbeb42a1c862a4022912f78994c88e29ab49f72ce75adaad7fa02e50c65c&amp;body=Item%3A%20%22Is%20vibe%20coding%20an%20insult%3F%22%0AFingerprint%3A%2065a1cbeb42a1c862a4022912f78994c88e29ab49f72ce75adaad7fa02e50c65c%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
-    </item>
-    <item>
       <title>[Hacker News] Introducing Images 2.6</title>
       <link>https://openai.com/index/introducing-images-2-6/</link>
       <guid isPermaLink="false">musement:pool:9e49ad7916ca6612b9dfa6e76fae527d50094b5c45c1cc9f475867cf684052fb</guid>
@@ -606,6 +594,18 @@
 <p><strong>Estimated Time:</strong> 1 min (article)</p>
 <hr/>
 <p><a href="https://www.nature.com/articles/d41586-026-03566-2">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%20e57ed86165161164a1d3ea4092b2f7ca76027e9be12026991cf37bd397b659d7&amp;body=Item%3A%20%22Epileptic%20seizures%20nearly%20vanish%20after%20people%20receive%20experimental%20gene%20therapy%20in%20their%20brains%22%0AFingerprint%3A%20e57ed86165161164a1d3ea4092b2f7ca76027e9be12026991cf37bd397b659d7%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
+    </item>
+    <item>
+      <title>[Nature News] Mysterious anthrax outbreak kills hippos in Africa — raising concerns for human spread</title>
+      <link>https://www.nature.com/articles/d41586-026-03580-4</link>
+      <guid isPermaLink="false">musement:pool:2df79374c9fb211e04e4207d2affee252f7037be1f0163c74f313b8c187e7107</guid>
+      <pubDate>Wed, 04 Nov 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[<p><strong>Source:</strong> Nature News | <strong>Author:</strong> Unknown</p>
+<p><strong>Durability Tier:</strong> [HORIZON]</p>
+<p>Nature, Published online: 04 November 2026; doi:10.1038/d41586-026-03580-4 The latest cases, in the Democratic Republic of the Congo, come as the country grapples with ongoing Ebola and cholera outbreaks.</p>
+<p><strong>Estimated Time:</strong> 1 min (article)</p>
+<hr/>
+<p><a href="https://www.nature.com/articles/d41586-026-03580-4">👉 Read Material</a> &nbsp;|&nbsp; <a href="https://github.com/ZhengHe-MD/ZhengHe-MD.github.io/issues/new?title=Musement%20Read%3A%202df79374c9fb211e04e4207d2affee252f7037be1f0163c74f313b8c187e7107&amp;body=Item%3A%20%22Mysterious%20anthrax%20outbreak%20kills%20hippos%20in%20Africa%20%E2%80%94%20raising%20concerns%20for%20human%20spread%22%0AFingerprint%3A%202df79374c9fb211e04e4207d2affee252f7037be1f0163c74f313b8c187e7107%0A%0ASubmit%20this%20issue%20to%20mark%20this%20material%20as%20read%20in%20Musement.">✅ Mark as Read in Musement</a></p>]]></description>
     </item>
   </channel>
 </rss>
