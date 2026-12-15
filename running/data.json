@@ -15532,5 +15532,14 @@
       "mins": 31,
       "secs": 11
     }
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 4.902,
+    "duration": {
+      "hours": 0,
+      "mins": 28,
+      "secs": 24
+    }
   }
 ]
