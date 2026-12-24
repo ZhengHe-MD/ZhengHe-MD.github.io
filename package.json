@@ -5,11 +5,23 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/dev.mjs",
+    "edit": "node scripts/editor.mjs",
     "build": "node scripts/build.mjs",
     "draft": "node scripts/sync-draft.mjs",
-    "test": "node scripts/podcast-analytics.test.mjs"
+    "test": "node scripts/podcast-analytics.test.mjs && node --test scripts/editor/*.test.mjs"
   },
   "devDependencies": {
+    "@tiptap/core": "^3.35.3",
+    "@tiptap/extension-image": "^3.35.3",
+    "@tiptap/extension-link": "^3.35.3",
+    "@tiptap/extension-placeholder": "^3.35.3",
+    "@tiptap/extension-table": "^3.35.3",
+    "@tiptap/extension-table-cell": "^3.35.3",
+    "@tiptap/extension-table-header": "^3.35.3",
+    "@tiptap/extension-table-row": "^3.35.3",
+    "@tiptap/pm": "^3.35.3",
+    "@tiptap/starter-kit": "^3.35.3",
+    "esbuild": "^0.28.2",
     "marked": "^18.0.10"
   }
 }
