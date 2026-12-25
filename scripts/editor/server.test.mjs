@@ -18,12 +18,12 @@ describe('editor HTTP server', () => {
 
   before(async () => {
     tmpRoot = fs.mkdtempSync(path.join(os.tmpdir(), 'zh-editor-test-'));
-    fs.mkdirSync(path.join(tmpRoot, 'writing', 'alpha-post'), { recursive: true });
-    fs.mkdirSync(path.join(tmpRoot, 'writing', 'beta-post'), { recursive: true });
+    fs.mkdirSync(path.join(tmpRoot, 'blogs', 'alpha-post'), { recursive: true });
+    fs.mkdirSync(path.join(tmpRoot, 'blogs', 'beta-post'), { recursive: true });
     fs.mkdirSync(path.join(tmpRoot, 'assets', 'css'), { recursive: true });
 
     fs.writeFileSync(path.join(tmpRoot, 'assets', 'css', 'site.css'), 'body { color: #222; }');
-    fs.writeFileSync(path.join(tmpRoot, 'writing', 'alpha-post', 'diagram.gif'), Buffer.from('GIF89a'));
+    fs.writeFileSync(path.join(tmpRoot, 'blogs', 'alpha-post', 'diagram.gif'), Buffer.from('GIF89a'));
 
     const alphaHtml = createManuscript({
       title: 'Alpha Essay',
@@ -32,7 +32,7 @@ describe('editor HTTP server', () => {
       summary: 'Alpha summary',
       proseHtml: '<p>Hello alpha.</p><figure class="sketch"><img src="./diagram.gif" alt="d"></figure>',
     });
-    fs.writeFileSync(path.join(tmpRoot, 'writing', 'alpha-post', 'index.html'), alphaHtml);
+    fs.writeFileSync(path.join(tmpRoot, 'blogs', 'alpha-post', 'index.html'), alphaHtml);
 
     const betaHtml = createManuscript({
       title: 'Beta Essay',
@@ -42,7 +42,7 @@ describe('editor HTTP server', () => {
       mathjax: true,
       proseHtml: '<p>Formula $x^2$.</p>',
     });
-    fs.writeFileSync(path.join(tmpRoot, 'writing', 'beta-post', 'index.html'), betaHtml);
+    fs.writeFileSync(path.join(tmpRoot, 'blogs', 'beta-post', 'index.html'), betaHtml);
 
     server = createEditorServer({
       rootDir: tmpRoot,
@@ -60,7 +60,7 @@ describe('editor HTTP server', () => {
     fs.rmSync(tmpRoot, { recursive: true, force: true });
   });
 
-  it('lists writing posts sorted by date descending', async () => {
+  it('lists blog posts sorted by date descending', async () => {
     const res = await fetch(`${baseUrl}/__api/posts`);
     assert.equal(res.status, 200);
     const body = await res.json();
@@ -101,7 +101,7 @@ describe('editor HTTP server', () => {
     assert.equal(body.ok, true);
     assert.equal(buildCount, beforeBuilds + 1);
 
-    const disk = fs.readFileSync(path.join(tmpRoot, 'writing', 'alpha-post', 'index.html'), 'utf8');
+    const disk = fs.readFileSync(path.join(tmpRoot, 'blogs', 'alpha-post', 'index.html'), 'utf8');
     const parsed = parseManuscript(disk);
     assert.equal(parsed.meta.title, 'Alpha Revised');
     assert.equal(parsed.meta.category, '实践');
@@ -123,7 +123,7 @@ describe('editor HTTP server', () => {
     });
     assert.equal(res.status, 201);
     assert.equal(buildCount, beforeBuilds + 1);
-    assert.ok(fs.existsSync(path.join(tmpRoot, 'writing', 'gamma-notes', 'index.html')));
+    assert.ok(fs.existsSync(path.join(tmpRoot, 'blogs', 'gamma-notes', 'index.html')));
 
     // Duplicate rejected
     const dup = await fetch(`${baseUrl}/__api/posts`, {
@@ -142,7 +142,7 @@ describe('editor HTTP server', () => {
     assert.equal(bad.status, 400);
   });
 
-  it('uploads image assets into writing/<slug>/ and deduplicates filenames', async () => {
+  it('uploads image assets into blogs/<slug>/ and deduplicates filenames', async () => {
     const pngBytes = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
     const res1 = await fetch(`${baseUrl}/__api/posts/gamma-notes/assets`, {
       method: 'POST',
@@ -157,7 +157,7 @@ describe('editor HTTP server', () => {
     assert.equal(body1.filename, 'shot-1.png');
     assert.equal(body1.src, './shot-1.png');
     assert.deepEqual(
-      fs.readFileSync(path.join(tmpRoot, 'writing', 'gamma-notes', 'shot-1.png')),
+      fs.readFileSync(path.join(tmpRoot, 'blogs', 'gamma-notes', 'shot-1.png')),
       pngBytes,
     );
 
@@ -186,25 +186,25 @@ describe('editor HTTP server', () => {
     });
     assert.equal(res.status, 200);
     const html = await res.text();
-    assert.match(html, /<base href="\/writing\/beta-post\/">/);
+    assert.match(html, /<base href="\/blogs\/beta-post\/">/);
     assert.match(html, /Unsaved Preview/);
     assert.match(html, /Preview \$\$E=mc\^2\$\$\./);
 
     // Disk file remains untouched
-    const disk = fs.readFileSync(path.join(tmpRoot, 'writing', 'beta-post', 'index.html'), 'utf8');
+    const disk = fs.readFileSync(path.join(tmpRoot, 'blogs', 'beta-post', 'index.html'), 'utf8');
     assert.match(disk, /Beta Essay/);
   });
 
-  it('serves static /assets and /writing/<slug> files safely', async () => {
+  it('serves static /assets and /blogs/<slug> files safely', async () => {
     const css = await fetch(`${baseUrl}/assets/css/site.css`);
     assert.equal(css.status, 200);
     assert.match(await css.text(), /color: #222/);
 
-    const gif = await fetch(`${baseUrl}/writing/alpha-post/diagram.gif`);
+    const gif = await fetch(`${baseUrl}/blogs/alpha-post/diagram.gif`);
     assert.equal(gif.status, 200);
     assert.equal(gif.headers.get('content-type'), 'image/gif');
 
-    const traversal = await fetch(`${baseUrl}/writing/..%2F..%2Fetc/passwd`);
+    const traversal = await fetch(`${baseUrl}/blogs/..%2F..%2Fetc/passwd`);
     assert.equal(traversal.status, 404);
   });
 });

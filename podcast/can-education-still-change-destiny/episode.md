@@ -2,7 +2,7 @@
 title: 读书还能改变命运吗？
 date: 2026-08-22
 summary: 外卖老哥供两个女儿念书，期盼她们能靠知识挣钱、摆脱体力的辛苦。可当白领与脑力工作本身也在被 AI 剧烈重塑时，普通人的孩子又该如何通过读书去改变命运？
-source: /writing/can-education-still-change-destiny/
+source: /blogs/can-education-still-change-destiny/
 synthesized: true
 voice: zh_male_yuanboxiaoshu_uranus_bigtts
 ---

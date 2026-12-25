@@ -28,9 +28,8 @@
 
   // ---------- nav / footer web components ----------
   var NAV_ITEMS = [
-    { id: 'writing', zh: '写作', en: 'Writing', href: '/writing/' },
+    { id: 'blogs', zh: '博客', en: 'Blogs', href: '/blogs/' },
     { id: 'podcast', zh: '播客', en: 'Podcast', href: '/podcast/' },
-    { id: 'projects', zh: '项目', en: 'Projects', href: '/projects/' },
     { id: 'running', zh: '跑步', en: 'Running', href: '/running/' },
     { id: 'talks', zh: '演讲', en: 'Talks', href: '/talks/' },
     { id: 'about', zh: '关于', en: 'About', href: '/about/' }
@@ -123,7 +122,7 @@
       }
     });
 
-    // Category filter buttons (writing index)
+    // Category filter buttons (blogs index)
     document.querySelectorAll('[data-filter-target]').forEach(function (group) {
       var rowClass = group.getAttribute('data-filter-target');
       group.querySelectorAll('.filter-btn').forEach(function (btn) {

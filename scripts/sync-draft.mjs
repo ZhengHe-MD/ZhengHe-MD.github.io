@@ -3,7 +3,7 @@
 //
 // Usage:
 //   node scripts/sync-draft.mjs [path/to/draft.md]
-//   node scripts/sync-draft.mjs (syncs all draft.md in writing/)
+//   node scripts/sync-draft.mjs (syncs all draft.md in blogs/)
 
 import fs from 'node:fs';
 import path from 'node:path';
@@ -152,11 +152,11 @@ ${hasMath ? '<meta name="mathjax" content="true">\n' : ''}<link rel="stylesheet"
 <script src="/assets/js/site.js"></script>
 </head>
 <body>
-<site-nav active="writing"></site-nav>
+<site-nav active="blogs"></site-nav>
 
 <main class="container">
   <article class="post">
-    <a class="back" href="/writing/">← 写作</a>
+    <a class="back" href="/blogs/">← 博客</a>
     <div class="meta-line">
       <a class="chip cat" href="/categories/${catUrl}/">${esc(category)}</a>
       <span class="when">${esc(date)}</span>
@@ -189,12 +189,12 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   if (target) {
     syncDraft(target);
   } else {
-    // Scan all draft.md in writing
-    const writingDir = path.join(ROOT, 'writing');
-    if (fs.existsSync(writingDir)) {
-      for (const entry of fs.readdirSync(writingDir, { withFileTypes: true })) {
+    // Scan all draft.md in blogs
+    const blogsDir = path.join(ROOT, 'blogs');
+    if (fs.existsSync(blogsDir)) {
+      for (const entry of fs.readdirSync(blogsDir, { withFileTypes: true })) {
         if (!entry.isDirectory()) continue;
-        const d = path.join(writingDir, entry.name, 'draft.md');
+        const d = path.join(blogsDir, entry.name, 'draft.md');
         if (fs.existsSync(d)) {
           syncDraft(d);
         }

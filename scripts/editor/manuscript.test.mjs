@@ -2,7 +2,7 @@
 // Round-trip tests for scripts/editor/manuscript.mjs.
 // Covers parsing, surgical metadata/prose updates, <pre>-safe formatting,
 // new manuscript scaffolding, and lossless round-trip across all real
-// writing/<slug>/index.html posts in this repository.
+// blogs/<slug>/index.html posts in this repository.
 
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
@@ -41,11 +41,11 @@ const SAMPLE_HTML = `<!DOCTYPE html>
 </head>
 
 <body>
-  <site-nav active="writing"></site-nav>
+  <site-nav active="blogs"></site-nav>
 
   <main class="container">
     <article class="post">
-      <a class="back" href="/writing/">← 写作</a>
+      <a class="back" href="/blogs/">← 博客</a>
       <div class="meta-line">
         <a class="chip cat" href="/categories/%E6%80%9D%E8%80%83/">思考</a>
         <span class="when">2026-12-24</span>
@@ -100,7 +100,7 @@ describe('manuscript round-trip', () => {
     // Preserved untouched elements
     assert.match(updated, /<meta name="legacy" content="\/blog\/2026\/12\/24\/sample\/">/);
     assert.match(updated, /<style>\s*\.prose figure\.sketch \{ margin: 34px 0 38px; \}\s*<\/style>/);
-    assert.match(updated, /<site-nav active="writing"><\/site-nav>/);
+    assert.match(updated, /<site-nav active="blogs"><\/site-nav>/);
     assert.match(updated, /<div class="giscus-placeholder">giscus · GitHub Discussions<\/div>/);
     assert.match(updated, /<site-footer><\/site-footer>/);
 
@@ -170,7 +170,7 @@ describe('manuscript round-trip', () => {
     assert.equal(parsed.meta.category, '思考');
     assert.equal(parsed.meta.summary, '文章摘要');
     assert.equal(parsed.meta.mathjax, false);
-    assert.match(html, /<site-nav active="writing"><\/site-nav>/);
+    assert.match(html, /<site-nav active="blogs"><\/site-nav>/);
     assert.match(html, /<site-footer><\/site-footer>/);
     assert.match(html, /<link rel="stylesheet" href="\/assets\/css\/site\.css">/);
   });
@@ -194,13 +194,13 @@ describe('manuscript round-trip', () => {
     assert.match(reparsed.proseHtml, /Literal \$& and \$1 stay intact\./);
   });
 
-  it('losslessly parses and round-trips every existing writing/*/index.html post in this repo', () => {
-    const writingDir = path.join(ROOT, 'writing');
-    const entries = fs.readdirSync(writingDir, { withFileTypes: true }).filter((e) => e.isDirectory());
+  it('losslessly parses and round-trips every existing blogs/*/index.html post in this repo', () => {
+    const blogsDir = path.join(ROOT, 'blogs');
+    const entries = fs.readdirSync(blogsDir, { withFileTypes: true }).filter((e) => e.isDirectory());
     assert.ok(entries.length >= 50, `expected >= 50 posts, got ${entries.length}`);
 
     for (const entry of entries) {
-      const file = path.join(writingDir, entry.name, 'index.html');
+      const file = path.join(blogsDir, entry.name, 'index.html');
       if (!fs.existsSync(file)) continue;
       const original = fs.readFileSync(file, 'utf8');
       const parsed = parseManuscript(original);

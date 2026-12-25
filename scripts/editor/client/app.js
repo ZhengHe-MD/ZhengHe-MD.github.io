@@ -83,7 +83,7 @@ function mountShell() {
       <aside class="ed-sidebar" id="el-sidebar">
         <div class="ed-sidebar-head">
           <div class="ed-sidebar-title">
-            <span class="serif">写作</span>
+            <span class="serif">博客</span>
             <span class="mono ed-count" id="el-post-count">0</span>
           </div>
           <button type="button" class="ed-btn ed-btn-accent-soft" id="btn-new-post">+ 新建</button>
@@ -199,14 +199,14 @@ function mountShell() {
     <!-- New Post Modal -->
     <div class="ed-modal-backdrop" id="el-new-modal" hidden>
       <div class="ed-modal" role="dialog" aria-modal="true" aria-labelledby="new-post-title">
-        <h2 class="serif" id="new-post-title">新建写作文章</h2>
+        <h2 class="serif" id="new-post-title">新建博客文章</h2>
         <form id="form-new-post" class="ed-modal-form">
           <label>
             <span>标题</span>
             <input type="text" class="ed-input" name="title" required placeholder="例如：为什么我重新开始写长文">
           </label>
           <label>
-            <span>目录名 Slug <span class="mono">(writing/&lt;slug&gt;/index.html)</span></span>
+            <span>目录名 Slug <span class="mono">(blogs/&lt;slug&gt;/index.html)</span></span>
             <input type="text" class="ed-input mono" name="slug" required pattern="[a-z0-9]+(-[a-z0-9]+)*" placeholder="my-new-essay">
           </label>
           <div class="ed-modal-row">
@@ -598,13 +598,13 @@ async function loadPost(slug, { pushUrl = true } = {}) {
   state.styles = data.styles || [];
   state.assets = data.assets || [];
 
-  // Point <base> to /writing/<slug>/ so ./image.gif resolves natively without src rewriting
-  els.postBase.setAttribute('href', `/writing/${encodeURIComponent(slug)}/`);
+  // Point <base> to /blogs/<slug>/ so ./image.gif resolves natively without src rewriting
+  els.postBase.setAttribute('href', `/blogs/${encodeURIComponent(slug)}/`);
   // Inject page-local <style> blocks (e.g. dark-mode sketch filter)
   els.postStyles.textContent = state.styles.join('\n');
 
-  els.slug.textContent = `writing/${slug}/index.html`;
-  document.title = `${state.meta.title || slug} · Writing Editor`;
+  els.slug.textContent = `blogs/${slug}/index.html`;
+  document.title = `${state.meta.title || slug} · Blogs Editor`;
 
   if (pushUrl) {
     const nextUrl = `/?slug=${encodeURIComponent(slug)}`;
@@ -920,7 +920,7 @@ function buildSlashItems() {
     },
   ];
 
-  // Add existing local images in writing/<slug>/ so the author can insert them quickly
+  // Add existing local images in blogs/<slug>/ so the author can insert them quickly
   const imageAssets = state.assets.filter((name) => /\.(png|jpe?g|gif|webp|svg|avif)$/i.test(name));
   for (const filename of imageAssets) {
     baseItems.push({
@@ -1087,7 +1087,7 @@ async function handleImageFiles(files) {
       state.assets = data.assets || state.assets;
       const isSketch = state.styles.some((s) => s.includes('figure.sketch'));
       insertRawBlock(state.editor, buildFigureImageHtml({ src: data.src, alt: '', isSketch }));
-      showToast(`已保存到 writing/${state.slug}/${data.filename}`);
+      showToast(`已保存到 blogs/${state.slug}/${data.filename}`);
     } catch (err) {
       showToast(err.message || '图片上传失败', true);
     }
@@ -1152,7 +1152,7 @@ els.title.addEventListener('input', () => {
   state.meta.title = els.title.value.replace(/\n/g, '');
   els.title.value = state.meta.title;
   autoResizeTextarea(els.title);
-  document.title = `${state.meta.title || state.slug} · Writing Editor`;
+  document.title = `${state.meta.title || state.slug} · Blogs Editor`;
   updateDirtyAndStats();
 });
 
@@ -1310,7 +1310,7 @@ els.newForm.addEventListener('submit', async (e) => {
     closeNewModal();
     await fetchPosts();
     await loadPost(data.slug);
-    showToast(`已创建 writing/${data.slug}/index.html`);
+    showToast(`已创建 blogs/${data.slug}/index.html`);
   } catch (err) {
     els.newError.textContent = err.message || '创建失败';
     els.newError.hidden = false;

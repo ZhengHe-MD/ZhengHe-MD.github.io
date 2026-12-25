@@ -1,4 +1,4 @@
-// Pure round-trip module for Writing manuscripts (writing/<slug>/index.html).
+// Pure round-trip module for Blog manuscripts (blogs/<slug>/index.html).
 //
 // Owns all knowledge of how standalone HTML essays store metadata, page-local
 // styles, and <div class="prose"> markup, so callers (the local editor server
@@ -377,11 +377,11 @@ ${metaLines.join('\n')}
 </head>
 
 <body>
-  <site-nav active="writing"></site-nav>
+  <site-nav active="blogs"></site-nav>
 
   <main class="container">
     <article class="post">
-      <a class="back" href="/writing/">← 写作</a>
+      <a class="back" href="/blogs/">← 博客</a>
       <div class="meta-line">
 ${metaLineItems.join('\n')}
       </div>

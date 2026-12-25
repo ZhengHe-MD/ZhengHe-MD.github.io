@@ -112,7 +112,7 @@ function readEpisode(slug) {
 
 function draft(slug, fromWriting) {
   if (!fromWriting) throw new Error('draft requires --from-writing <writing-slug>');
-  const src = path.join(ROOT, 'writing', fromWriting, 'index.html');
+  const src = path.join(ROOT, 'blogs', fromWriting, 'index.html');
   const html = fs.readFileSync(src, 'utf8');
 
   const prose = html.match(/<div class="prose">([\s\S]*?)<\/div>\s*<\/article>/);
@@ -134,7 +134,7 @@ function draft(slug, fromWriting) {
 title: ${title}
 date: ${date}
 summary: ${summary}
-source: /writing/${fromWriting}/
+source: /blogs/${fromWriting}/
 synthesized: true
 voice: ${SPEAKER}
 ---

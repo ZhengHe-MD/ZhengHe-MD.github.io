@@ -2,7 +2,7 @@
 title: 马路上全是模范司机，为什么还会堵车？
 date: 2026-09-09
 summary: 有一回开车堵在路上，闺女问我：“爸爸，最前面的第一辆车为什么会堵住？”堵车时我们总希望能找到一个具体的司机去迁怒。虽然很多时候确实会遇到让人讨厌的司机，但即便马路上全是模范司机，也依然会堵车。
-source: /writing/what-a-driver-needs-to-know-session-1/
+source: /blogs/what-a-driver-needs-to-know-session-1/
 synthesized: true
 voice: zh_male_yuanboxiaoshu_uranus_bigtts
 ---

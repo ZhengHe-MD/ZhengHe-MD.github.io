@@ -3,7 +3,7 @@
 //
 // Scans content folders, reads each page's embedded metadata, and generates
 // all aggregates into _site/: the Home latest strip and tile counts, the
-// Writing index list, cross-collection category pages, the
+// Blogs index list, cross-collection category pages, the
 // Atom feed, and old-link forwarder stubs. Content pages are copied verbatim;
 // this script never rewrites them in place (the folder is the source of truth).
 //
@@ -137,7 +137,7 @@ function copySite() {
 // ---------------------------------------------------------------- renderers
 
 function latestRow(item) {
-  const typeLabel = { writing: '写作', projects: '项目', talks: '演讲' }[item.collection] || item.collection;
+  const typeLabel = { blogs: '博客', talks: '演讲' }[item.collection] || item.collection;
   return `<a class="latest-item" href="${item.url}">
   <span class="chip">${esc(typeLabel)}</span>
   <div><div class="t">${esc(item.title)}</div><div class="s">${esc(item.summary)}</div></div>
@@ -308,7 +308,7 @@ export function build(opts = {}) {
 
   copySite();
 
-  const writing = scanCollection('writing');
+  const blogs = scanCollection('blogs');
   const podcast = scanCollection('podcast');
 
   // counts for home tiles
@@ -327,26 +327,24 @@ export function build(opts = {}) {
     const live = read(p).replace(/<!--[\s\S]*?-->/g, '');
     return (live.match(new RegExp(`class="${cls}"`, 'g')) || []).length;
   }
-  const projectsCount = countCards('projects', 'project-card');
   const talksCount = countCards('talks', 'talk-card');
 
   // home
   {
     let home = read(path.join(ROOT, 'index.html'));
-    const latest = [...writing].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
+    const latest = [...blogs].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
     home = replaceRegion(home, 'latest', latest.map(latestRow).join('\n'));
-    home = replaceRegion(home, 'count:writing', `${writing.length} posts`);
-    home = replaceRegion(home, 'count:projects', `${projectsCount} works`);
+    home = replaceRegion(home, 'count:blogs', `${blogs.length} posts`);
     home = replaceRegion(home, 'count:talks', `${talksCount} talks`);
     home = replaceRegion(home, 'count:running', `${runningKm} km`);
     fs.writeFileSync(path.join(OUT, 'index.html'), home);
   }
 
-  // writing index
+  // blogs index
   {
-    let page = read(path.join(ROOT, 'writing', 'index.html'));
-    page = replaceRegion(page, 'writing-list', writing.map(postRow).join('\n'));
-    fs.writeFileSync(path.join(OUT, 'writing', 'index.html'), page);
+    let page = read(path.join(ROOT, 'blogs', 'index.html'));
+    page = replaceRegion(page, 'blogs-list', blogs.map(postRow).join('\n'));
+    fs.writeFileSync(path.join(OUT, 'blogs', 'index.html'), page);
   }
 
   // podcast index + RSS feed
@@ -366,7 +364,7 @@ export function build(opts = {}) {
   // category pages (site-wide taxonomy: 思考 / 实践)
   {
     const byCat = new Map();
-    for (const item of writing) {
+    for (const item of blogs) {
       if (!item.category) continue;
       if (!byCat.has(item.category)) byCat.set(item.category, []);
       byCat.get(item.category).push(item);
@@ -381,12 +379,12 @@ export function build(opts = {}) {
 
   // atom feed
   {
-    const items = [...writing].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 20);
+    const items = [...blogs].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 20);
     fs.writeFileSync(path.join(OUT, 'feed.xml'), atomFeed(items));
   }
 
   // old-link forwarder stubs (from each page's own legacy meta), plus the old
-  // blog's own landing pages. ZhengHe-MD/blog Pages is disabled and archived.
+  // blog's own landing pages and former /writing/ URLs.
   {
     let stubs = 0;
     const writeStub = (oldPath, newUrl) => {
@@ -397,20 +395,22 @@ export function build(opts = {}) {
       stubs += 1;
     };
 
-    for (const item of writing) {
+    for (const item of blogs) {
       if (item.legacy) writeStub(item.legacy, item.url);
+      writeStub(`/writing/${item.slug}/`, item.url);
     }
-    writeStub('/til/', '/writing/');
-    writeStub('/blog/', '/writing/');
+    writeStub('/til/', '/blogs/');
+    writeStub('/blog/', '/blogs/');
     writeStub('/blog/about/', '/about/');
-    writeStub('/blog/categories/', '/writing/');
-    writeStub('/blog/tags/', '/writing/');
+    writeStub('/blog/categories/', '/blogs/');
+    writeStub('/blog/tags/', '/blogs/');
+    writeStub('/writing/', '/blogs/');
 
     if (verbose) console.log(`stubs: ${stubs}`);
   }
 
   if (verbose) {
-    console.log(`writing: ${writing.length}, podcast: ${podcast.length}, projects: ${projectsCount}, talks: ${talksCount}, running: ${runningKm} km`);
+    console.log(`blogs: ${blogs.length}, podcast: ${podcast.length}, talks: ${talksCount}, running: ${runningKm} km`);
     console.log(`built → ${OUT}`);
   }
 }

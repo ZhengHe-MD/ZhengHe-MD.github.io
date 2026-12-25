@@ -1,6 +1,6 @@
 # zhenghe-md.github.io
 
-郑鹤的个人网站 — 写作、项目、跑步、演讲。
+郑鹤的个人网站 — 博客、跑步、演讲。
 
 线上地址：<https://zhenghe-md.github.io/>
 
@@ -15,8 +15,8 @@
 
 ```
 index.html            首页
-writing/<slug>/       长文写作
-projects/ talks/ about/ running/
+blogs/<slug>/         博客文章
+talks/ about/ running/
 assets/               css / js / fonts / img / vendor
 scripts/build.mjs     内容索引器（唯一的构建步骤）
 scripts/filter-activities.jq   跑步数据过滤规则
@@ -46,7 +46,7 @@ npm run build
 
 ## 写一篇新文章
 
-在 `writing/<slug>/index.html` 新建页面，头部带上索引器读取的元数据：
+在 `blogs/<slug>/index.html` 新建页面，头部带上索引器读取的元数据：
 
 ```html
 <meta name="date" content="2026-07-19">

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Local WYSIWYG Editor for Writing posts (writing/<slug>/index.html).
+// Local WYSIWYG Editor for Blogs posts (blogs/<slug>/index.html).
 //
 // Usage:
 //   npm run edit
@@ -25,7 +25,7 @@ function parseArgs(argv) {
       port = parseInt(argv[++i], 10);
       explicitPort = true;
     } else if (!arg.startsWith('-') && !slug) {
-      slug = arg.replace(/^\/?writing\//, '').replace(/\/?(index\.html)?$/, '');
+      slug = arg.replace(/^\/?(blogs|writing)\//, '').replace(/\/?(index\.html)?$/, '');
     }
   }
   return { port, explicitPort, slug };
@@ -81,8 +81,8 @@ async function main() {
 
   server.listen(currentPort, '127.0.0.1', () => {
     const query = slug ? `?slug=${encodeURIComponent(slug)}` : '';
-    console.log(`\n✍️  Writing WYSIWYG Editor running at: http://127.0.0.1:${currentPort}/${query}`);
-    console.log(`   Editing source manuscripts in: ${path.join(ROOT, 'writing')}`);
+    console.log(`\n✍️  Blogs WYSIWYG Editor running at: http://127.0.0.1:${currentPort}/${query}`);
+    console.log(`   Editing source manuscripts in: ${path.join(ROOT, 'blogs')}`);
     console.log(`   Press Ctrl+C to stop.\n`);
   });
 }

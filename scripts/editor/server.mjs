@@ -1,4 +1,4 @@
-// Local HTTP server for the Writing WYSIWYG editor.
+// Local HTTP server for the Blogs WYSIWYG editor.
 //
 // Accepts rootDir, onBuild, and clientAssets as injected dependencies so the
 // entire server seam is testable against isolated temp directories without
@@ -133,7 +133,7 @@ function editorShellHtml() {
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <base id="post-base" href="/">
-  <title>Writing Editor · 郑鹤</title>
+  <title>Blogs Editor · 郑鹤</title>
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/css/site.css">
   <link rel="stylesheet" href="/__editor/app.css">
@@ -159,14 +159,14 @@ export function createEditorServer({
   onBuild = () => {},
   clientAssets = () => ({ js: '', css: '' }),
 }) {
-  const writingDir = path.join(rootDir, 'writing');
+  const blogsDir = path.join(rootDir, 'blogs');
 
   function listPosts() {
-    if (!fs.existsSync(writingDir)) return [];
+    if (!fs.existsSync(blogsDir)) return [];
     const posts = [];
-    for (const entry of fs.readdirSync(writingDir, { withFileTypes: true })) {
+    for (const entry of fs.readdirSync(blogsDir, { withFileTypes: true })) {
       if (!entry.isDirectory()) continue;
-      const pagePath = path.join(writingDir, entry.name, 'index.html');
+      const pagePath = path.join(blogsDir, entry.name, 'index.html');
       if (!fs.existsSync(pagePath)) continue;
       try {
         const html = fs.readFileSync(pagePath, 'utf8');
@@ -205,7 +205,7 @@ export function createEditorServer({
       return null;
     }
     if (!isSafeSegment(slug)) return null;
-    const postDir = resolveWithin(writingDir, slug);
+    const postDir = resolveWithin(blogsDir, slug);
     if (!postDir) return null;
     return { slug, postDir, indexPath: path.join(postDir, 'index.html') };
   }
@@ -263,7 +263,7 @@ export function createEditorServer({
         if (!NEW_SLUG_RE.test(slug)) {
           return sendJson(res, 400, { error: 'Slug must be lowercase kebab-case (a-z, 0-9, hyphens).' });
         }
-        const postDir = resolveWithin(writingDir, slug);
+        const postDir = resolveWithin(blogsDir, slug);
         if (!postDir) return sendJson(res, 400, { error: 'Invalid slug' });
         const indexPath = path.join(postDir, 'index.html');
         if (fs.existsSync(indexPath)) {
@@ -325,7 +325,7 @@ export function createEditorServer({
           meta: body.meta || {},
           proseHtml: typeof body.proseHtml === 'string' ? body.proseHtml : undefined,
         });
-        const baseHref = `/writing/${encodeURIComponent(resolved.slug)}/`;
+        const baseHref = `/blogs/${encodeURIComponent(resolved.slug)}/`;
         rendered = rendered.replace(
           /<head([^>]*)>/i,
           (m) => `${m}\n  <base href="${baseHref}">`,
@@ -382,9 +382,9 @@ export function createEditorServer({
         return serveStatic(res, path.join(rootDir, 'assets'), pathname.slice('/assets/'.length));
       }
 
-      // Static: /writing/* (images, GIFs, audio, etc.)
-      if (method === 'GET' && pathname.startsWith('/writing/')) {
-        return serveStatic(res, writingDir, pathname.slice('/writing/'.length));
+      // Static: /blogs/* (images, GIFs, audio, etc.)
+      if (method === 'GET' && pathname.startsWith('/blogs/')) {
+        return serveStatic(res, blogsDir, pathname.slice('/blogs/'.length));
       }
 
       sendText(res, 404, 'Not Found');

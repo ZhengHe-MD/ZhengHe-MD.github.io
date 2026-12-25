@@ -1,20 +1,16 @@
 # ZhengHe Personal Site Context
 
-Personal digital garden and publication system for essays, projects, running logs, and talks.
+Personal digital garden and publication system for blog posts, running logs, and talks.
 
 ## Language
 
 **Collection**:
-A top-level content stream or gallery in the site (Writing, Projects, Podcast, Running, Talks).
+A top-level content stream or gallery in the site (Blogs, Podcast, Running, Talks).
 _Avoid_: Section, category, folder
 
-**Writing**:
-Long-form essays and deep-dive technical/philosophical articles.
-_Avoid_: Blog posts, articles, essays
-
-**Project**:
-Curated showcase cards of open-source software, tools, and creations.
-_Avoid_: Portfolio, works, apps
+**Blogs**:
+Long-form blog posts and deep-dive technical/philosophical articles.
+_Avoid_: Essays, writing
 
 **Activity**:
 A filtered GPS running record synchronized from fitness platforms.
@@ -41,7 +37,7 @@ The Podcast as a whole — the channel-level identity that listeners subscribe t
 _Avoid_: Channel, program, feed, series
 
 **Episode**:
-A single published audio program in the Podcast collection. An Episode may be adapted from a Writing entry, but need not be — it is a first-class work, not a rendering of one.
+A single published audio program in the Podcast collection. An Episode may be adapted from a Blogs entry, but need not be — it is a first-class work, not a rendering of one.
 _Avoid_: Track, recording, audio version, show
 
 **Speech Script**:
