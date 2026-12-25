@@ -1,5 +1,7 @@
 # 1. Interactive Courses as a First-Class Collection
 
+> **Status: Retired** — The `courses/` collection and its courses were removed from the site.
+
 We decided to establish `courses/` as a first-class content collection on the personal site, rendered as self-contained interactive reader pages exported directly from Course Studio (`interactive-course`).
 
 ## Context & Problem Statement

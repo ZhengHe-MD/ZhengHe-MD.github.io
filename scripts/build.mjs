@@ -74,14 +74,6 @@ function readMinutes(html) {
   return Math.max(1, Math.round((cjk + words) / 400));
 }
 
-function sessionCount(html) {
-  const metaSessions = meta(html, 'sessions');
-  if (metaSessions) return Number(metaSessions);
-  const matches = [...html.matchAll(/"path"\s*:\s*"[^"]+\.html"/g)];
-  if (matches.length > 0) return matches.length;
-  return null;
-}
-
 // ---------------------------------------------------------------- scan
 
 function scanCollection(dir) {
@@ -108,7 +100,6 @@ function scanCollection(dir) {
       audioBytes: Number(meta(html, 'audio-bytes') || 0),
       audioDuration: Number(meta(html, 'audio-duration') || 0),
       synthesized: meta(html, 'synthesized') === 'true',
-      sessions: sessionCount(html),
       html,
     });
   }
@@ -146,7 +137,7 @@ function copySite() {
 // ---------------------------------------------------------------- renderers
 
 function latestRow(item) {
-  const typeLabel = { writing: '写作', courses: '课程', projects: '项目', talks: '演讲' }[item.collection] || item.collection;
+  const typeLabel = { writing: '写作', projects: '项目', talks: '演讲' }[item.collection] || item.collection;
   return `<a class="latest-item" href="${item.url}">
   <span class="chip">${esc(typeLabel)}</span>
   <div><div class="t">${esc(item.title)}</div><div class="s">${esc(item.summary)}</div></div>
@@ -168,27 +159,6 @@ function postRow(p) {
     <div class="meta-line">${cat}<span class="read-time">${p.minutes} min</span></div>
     <h3>${esc(p.title)}</h3>
     <p>${esc(p.summary)}</p>
-  </div>
-</a>`;
-}
-
-function courseCard(c) {
-  const cat = c.category
-    ? `<span class="chip cat">${esc(c.category)}</span>`
-    : `<span class="chip">课程</span>`;
-  const sessionsText = c.sessions ? `${c.sessions} 课时` : '';
-  return `<a class="course-card" href="${c.url}">
-  <div class="head-bar">
-    ${cat}
-    ${sessionsText ? `<span class="sessions-badge">${esc(sessionsText)}</span>` : ''}
-  </div>
-  <div class="body">
-    <h3>${esc(c.title)}</h3>
-    <p class="desc">${esc(c.summary)}</p>
-  </div>
-  <div class="meta-foot">
-    <span>${esc(c.date)}</span>
-    <span class="action">进入课程 →</span>
   </div>
 </a>`;
 }
@@ -339,7 +309,6 @@ export function build(opts = {}) {
   copySite();
 
   const writing = scanCollection('writing');
-  const courses = scanCollection('courses');
   const podcast = scanCollection('podcast');
 
   // counts for home tiles
@@ -364,10 +333,9 @@ export function build(opts = {}) {
   // home
   {
     let home = read(path.join(ROOT, 'index.html'));
-    const latest = [...writing, ...courses].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
+    const latest = [...writing].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
     home = replaceRegion(home, 'latest', latest.map(latestRow).join('\n'));
     home = replaceRegion(home, 'count:writing', `${writing.length} posts`);
-    home = replaceRegion(home, 'count:courses', `${courses.length} courses`);
     home = replaceRegion(home, 'count:projects', `${projectsCount} works`);
     home = replaceRegion(home, 'count:talks', `${talksCount} talks`);
     home = replaceRegion(home, 'count:running', `${runningKm} km`);
@@ -379,16 +347,6 @@ export function build(opts = {}) {
     let page = read(path.join(ROOT, 'writing', 'index.html'));
     page = replaceRegion(page, 'writing-list', writing.map(postRow).join('\n'));
     fs.writeFileSync(path.join(OUT, 'writing', 'index.html'), page);
-  }
-
-  // courses index
-  {
-    let page = read(path.join(ROOT, 'courses', 'index.html'));
-    const cards = courses.length
-      ? courses.map(courseCard).join('\n')
-      : '<p style="color:var(--muted);grid-column:1/-1;padding:20px 0;">课程正在编排中，敬请期待。</p>';
-    page = replaceRegion(page, 'courses-list', cards);
-    fs.writeFileSync(path.join(OUT, 'courses', 'index.html'), page);
   }
 
   // podcast index + RSS feed
@@ -408,7 +366,7 @@ export function build(opts = {}) {
   // category pages (site-wide taxonomy: 思考 / 实践)
   {
     const byCat = new Map();
-    for (const item of [...writing, ...courses]) {
+    for (const item of writing) {
       if (!item.category) continue;
       if (!byCat.has(item.category)) byCat.set(item.category, []);
       byCat.get(item.category).push(item);
@@ -423,7 +381,7 @@ export function build(opts = {}) {
 
   // atom feed
   {
-    const items = [...writing, ...courses].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 20);
+    const items = [...writing].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 20);
     fs.writeFileSync(path.join(OUT, 'feed.xml'), atomFeed(items));
   }
 
@@ -440,7 +398,7 @@ export function build(opts = {}) {
       stubs += 1;
     };
 
-    for (const item of [...writing, ...courses]) {
+    for (const item of writing) {
       if (item.legacy) writeStub(item.legacy, item.url);
     }
     writeStub('/til/', '/writing/');
@@ -453,7 +411,7 @@ export function build(opts = {}) {
   }
 
   if (verbose) {
-    console.log(`writing: ${writing.length}, courses: ${courses.length}, podcast: ${podcast.length}, projects: ${projectsCount}, talks: ${talksCount}, running: ${runningKm} km`);
+    console.log(`writing: ${writing.length}, podcast: ${podcast.length}, projects: ${projectsCount}, talks: ${talksCount}, running: ${runningKm} km`);
     console.log(`built → ${OUT}`);
   }
 }
