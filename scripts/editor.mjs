@@ -7,13 +7,25 @@
 //   node scripts/editor.mjs --port 13131 [slug]
 
 import path from 'node:path';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
 import esbuild from 'esbuild';
-import { build } from './build.mjs';
 import { createEditorServer } from './editor/server.mjs';
 
+const execFileAsync = promisify(execFile);
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CLIENT_DIR = path.join(ROOT, 'scripts', 'editor', 'client');
+const BUILD_SCRIPT = path.join(ROOT, 'scripts', 'build.mjs');
+
+async function runSiteBuild() {
+  try {
+    await execFileAsync(process.execPath, [BUILD_SCRIPT], { cwd: ROOT });
+  } catch (err) {
+    const detail = (err.stderr || err.stdout || err.message || 'Site build failed').trim();
+    throw new Error(detail.split('\n').pop() || 'Site build failed');
+  }
+}
 
 function parseArgs(argv) {
   let port = 14141;
@@ -60,7 +72,7 @@ async function main() {
 
   const server = createEditorServer({
     rootDir: ROOT,
-    onBuild: () => build({ verbose: false }),
+    onBuild: runSiteBuild,
     clientAssets: () => assets,
   });
 
