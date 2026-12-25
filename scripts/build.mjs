@@ -2,10 +2,11 @@
 // Content indexer — the only build step of this site.
 //
 // Scans content folders, reads each page's embedded metadata, and generates
-// all aggregates into _site/: the Home latest strip and tile counts, the
-// Blogs index list, cross-collection category pages, the
-// Atom feed, and old-link forwarder stubs. Content pages are copied verbatim;
-// this script never rewrites them in place (the folder is the source of truth).
+// all aggregates into _site/: the Blogs index list, the Podcast index and RSS
+// feed, the About timelines (from about/career.json), cross-collection category
+// pages, the Atom feed, and old-link forwarder stubs. Content pages (including
+// the root index.html redirect) are copied verbatim; this script never rewrites
+// them in place (the folder is the source of truth).
 //
 // Usage: node scripts/build.mjs [--out _site]
 
@@ -43,6 +44,85 @@ function esc(s) {
   return String(s ?? '')
     .replaceAll('&', '&amp;').replaceAll('<', '&lt;')
     .replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+}
+
+// Narrow, safe inline Markdown renderer for resume-synced highlights:
+// escapes all raw HTML and supports only **bold** and [label](https://...).
+function renderInlineMd(s) {
+  const text = String(s ?? '');
+  const re = /(\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)|\*\*([^*]+)\*\*)/g;
+  const parts = [];
+  let last = 0;
+  for (const m of text.matchAll(re)) {
+    if (m.index > last) parts.push(esc(text.slice(last, m.index)));
+    if (m[2] !== undefined) {
+      parts.push(`<a href="${esc(m[3])}" target="_blank" rel="noopener">${esc(m[2])}</a>`);
+    } else {
+      parts.push(`<strong>${esc(m[4])}</strong>`);
+    }
+    last = m.index + m[0].length;
+  }
+  if (last < text.length) parts.push(esc(text.slice(last)));
+  return parts.join('');
+}
+
+function formatPeriod(startDate, endDate) {
+  const fmt = (d) => String(d).replace(/^(\d{4})-(\d{2})$/, '$1.$2');
+  const start = fmt(startDate);
+  const end = endDate ? fmt(endDate) : '至今';
+  return `${start} — ${end}`;
+}
+
+function condensedExperience(highlights) {
+  if (!Array.isArray(highlights) || !highlights.length) return '';
+  const topics = [];
+  for (const h of highlights) {
+    const m = String(h).trim().match(/^\*\*([^*]+)\*\*/);
+    if (!m) continue;
+    const label = m[1].trim();
+    if (/^(其他|other)$/i.test(label)) continue;
+    topics.push(label);
+  }
+  if (topics.length) {
+    return `\n  <p class="detail">${esc(topics.join(' · '))}</p>`;
+  }
+  const compact = highlights
+    .map((h) => String(h).trim().replace(/[。；;]+$/, ''))
+    .join('；');
+  return `\n  <p class="detail">${renderInlineMd(compact)}</p>`;
+}
+
+function compactEducationHighlights(highlights) {
+  if (!Array.isArray(highlights) || !highlights.length) return '';
+  const cleaned = highlights
+    .map((h) => String(h)
+      .split(/[；;]/)
+      .map((part) => part.trim())
+      .filter((part) => part && !/^GPA\s*[:：]/i.test(part))
+      .join('；'))
+    .filter(Boolean);
+  if (!cleaned.length) return '';
+  return `\n  <p class="detail">${cleaned.map(renderInlineMd).join('<br>')}</p>`;
+}
+
+function experienceItem(e) {
+  const org = e.url
+    ? `<a class="org" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.company)}</a>`
+    : `<span class="org">${esc(e.company)}</span>`;
+  return `<div class="tl-item">
+  <span class="dot"></span>
+  <div class="period">${esc(formatPeriod(e.startDate, e.endDate))}</div>
+  <div class="line"><h3>${esc(e.position)}</h3>${org}</div>${condensedExperience(e.highlights)}
+</div>`;
+}
+
+function educationItem(e) {
+  const sub = [e.area, e.degree].filter(Boolean).join(' · ');
+  return `<div class="tl-item">
+  <span class="dot alt"></span>
+  <div class="period">${esc(formatPeriod(e.startDate, e.endDate))}</div>
+  <div class="line"><h3>${esc(e.institution)}</h3>${sub ? `<span class="org alt">${esc(sub)}</span>` : ''}</div>${compactEducationHighlights(e.highlights)}
+</div>`;
 }
 
 function meta(html, name) {
@@ -311,35 +391,6 @@ export function build(opts = {}) {
   const blogs = scanCollection('blogs');
   const podcast = scanCollection('podcast');
 
-  // counts for home tiles
-  let runningKm = '—';
-  const dataPath = path.join(ROOT, 'running', 'data.json');
-  if (fs.existsSync(dataPath)) {
-    const activities = JSON.parse(read(dataPath));
-    const total = activities.reduce((s, a) => s + (a.distance || 0), 0);
-    runningKm = Math.round(total).toLocaleString('en-US');
-  }
-  // Count cards in the curated galleries. Comments are stripped first so the
-  // commented-out "copy me" card templates don't inflate the counts.
-  function countCards(file, cls) {
-    const p = path.join(ROOT, file, 'index.html');
-    if (!fs.existsSync(p)) return 0;
-    const live = read(p).replace(/<!--[\s\S]*?-->/g, '');
-    return (live.match(new RegExp(`class="${cls}"`, 'g')) || []).length;
-  }
-  const talksCount = countCards('talks', 'talk-card');
-
-  // home
-  {
-    let home = read(path.join(ROOT, 'index.html'));
-    const latest = [...blogs].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 6);
-    home = replaceRegion(home, 'latest', latest.map(latestRow).join('\n'));
-    home = replaceRegion(home, 'count:blogs', `${blogs.length} posts`);
-    home = replaceRegion(home, 'count:talks', `${talksCount} talks`);
-    home = replaceRegion(home, 'count:running', `${runningKm} km`);
-    fs.writeFileSync(path.join(OUT, 'index.html'), home);
-  }
-
   // blogs index
   {
     let page = read(path.join(ROOT, 'blogs', 'index.html'));
@@ -358,6 +409,23 @@ export function build(opts = {}) {
       page = replaceRegion(page, 'podcast-list', rows);
       fs.writeFileSync(path.join(OUT, 'podcast', 'index.html'), page);
       fs.writeFileSync(path.join(OUT, 'podcast', 'feed.xml'), podcastFeed(podcast));
+    }
+  }
+
+  // about timelines (synced from resume repo's about.zh.json)
+  {
+    const aboutSrc = path.join(ROOT, 'about', 'index.html');
+    const careerSrc = path.join(ROOT, 'about', 'career.json');
+    if (fs.existsSync(aboutSrc) && fs.existsSync(careerSrc)) {
+      const rawCareer = read(careerSrc);
+      if (/"phone"\s*:/.test(rawCareer)) {
+        throw new Error('about/career.json must not contain a phone field');
+      }
+      const career = JSON.parse(rawCareer);
+      let page = read(aboutSrc);
+      page = replaceRegion(page, 'experience', (career.experience || []).map(experienceItem).join('\n'));
+      page = replaceRegion(page, 'education', (career.education || []).map(educationItem).join('\n'));
+      fs.writeFileSync(path.join(OUT, 'about', 'index.html'), page);
     }
   }
 
@@ -410,7 +478,7 @@ export function build(opts = {}) {
   }
 
   if (verbose) {
-    console.log(`blogs: ${blogs.length}, podcast: ${podcast.length}, talks: ${talksCount}, running: ${runningKm} km`);
+    console.log(`blogs: ${blogs.length}, podcast: ${podcast.length}`);
     console.log(`built → ${OUT}`);
   }
 }

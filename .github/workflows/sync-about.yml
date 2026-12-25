@@ -1,0 +1,49 @@
+name: Sync about career data
+
+# Pulls the resume repo's published privacy-safe Chinese career projection
+# (about.zh.json) and refreshes about/career.json. Follows the same
+# credential-free boundary as sync-running.yml: the published file is the
+# source of truth, and private fields like phone are rejected before commit.
+
+on:
+  schedule:
+    - cron: '23 20 * * *'   # daily, 04:23 Asia/Shanghai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch about.zh.json
+        run: curl -fsSL https://zhenghe-md.github.io/resume/about.zh.json -o /tmp/about.zh.json
+
+      - name: Sanity-check structure and privacy
+        run: |
+          jq -e '
+            (.experience | type == "array" and length > 0) and
+            (.education  | type == "array" and length > 0) and
+            ([.. | objects | has("phone")] | any | not)
+          ' /tmp/about.zh.json > /dev/null
+          exp_count=$(jq '.experience | length' /tmp/about.zh.json)
+          edu_count=$(jq '.education | length' /tmp/about.zh.json)
+          echo "experience: $exp_count, education: $edu_count"
+
+      - name: Write about/career.json
+        run: jq '.' /tmp/about.zh.json > about/career.json
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet about/career.json; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add about/career.json
+          git commit -m "chore: sync about career data"
+          git push

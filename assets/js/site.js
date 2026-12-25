@@ -47,7 +47,7 @@
       }).join('');
       this.innerHTML =
         '<header class="site-header"><div class="container bar">' +
-        '<a class="brand" href="/"><span class="zh">郑鹤</span><span class="en">ZhengHe</span></a>' +
+        '<a class="brand" href="/blogs/"><span class="zh">郑鹤</span><span class="en">ZhengHe</span></a>' +
         '<nav aria-label="主导航" style="display:flex;align-items:center;gap:4px;">' +
         '<div class="site-nav-links">' + links +
         '<button class="theme-toggle" title="切换主题" aria-label="切换主题">' + (theme === 'dark' ? '☀' : '☾') + '</button>' +

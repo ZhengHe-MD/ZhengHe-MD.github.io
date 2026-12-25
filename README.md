@@ -14,7 +14,7 @@
 ## 目录
 
 ```
-index.html            首页
+index.html            根路径跳转至 /blogs/
 blogs/<slug>/         博客文章
 talks/ about/ running/
 assets/               css / js / fonts / img / vendor
