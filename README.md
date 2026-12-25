@@ -66,15 +66,9 @@ npm run build
 
 ## 旧链接转发
 
-`/blog/...` 的 53 个转发桩由索引器自动生成（49 篇文章 + 首页/关于/分类/标签）。
+`/blog/...` 的 53 个转发桩由索引器自动生成（49 篇文章 + 首页/关于/分类/标签），外加 `/til/` 与 `/til/confucius-reconsidered/`。
 
-**目前它们还没有生效**：`ZhengHe-MD/blog` 仓库自己发布了一个 GitHub Pages
-project site 占用 `zhenghe-md.github.io/blog/`，而 project site 的路由优先级
-高于 user site，因此旧链接仍然落在旧的 Hexo 博客上。
-
-解决方式：到 `ZhengHe-MD/blog` 的 **Settings → Pages → Unpublish site**
-取消发布（REST API 的 `DELETE /repos/:owner/:repo/pages` 会返回 422，只能在界面操作）。
-取消后本仓库的转发桩立即接管，无需再改动代码。
+`ZhengHe-MD/blog` 的 GitHub Pages 已取消发布并归档仓库，旧链接现在直接由本仓库的转发桩接管。
 
 ## 待办（需作者补充）
 

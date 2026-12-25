@@ -59,7 +59,7 @@
 <li>删除操作幂等，当任何异常发生时可以重试</li>
 <li>write-invalidate 与 demand-filled 在语义上是天作之合</li>
 </ol>
-<p>这里需要注意的是，不论使用哪种 cache policy，没有分布式事务的支持都无法保证缓存层数据与持久化层数据的一致性。但实践中往往不需要二者的强一致保证，因此类似 look-aside demand-filled 和 write-invalidate 这种组合策略在实践中比较流行。更多有关 Cache Policies 的讨论欢迎阅读我的 <a href="/blog/2020/02/19/Cache-Policies/">这篇博客</a>。</p>
+<p>这里需要注意的是，不论使用哪种 cache policy，没有分布式事务的支持都无法保证缓存层数据与持久化层数据的一致性。但实践中往往不需要二者的强一致保证，因此类似 look-aside demand-filled 和 write-invalidate 这种组合策略在实践中比较流行。更多有关 Cache Policies 的讨论欢迎阅读我的 <a href="/writing/cache-policies/">这篇博客</a>。</p>
 <h2>In a Cluster: Latency and Load</h2>
 <p>本节探讨在一个集群内部部署上千个 memcached 服务遇到的挑战和相应的解决方案。在这个规模上，系统优化的主要精力集中在如何减少获取缓存数据的时延 (latency)，抵抗 cache miss 时造成的负载压力 (load)。</p>
 <h3>Scale-out</h3>

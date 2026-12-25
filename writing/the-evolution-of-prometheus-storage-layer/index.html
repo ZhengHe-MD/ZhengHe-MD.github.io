@@ -38,7 +38,7 @@
 <h3>基本问题</h3>
 <p>时序数据库要解决的基本问题，基本涵盖在下图中：</p>
 <img src="./tsdb-fundamental-problem.jpg" width="500px">
-<p>在 <a href="/blog/2020/02/26/Log-Structured-Merge-LSM-Tree-Usages-in-KV-Stores/">Log Structured Merge (LSM) Tree &amp; Usages in KV Stores</a> 一文中，我写过这样一句话：「许多数据库的奇技淫巧都是在解决内存与磁盘的读写模式、性能的不匹配问题」。时序数据库也是数据库的一种，只要需要持久化，自然不会例外。但与键值数据库相比，时序数据库存储有更特殊的读写特征，Prometheus 的作者之一 Björn Rabenstein 将这种特点称为「垂直写，水平读」。</p>
+<p>在 <a href="/writing/log-structured-merge-lsm-tree-usages-in-kv-stores/">Log Structured Merge (LSM) Tree &amp; Usages in KV Stores</a> 一文中，我写过这样一句话：「许多数据库的奇技淫巧都是在解决内存与磁盘的读写模式、性能的不匹配问题」。时序数据库也是数据库的一种，只要需要持久化，自然不会例外。但与键值数据库相比，时序数据库存储有更特殊的读写特征，Prometheus 的作者之一 Björn Rabenstein 将这种特点称为「垂直写，水平读」。</p>
 <p>图中每条横线就是一个时序，每个时序按照 (准) 固定间隔采集的样本数据构成。时序数据库中有很多不断写入新样本的活跃时序，我们可以用一个垂直的窄方框表示这种数据写入模式，即每个活跃时序都会产生新的样本数据；用户在查询时，常常需要观察某个、或某组时序在某个时间段内的变化趋势，或执行聚合计算。相似的时序具有局部性，将它们在物理上相邻存储对于读写性能的提升都有帮助，于是数据读取模式可以用一个水平的方框表示。这就是上面提到的「垂直写、水平读」。</p>
 <h2>Prometheus TSDB 的存储层演进</h2>
 <p>Prometheus 是为云原生环境的监控而生，在它的设计中至少需要考虑两个因素：</p>
@@ -219,13 +219,13 @@
 <p>当数据超过保留时间时，删除旧数据非常容易：</p>
 <img src="./retention.jpg" width="600px">
 <p>直接删除在边界之外的 block 文件夹即可。如果边界在某个 block 之内，则暂时将它留存，直到边界超出为止。Compactor 会将旧的 blocks 合并成更大的 block 来加速查询；但在 retention 中，如果 blocks 太大又会增加磁盘占用。因此 compaction 与 retention 的策略之间存在着一定的互斥关系。Prometheus 在启动参数中支持对单个 block 的大小作出限制，来平衡二者。</p>
-<p>看到这里，相信你已经发现了：这不就是 <a href="/blog/2020/02/26/Log-Structured-Merge-LSM-Tree-Usages-in-KV-Stores/">LSM Tree</a> 吗？每个 block 就是按时间排序的 SSTable，内存中的 block 就是 MemTable。</p>
+<p>看到这里，相信你已经发现了：这不就是 <a href="/writing/log-structured-merge-lsm-tree-usages-in-kv-stores/">LSM Tree</a> 吗？每个 block 就是按时间排序的 SSTable，内存中的 block 就是 MemTable。</p>
 <h4>样本值的压缩</h4>
 <p>第三代存储引擎融合了 Gorilla 的 XOR float encoding 等多种方案，将压缩比提升到 1-2 bytes/sample。这些方案按优先级排列如下：</p>
 <ol>
 <li>Zero encoding：如果完全可预测，则无需额外空间</li>
 <li>Integer double-delta encoding：如果是整型，可以利用 double delta，将不等的前后间隔分成 6/13/20/33 bits 几种，来优化空间使用</li>
-<li>XOR float encoding：参考 <a href="/blog/2020/02/16/Gorilla-A-Fast-Scalable-In-Memory-Time-Series-Database-2015/">Gorilla</a></li>
+<li>XOR float encoding：参考 <a href="/writing/gorilla-a-fast-scalable-in-memory-time-series-database-2015/">Gorilla</a></li>
 <li>Direct encoding：直接存 float64</li>
 </ol>
 <p>平均下来能取得 1.28 bytes/sample 的压缩能力。</p>

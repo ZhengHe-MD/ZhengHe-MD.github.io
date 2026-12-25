@@ -386,8 +386,7 @@ export function build(opts = {}) {
   }
 
   // old-link forwarder stubs (from each page's own legacy meta), plus the old
-  // blog's own landing pages. These only take effect once the ZhengHe-MD/blog
-  // project site stops shadowing /blog/ — see README.
+  // blog's own landing pages. ZhengHe-MD/blog Pages is disabled and archived.
   {
     let stubs = 0;
     const writeStub = (oldPath, newUrl) => {
