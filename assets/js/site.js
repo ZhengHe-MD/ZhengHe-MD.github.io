@@ -69,6 +69,7 @@
         '<div class="copy">© ' + new Date().getFullYear() + ' 郑鹤 · ZhengHe</div>' +
         '<div class="links">' +
         '<a href="/feed.xml">RSS</a>' +
+        '<a href="/llms.txt">llms.txt</a>' +
         '<a href="' + GITHUB + '">GitHub</a>' +
         '<a href="mailto:' + EMAIL + '">Email</a>' +
         '</div></div></footer>';

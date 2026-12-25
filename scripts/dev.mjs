@@ -17,7 +17,7 @@ const portArgIdx = process.argv.indexOf('--port');
 const PORT = portArgIdx !== -1 ? parseInt(process.argv[portArgIdx + 1], 10) : 8901;
 
 // 1. Initial build
-build({ verbose: true });
+await build({ verbose: true });
 
 // Connected SSE clients for Live Reload
 const clients = new Set();
@@ -38,7 +38,7 @@ fs.watch(ROOT, { recursive: true }, (eventType, filename) => {
   if (parts.some((p) => IGNORED_PATHS.has(p) || p.startsWith('.'))) return;
 
   if (rebuildTimer) clearTimeout(rebuildTimer);
-  rebuildTimer = setTimeout(() => {
+  rebuildTimer = setTimeout(async () => {
     console.log(`\n[dev] Change detected in ${filename}. Rebuilding...`);
     try {
       if (filename.endsWith('.md')) {
@@ -47,7 +47,7 @@ fs.watch(ROOT, { recursive: true }, (eventType, filename) => {
           syncDraft(fullMdPath);
         }
       }
-      build({ verbose: false });
+      await build({ verbose: false });
       console.log(`[dev] Rebuilt successfully. Triggering page reload...`);
       notifyReload();
     } catch (err) {

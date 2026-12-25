@@ -8,7 +8,7 @@
     "edit": "node scripts/editor.mjs",
     "build": "node scripts/build.mjs",
     "draft": "node scripts/sync-draft.mjs",
-    "test": "node scripts/podcast-analytics.test.mjs && node --test scripts/editor/*.test.mjs"
+    "test": "node scripts/podcast-analytics.test.mjs && node --test scripts/build.test.mjs scripts/editor/*.test.mjs"
   },
   "devDependencies": {
     "@tiptap/core": "^3.35.3",

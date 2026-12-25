@@ -21,6 +21,9 @@ const OUT = path.resolve(ROOT, process.argv.includes('--out')
 
 const SITE_URL = 'https://zhenghe-md.github.io';
 const SITE_TITLE = '郑鹤 · ZhengHe';
+const RESUME_LLMS_URL = 'https://zhenghe-md.github.io/resume/llms-full.txt';
+
+let cachedResumeText = null;
 
 // 白鹤札记 — see docs/podcast-pipeline.md. The feed URL is the show's permanent
 // identity across Apple/Spotify/Overcast; changing it zeroes every subscriber.
@@ -189,13 +192,13 @@ function scanCollection(dir) {
 
 // ---------------------------------------------------------------- copy tree
 
-function copySite() {
-  fs.rmSync(OUT, { recursive: true, force: true });
-  fs.mkdirSync(OUT, { recursive: true });
+function copySite(outDir = OUT) {
+  fs.rmSync(outDir, { recursive: true, force: true });
+  fs.mkdirSync(outDir, { recursive: true });
   const skip = new Set(['_site', '.git', 'node_modules', 'scripts', 'docs', '.github', 'workers']);
   for (const entry of fs.readdirSync(ROOT)) {
     if (skip.has(entry) || entry.startsWith('.') && entry !== '.nojekyll') continue;
-    fs.cpSync(path.join(ROOT, entry), path.join(OUT, entry), {
+    fs.cpSync(path.join(ROOT, entry), path.join(outDir, entry), {
       recursive: true,
       // Audio is served from R2 and the chunk cache and music bed are working
       // files — none of them belong in the published site. Download counts are the
@@ -210,7 +213,7 @@ function copySite() {
     });
   }
   if (fs.existsSync(path.join(ROOT, '.nojekyll'))) {
-    fs.copyFileSync(path.join(ROOT, '.nojekyll'), path.join(OUT, '.nojekyll'));
+    fs.copyFileSync(path.join(ROOT, '.nojekyll'), path.join(outDir, '.nojekyll'));
   }
 }
 
@@ -381,12 +384,373 @@ ${entries}
 `;
 }
 
+// ---------------------------------------------------------------- llms.txt
+
+function decodeHtmlEntities(s) {
+  return String(s ?? '')
+    .replace(/&#x([0-9a-fA-F]+);/g, (_, hex) => String.fromCodePoint(parseInt(hex, 16)))
+    .replace(/&#(\d+);/g, (_, dec) => String.fromCodePoint(parseInt(dec, 10)))
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&');
+}
+
+function extractDivByClass(html, className) {
+  const openRe = new RegExp(`<div\\b[^>]*\\bclass="[^"]*\\b${className}\\b[^"]*"[^>]*>`, 'i');
+  const m = openRe.exec(html);
+  if (!m) return null;
+  const contentStart = m.index + m[0].length;
+  const tagRe = /<\/?div\b[^>]*>/gi;
+  tagRe.lastIndex = contentStart;
+  let depth = 1;
+  let match;
+  while ((match = tagRe.exec(html)) !== null) {
+    if (match[0].startsWith('</')) {
+      depth -= 1;
+      if (depth === 0) return html.slice(contentStart, match.index);
+    } else {
+      depth += 1;
+    }
+  }
+  return null;
+}
+
+function resolveUrl(rawUrl, basePath = '/') {
+  const href = decodeHtmlEntities(String(rawUrl ?? '').trim());
+  if (!href) return '';
+  if (/^(https?:|mailto:|data:)/i.test(href)) return href;
+  if (href.startsWith('#')) return '';
+  if (href.startsWith('/')) return `${SITE_URL}${href}`;
+  const cleanBase = basePath.endsWith('/') ? basePath : `${basePath}/`;
+  return `${SITE_URL}${path.posix.normalize(`${cleanBase}${href}`)}`;
+}
+
+function stripInlineTags(html) {
+  return String(html ?? '')
+    .replace(/<[^>]+>/g, '')
+    .replace(/[ \t\r\n]+/g, ' ')
+    .trim();
+}
+
+export function htmlToText(html, basePath = '/') {
+  if (!html) return '';
+  let s = String(html)
+    .replace(/<script[\s\S]*?<\/script>/gi, '')
+    .replace(/<style[\s\S]*?<\/style>/gi, '')
+    .replace(/<!--[\s\S]*?-->/g, '');
+
+  // Preserve <pre> code blocks verbatim before collapsing whitespace.
+  const preBlocks = [];
+  s = s.replace(/<pre\b[^>]*>([\s\S]*?)<\/pre>/gi, (_, inner) => {
+    const langMatch = inner.match(/<code\b[^>]*class="[^"]*language-([a-z0-9_+-]+)/i);
+    const lang = langMatch ? langMatch[1] : '';
+    const code = decodeHtmlEntities(inner.replace(/<[^>]+>/g, '')).replace(/\r\n/g, '\n').replace(/^\n+|\n+$/g, '');
+    const token = `\n\n@@PRE_BLOCK_${preBlocks.length}@@\n\n`;
+    preBlocks.push(`\`\`\`${lang}\n${code}\n\`\`\``);
+    return token;
+  });
+
+  // Preserve <blockquote> recursively without exposing decoded '<' to tag stripping.
+  const quoteBlocks = [];
+  s = s.replace(/<blockquote\b[^>]*>([\s\S]*?)<\/blockquote>/gi, (_, inner) => {
+    const text = htmlToText(inner, basePath);
+    if (!text) return '\n\n';
+    const quoted = text.split('\n').map((line) => (line ? `> ${line}` : '>')).join('\n');
+    const token = `\n\n@@QUOTE_BLOCK_${quoteBlocks.length}@@\n\n`;
+    quoteBlocks.push(quoted);
+    return token;
+  });
+
+  // Inline code (keep entities escaped until tag stripping completes)
+  s = s.replace(/<code\b[^>]*>([\s\S]*?)<\/code>/gi, (_, inner) => {
+    const code = inner.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+    return code ? `\`${code}\`` : '';
+  });
+
+  // Tables
+  s = s.replace(/<table\b[^>]*>([\s\S]*?)<\/table>/gi, (_, tableInner) => {
+    const rows = [];
+    for (const rowMatch of tableInner.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
+      const cells = [];
+      for (const cellMatch of rowMatch[1].matchAll(/<t[hd]\b[^>]*>([\s\S]*?)<\/t[hd]>/gi)) {
+        cells.push(stripInlineTags(cellMatch[1]).replace(/\|/g, '\\|'));
+      }
+      if (cells.length) rows.push(`| ${cells.join(' | ')} |`);
+    }
+    return rows.length ? `\n\n${rows.join('\n')}\n\n` : '\n\n';
+  });
+
+  // Images & links
+  s = s.replace(/<img\b([^>]*)>/gi, (_, attrs) => {
+    const altMatch = attrs.match(/\balt="([^"]*)"/i);
+    const srcMatch = attrs.match(/\bsrc="([^"]*)"/i);
+    const alt = altMatch ? altMatch[1].trim() : '';
+    const src = srcMatch ? resolveUrl(srcMatch[1], basePath) : '';
+    if (!alt && !src) return '';
+    return src ? `[Image${alt ? `: ${alt}` : ''}](${src})` : `[Image: ${alt}]`;
+  });
+
+  s = s.replace(/<a\b[^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi, (_, href, inner) => {
+    const text = stripInlineTags(inner);
+    const url = resolveUrl(href, basePath);
+    if (!text) return url;
+    return url ? `[${text}](${url})` : text;
+  });
+
+  // Headings (offset to ###+ so they nest under document sections)
+  s = s.replace(/<h([1-6])\b[^>]*>([\s\S]*?)<\/h\1>/gi, (_, level, inner) => {
+    const hashes = '#'.repeat(Math.min(6, Number(level) + 2));
+    const text = stripInlineTags(inner);
+    return text ? `\n\n${hashes} ${text}\n\n` : '\n\n';
+  });
+
+  // Lists
+  s = s.replace(/<ol\b[^>]*>([\s\S]*?)<\/ol>/gi, (_, inner) => {
+    let idx = 0;
+    return '\n' + inner.replace(/<li\b[^>]*>([\s\S]*?)<\/li>/gi, (__, liInner) => {
+      idx += 1;
+      return `\n${idx}. ${stripInlineTags(liInner)}`;
+    }) + '\n';
+  });
+  s = s.replace(/<li\b[^>]*>([\s\S]*?)<\/li>/gi, (_, inner) => `\n- ${stripInlineTags(inner)}`);
+
+  // Block breaks and remaining tags
+  s = s
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<hr\s*\/?>/gi, '\n\n---\n\n')
+    .replace(/<figcaption\b[^>]*>/gi, '\n')
+    .replace(/<\/(p|div|figure|figcaption|aside|ul|ol|section)>/gi, '\n\n')
+    .replace(/<[^>]+>/g, '');
+
+  s = decodeHtmlEntities(s)
+    .split('\n')
+    .map((line) => line.replace(/[ \t]+/g, ' ').trim())
+    .join('\n')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+
+  for (let i = 0; i < quoteBlocks.length; i += 1) {
+    const block = quoteBlocks[i];
+    s = s.replace(`@@QUOTE_BLOCK_${i}@@`, () => block);
+  }
+  for (let i = 0; i < preBlocks.length; i += 1) {
+    const block = preBlocks[i];
+    s = s.replace(`@@PRE_BLOCK_${i}@@`, () => block);
+  }
+  return s.replace(/\n{3,}/g, '\n\n').trim();
+}
+
+async function fetchResumeText(opts = {}) {
+  if (typeof opts.resumeText === 'string') return opts.resumeText.replace(/\r\n/g, '\n').trim();
+  if (cachedResumeText !== null && !opts.refreshResume) return cachedResumeText;
+  if (opts.fetchResume === false) return null;
+  try {
+    const res = await fetch(RESUME_LLMS_URL, { signal: AbortSignal.timeout(8000) });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const text = (await res.text()).replace(/\r\n/g, '\n').trim();
+    if (!text) throw new Error('empty response');
+    cachedResumeText = text;
+    return text;
+  } catch (err) {
+    console.warn(`[build] Warning: could not fetch ${RESUME_LLMS_URL} (${err.message}); falling back to about/career.json`);
+    return null;
+  }
+}
+
+function formatCareerFallback(career) {
+  if (!career) return '';
+  const lines = [
+    `Full Resume: ${career.meta?.resumeUrl || `${SITE_URL}/resume/`}`,
+    career.meta?.pdfEnUrl ? `English PDF: ${career.meta.pdfEnUrl}` : '',
+    career.meta?.pdfZhUrl ? `Chinese PDF: ${career.meta.pdfZhUrl}` : '',
+    '',
+    '### Experience',
+  ].filter((x) => x !== undefined);
+
+  for (const e of career.experience || []) {
+    lines.push(`#### ${e.company} — ${e.position} (${formatPeriod(e.startDate, e.endDate)})`);
+    if (e.url) lines.push(`URL: ${e.url}`);
+    for (const h of e.highlights || []) lines.push(`- ${h}`);
+    lines.push('');
+  }
+
+  lines.push('### Education');
+  for (const ed of career.education || []) {
+    const sub = [ed.area, ed.degree].filter(Boolean).join(' · ');
+    lines.push(`#### ${ed.institution}${sub ? ` — ${sub}` : ''} (${formatPeriod(ed.startDate, ed.endDate)})`);
+    for (const h of ed.highlights || []) lines.push(`- ${h}`);
+    lines.push('');
+  }
+  return lines.join('\n').trim();
+}
+
+function summarizeTalks() {
+  const talksPath = path.join(ROOT, 'talks', 'index.html');
+  if (!fs.existsSync(talksPath)) return '';
+  const html = read(talksPath);
+  const cards = [];
+  for (const m of html.matchAll(/<div class="talk-card">([\s\S]*?)<\/div>\s*(?=<div class="talk-card">|<\/section>)/g)) {
+    const block = m[1];
+    const where = stripInlineTags((block.match(/<div class="where">([\s\S]*?)<\/div>/) || [])[1]);
+    const title = stripInlineTags((block.match(/<h3>([\s\S]*?)<\/h3>/) || [])[1]);
+    const desc = stripInlineTags((block.match(/<p class="desc">([\s\S]*?)<\/p>/) || [])[1]);
+    const links = [];
+    for (const lm of block.matchAll(/<a\b[^>]*href="([^"]*)"[^>]*>([\s\S]*?)<\/a>/gi)) {
+      const url = resolveUrl(lm[1], '/talks/');
+      const label = stripInlineTags(lm[2]);
+      if (url) links.push(`- ${label}: ${url}`);
+    }
+    const parts = [];
+    if (title) parts.push(`### ${title}`);
+    if (where) parts.push(`Venue: ${where}`);
+    if (desc) parts.push(desc);
+    if (links.length) parts.push(links.join('\n'));
+    if (parts.length) cards.push(parts.join('\n'));
+  }
+  return cards.join('\n\n');
+}
+
+function summarizeRunning() {
+  const dataPath = path.join(ROOT, 'running', 'data.json');
+  if (!fs.existsSync(dataPath)) return '';
+  const raw = JSON.parse(read(dataPath));
+  const byDate = new Map();
+  for (const r of raw) {
+    const cur = byDate.get(r.date);
+    if (!cur || r.distance > cur.distance) byDate.set(r.date, r);
+  }
+  const records = Array.from(byDate.values()).sort((a, b) => a.date.localeCompare(b.date));
+  if (!records.length) return '';
+
+  const goalKm = 40075.02;
+  const totalKm = records.reduce((sum, r) => sum + r.distance, 0);
+  const pct = ((totalKm / goalKm) * 100).toFixed(1);
+  const byYear = new Map();
+  for (const r of records) {
+    const y = r.date.slice(0, 4);
+    const cur = byYear.get(y) || { km: 0, count: 0 };
+    cur.km += r.distance;
+    cur.count += 1;
+    byYear.set(y, cur);
+  }
+  const years = Array.from(byYear.entries()).sort((a, b) => b[0].localeCompare(a[0]));
+
+  const lines = [
+    `URL: ${SITE_URL}/running/`,
+    `Goal: Run ${goalKm.toLocaleString('en-US')} km (circumference of Earth's equator) before 2048-12-31.`,
+    `Progress: ${totalKm.toFixed(1)} km completed (${pct}%), ${records.length} recorded runs from ${records[0].date} to ${records[records.length - 1].date}.`,
+    '',
+    'Annual breakdown:',
+    ...years.map(([y, s]) => `- ${y}: ${s.km.toFixed(1)} km (${s.count} runs)`),
+  ];
+  return lines.join('\n');
+}
+
+function buildLlmsTxt({ blogs, podcast, career, resumeText }) {
+  const parts = [];
+
+  parts.push([
+    '# 郑鹤 · ZhengHe (He Zheng)',
+    '',
+    '> Personal digital garden, technical writing, podcast, running log, and bilingual resume of He Zheng (郑鹤), Software Engineer & Cloud Platform Architect in Beijing.',
+    '',
+    `- Website: ${SITE_URL}/`,
+    `- Resume: ${SITE_URL}/resume/`,
+    `- Blogs: ${SITE_URL}/blogs/`,
+    `- Podcast (白鹤札记): ${SITE_URL}/podcast/`,
+    `- Running: ${SITE_URL}/running/`,
+    `- Talks: ${SITE_URL}/talks/`,
+    `- About: ${SITE_URL}/about/`,
+    `- Atom Feed: ${SITE_URL}/feed.xml`,
+    `- Podcast RSS: ${SITE_URL}/podcast/feed.xml`,
+    `- GitHub: https://github.com/ZhengHe-MD`,
+    `- Email: ${SHOW.email}`,
+  ].join('\n'));
+
+  // About
+  const aboutPath = path.join(ROOT, 'about', 'index.html');
+  if (fs.existsSync(aboutPath)) {
+    const bio = htmlToText(extractDivByClass(read(aboutPath), 'prose'), '/about/');
+    if (bio) {
+      parts.push(`## About (${SITE_URL}/about/)\n\n${bio}`);
+    }
+  }
+
+  // Resume
+  if (resumeText) {
+    parts.push(`## Resume (${SITE_URL}/resume/)\n\n${resumeText}`);
+  } else if (career) {
+    parts.push(`## Resume & Career (${SITE_URL}/about/)\n\n${formatCareerFallback(career)}`);
+  }
+
+  // Talks
+  const talksText = summarizeTalks();
+  if (talksText) {
+    parts.push(`## Talks (${SITE_URL}/talks/)\n\n${talksText}`);
+  }
+
+  // Running
+  const runningText = summarizeRunning();
+  if (runningText) {
+    parts.push(`## Running\n\n${runningText}`);
+  }
+
+  // Podcast
+  if (podcast.length) {
+    const epBlocks = podcast.map((ep) => {
+      const body = htmlToText(extractDivByClass(ep.html, 'prose'), ep.url);
+      const source = meta(ep.html, 'source');
+      const header = [
+        `### ${ep.title}`,
+        `- URL: ${SITE_URL}${ep.url}`,
+        `- Date: ${ep.date}`,
+        ep.audioDuration ? `- Duration: ${hhmmss(ep.audioDuration)}` : '',
+        ep.audioUrl ? `- Audio: ${ep.audioUrl}` : '',
+        source ? `- Source post: ${SITE_URL}${source}` : '',
+        ep.synthesized ? '- Note: Synthesized via TTS' : '',
+        ep.summary ? `- Summary: ${decodeHtmlEntities(ep.summary)}` : '',
+      ].filter(Boolean).join('\n');
+      return body ? `${header}\n\n${body}` : header;
+    });
+    parts.push([
+      `## Podcast — ${SHOW.title} (${SITE_URL}/podcast/)`,
+      '',
+      SHOW.description,
+      '',
+      epBlocks.join('\n\n---\n\n'),
+    ].join('\n'));
+  }
+
+  // Blogs
+  if (blogs.length) {
+    const postBlocks = blogs.map((post) => {
+      const body = htmlToText(extractDivByClass(post.html, 'prose'), post.url);
+      const header = [
+        `### ${post.title}`,
+        `- URL: ${SITE_URL}${post.url}`,
+        `- Date: ${post.date}`,
+        post.category ? `- Category: ${post.category}` : '',
+        `- Reading time: ${post.minutes} min`,
+        post.summary ? `- Summary: ${decodeHtmlEntities(post.summary)}` : '',
+      ].filter(Boolean).join('\n');
+      return body ? `${header}\n\n${body}` : header;
+    });
+    parts.push(`## Blogs (${blogs.length} posts, ${SITE_URL}/blogs/)\n\n${postBlocks.join('\n\n---\n\n')}`);
+  }
+
+  return parts.join('\n\n================================================================================\n\n') + '\n';
+}
+
 // ---------------------------------------------------------------- build
 
-export function build(opts = {}) {
+export async function build(opts = {}) {
   const verbose = opts.verbose ?? true;
+  const outDir = opts.outDir ? path.resolve(ROOT, opts.outDir) : OUT;
 
-  copySite();
+  copySite(outDir);
 
   const blogs = scanCollection('blogs');
   const podcast = scanCollection('podcast');
@@ -395,7 +759,7 @@ export function build(opts = {}) {
   {
     let page = read(path.join(ROOT, 'blogs', 'index.html'));
     page = replaceRegion(page, 'blogs-list', blogs.map(postRow).join('\n'));
-    fs.writeFileSync(path.join(OUT, 'blogs', 'index.html'), page);
+    fs.writeFileSync(path.join(outDir, 'blogs', 'index.html'), page);
   }
 
   // podcast index + RSS feed
@@ -407,12 +771,13 @@ export function build(opts = {}) {
         ? podcast.map(episodeRow).join('\n')
         : '<p style="color:var(--muted);padding:20px 0;">第一期正在录制中。</p>';
       page = replaceRegion(page, 'podcast-list', rows);
-      fs.writeFileSync(path.join(OUT, 'podcast', 'index.html'), page);
-      fs.writeFileSync(path.join(OUT, 'podcast', 'feed.xml'), podcastFeed(podcast));
+      fs.writeFileSync(path.join(outDir, 'podcast', 'index.html'), page);
+      fs.writeFileSync(path.join(outDir, 'podcast', 'feed.xml'), podcastFeed(podcast));
     }
   }
 
   // about timelines (synced from resume repo's about.zh.json)
+  let career = null;
   {
     const aboutSrc = path.join(ROOT, 'about', 'index.html');
     const careerSrc = path.join(ROOT, 'about', 'career.json');
@@ -421,11 +786,11 @@ export function build(opts = {}) {
       if (/"phone"\s*:/.test(rawCareer)) {
         throw new Error('about/career.json must not contain a phone field');
       }
-      const career = JSON.parse(rawCareer);
+      career = JSON.parse(rawCareer);
       let page = read(aboutSrc);
       page = replaceRegion(page, 'experience', (career.experience || []).map(experienceItem).join('\n'));
       page = replaceRegion(page, 'education', (career.education || []).map(educationItem).join('\n'));
-      fs.writeFileSync(path.join(OUT, 'about', 'index.html'), page);
+      fs.writeFileSync(path.join(outDir, 'about', 'index.html'), page);
     }
   }
 
@@ -439,7 +804,7 @@ export function build(opts = {}) {
     }
     for (const [name, items] of byCat) {
       items.sort((a, b) => b.date.localeCompare(a.date));
-      const dir = path.join(OUT, 'categories', name);
+      const dir = path.join(outDir, 'categories', name);
       fs.mkdirSync(dir, { recursive: true });
       fs.writeFileSync(path.join(dir, 'index.html'), categoryPage(name, items));
     }
@@ -448,8 +813,12 @@ export function build(opts = {}) {
   // atom feed
   {
     const items = [...blogs].sort((a, b) => b.date.localeCompare(a.date)).slice(0, 20);
-    fs.writeFileSync(path.join(OUT, 'feed.xml'), atomFeed(items));
+    fs.writeFileSync(path.join(outDir, 'feed.xml'), atomFeed(items));
   }
+
+  // llms.txt (full site + resume concatenation for AI agents)
+  const resumeText = await fetchResumeText(opts);
+  fs.writeFileSync(path.join(outDir, 'llms.txt'), buildLlmsTxt({ blogs, podcast, career, resumeText }));
 
   // old-link forwarder stubs (from each page's own legacy meta), plus the old
   // blog's own landing pages and former /writing/ URLs.
@@ -457,7 +826,7 @@ export function build(opts = {}) {
     let stubs = 0;
     const writeStub = (oldPath, newUrl) => {
       const rel = oldPath.replace(/^\//, '').replace(/\/$/, '');
-      const dir = path.join(OUT, rel);
+      const dir = path.join(outDir, rel);
       fs.mkdirSync(dir, { recursive: true });
       fs.writeFileSync(path.join(dir, 'index.html'), forwarderStub(oldPath, newUrl));
       stubs += 1;
@@ -479,7 +848,7 @@ export function build(opts = {}) {
 
   if (verbose) {
     console.log(`blogs: ${blogs.length}, podcast: ${podcast.length}`);
-    console.log(`built → ${OUT}`);
+    console.log(`built → ${outDir}`);
   }
 }
 
@@ -487,7 +856,10 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
   if (process.argv.includes('--watch') || process.argv.includes('-w')) {
     import('./dev.mjs');
   } else {
-    build();
+    build().catch((err) => {
+      console.error(err);
+      process.exit(1);
+    });
   }
 }
 
