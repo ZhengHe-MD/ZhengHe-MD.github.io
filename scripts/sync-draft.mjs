@@ -3,7 +3,7 @@
 //
 // Usage:
 //   node scripts/sync-draft.mjs [path/to/draft.md]
-//   node scripts/sync-draft.mjs (syncs all draft.md in writing/ and courses/)
+//   node scripts/sync-draft.mjs (syncs all draft.md in writing/)
 
 import fs from 'node:fs';
 import path from 'node:path';
