@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>企业 AI 落地看起来也适用大睡定律 · 郑鹤</title>
+  <meta name="date" content="2026-12-24">
+  <meta name="category" content="思考">
+  <meta name="summary" content="AI 的光速发展让许多企业都害怕错过，于是 AI 赋能成了 OKR 上的高频词汇。但不同企业不同业务的先天条件不同，相应的做法也不同。">
+  <meta name="description" content="AI 的光速发展让许多企业都害怕错过，于是 AI 赋能成了 OKR 上的高频词汇。但不同企业不同业务的先天条件不同，相应的做法也不同。">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="alternate" type="application/atom+xml" title="郑鹤 · ZhengHe" href="/feed.xml">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <script src="/assets/js/site.js"></script>
+  <style>
+    .prose figure.sketch {
+      margin: 34px 0 38px;
+      text-align: center;
+    }
+    .prose figure.sketch img {
+      display: block;
+      margin: 0 auto;
+      width: 100%;
+      max-width: 640px;
+      height: auto;
+      border-radius: 8px;
+      transition: filter .35s ease;
+    }
+    [data-theme="dark"] .prose figure.sketch img {
+      filter: invert(0.865) hue-rotate(180deg) saturate(1.12);
+    }
+  </style>
+</head>
+
+<body>
+  <site-nav active="writing"></site-nav>
+
+  <main class="container">
+    <article class="post">
+      <a class="back" href="/writing/">← 写作</a>
+      <div class="meta-line">
+        <a class="chip cat" href="/categories/%E6%80%9D%E8%80%83/">思考</a>
+        <span class="when">2026-12-24</span>
+      </div>
+      <h1 class="title">企业 AI 落地看起来也适用大睡定律</h1>
+      <div class="prose">
+        <p>AI 的光速发展让许多企业都害怕错过，于是 AI 赋能成了 OKR 上的高频词汇。但不同企业不同业务的先天条件不同，相应的做法也不同。</p>
+
+        <p>假设有两个极端的业务：A 业务概念模糊、流程混乱、内部系统散乱无章；B 业务概念清晰、流程稳定、内部系统整齐划一。不难猜测，相对于 A 业务，AI 可以更高效地理解并介入 B 业务的流程中，拿到一些不错的赋能成果。</p>
+
+        <p>但世界上并不存在绝对混乱或绝对整洁的业务，假设有一根虚拟的线段，最左边是绝对混乱的业务，最右边是绝对整洁的业务，那么现实中所有业务都应该分布在这两种极端情况之间，只不过有的业务混乱一点，靠左；有的业务整洁一些，靠右。</p>
+
+        <figure class="sketch">
+          <img src="./01-spectrum.gif" alt="业务频谱与 AI 负荷：左端业务混乱时 AI 负重前行、消耗大量 Token，经三个过渡态逐级减负，右端整洁时轻装高效">
+        </figure>
+
+        <p>不论业务分布在线段的哪个位置，内部团队一定也自发地出现两种 AI 赋能的路线：一条路线是「大力出奇迹」—— 在 AI 解决方案上找补，期望通过技术升维来弥补业务的混乱；另一条路线是「磨刀不误砍柴功」—— 想方设法把业务变整洁，让 AI 的工作更好开展。</p>
+
+        <p>如果是在 1 年前，我会坚定不移地选择「磨刀不误砍柴功」，一个业务人都看不懂，AI 再强也是巧妇难为无米之炊；但现在，我会毫不犹豫地「大力出奇迹」，你看不懂业务，AI 能看懂。而且这里的「大力」不是业务研发团队来出，而是遵守「大睡定律」，让模型厂商出，而每个业务需要做的唯一工作就是：让 AI 能方便地读到现存业务系统的文档，能在上面像员工一样执行操作，CLI 也好，MCP 也好，甚至直接 Browser Use 也并无不可。</p>
+
+        <p>许多业界的精英很早就提出，应该面向 6 个月后的模型能力规划产品功能。1 年前（2025 年年底）的模型遇到混乱的业务常常会给出有道理却不符合实际情况的方案，我们可以很轻松地感受到模型能力的边界，指挥 Agent 完成工作；而 6 个月后，我们甚至都很少开启 Plan Mode。模型能力的持续提升也意味着 AI 能容忍的业务混乱程度在不断地上升，让「磨刀不误砍柴功」的必要性逐渐下降，下降到「磨刀」的成本已经可以完全被下降的「Token」价格兜住。</p>
+
+        <figure class="sketch">
+          <img src="./02-ai-scaling.gif" alt="随着模型能力从 2025 年底不断变强，底层的业务频谱保持不变，但上方对应的 AI 认知负荷团从右向左逐级缩小消解">
+        </figure>
+
+        <p><strong>那么，再过 6 个月呢？</strong></p>
+      </div>
+    </article>
+    <div class="post-comments">
+      <div class="label">COMMENTS · GISCUS</div>
+      <div class="giscus-placeholder">giscus · GitHub Discussions</div>
+    </div>
+  </main>
+
+  <site-footer></site-footer>
+</body>
+
+</html>

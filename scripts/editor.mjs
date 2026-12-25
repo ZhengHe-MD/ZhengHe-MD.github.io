@@ -3,7 +3,7 @@
 //
 // Usage:
 //   npm run edit
-//   npm run edit -- left-of-the-spectrum
+//   npm run edit -- big-sleep-law-for-enterprise-ai
 //   node scripts/editor.mjs --port 13131 [slug]
 
 import path from 'node:path';
