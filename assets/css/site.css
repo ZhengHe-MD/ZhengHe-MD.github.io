@@ -230,6 +230,7 @@ site-footer { display: block; }
 .prose th { background: var(--surface-2); font-weight: 600; }
 .prose ul, .prose ol { margin: 0 0 22px; padding-left: 26px; }
 .prose li { margin-bottom: 8px; }
+.prose li > ul, .prose li > ol { margin: 8px 0 0; }
 .prose hr { border: none; border-top: 1px solid var(--line); margin: 36px 0; }
 .prose .footnotes { font-size: 14.5px; color: var(--muted); }
 .prose .footnotes hr { margin: 44px 0 20px; }
